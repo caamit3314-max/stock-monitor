@@ -1,0 +1,92 @@
+{
+ "updated": "06 Dec 2026, 23:56 IST",
+ "holdings": [
+  {
+   "name": "Sona BLW Precision",
+   "symbol": "SONACOMS.NS",
+   "price": 958.5,
+   "day_pct": -1.08,
+   "news": []
+  },
+  {
+   "name": "Tips Music",
+   "symbol": "TIPSMUSIC.NS",
+   "price": 812.85,
+   "day_pct": 1.32,
+   "news": [
+    {
+     "title": "Tips Music MD Kumar Taurani on betting on evergreen hits and rolling with the punches",
+     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU3hmRWJfUUdYckx4X3hTN0ZQV0hQRzkyMm4zcVVaa01VX3FDdmJpQ1BuTEs4b2lYRHB5a0pfVlJLT2wyZmJRcE5jZTllVlhWeU84b0ZvbVI5RzhCUXVVTEVJbkhBOW9GOGxXcktCd1dUR3FMR09WWWNUSGszZHFKRlZOQlM1cHRtcFktSHFDc3dValdha29jZ05UeExScE9IRWxYbnBtOGlDem9pTVNPYUR4MTN0ellMSGpiSNIBwgFBVV95cUxNZURqSDFBVmpUSV9ESjh1RmZjeXVUOUlFQVhsMVkxWGlLVHEwNERsb0dKa05RbDRRZ0ZBUGlYbEdUNlFKVVM3bjN0bFEyRjhuV2JPOXZLSmFLWUIxaGN2dkw1M2F0aXJZSGoydzFuVy1GM3ZqcXZ1Q3dpbVZ4eUZDOFdxekY2d3IyRXNFcVdiY2dwQjFxNkkzX2VCNFRVN0dSNGZQSVJMMmg1WmNHLVQwUGFXM2s3Zm00cWpGcThCXzBVZw?oc=5",
+     "when": "2026-12-05T03:31:05+00:00",
+     "src": "Livemint",
+     "dom": "livemint.com"
+    }
+   ]
+  },
+  {
+   "name": "GOLDCASE gold ETF",
+   "symbol": "GOLDCASE.NS",
+   "price": 19.49,
+   "day_pct": -1.17,
+   "news": []
+  },
+  {
+   "name": "Ujjivan Small Finance Bank",
+   "symbol": "UJJIVANSFB.NS",
+   "price": 54.3,
+   "day_pct": -0.59,
+   "news": []
+  },
+  {
+   "name": "MAS Financial Services",
+   "symbol": "MASFIN.NS",
+   "price": 249.45,
+   "day_pct": -0.02,
+   "news": []
+  },
+  {
+   "name": "Home First Finance",
+   "symbol": "HOMEFIRST.NS",
+   "price": 957.5,
+   "day_pct": -0.73,
+   "news": [
+    {
+     "title": "Home First Finance Company India Ltd SDD - Shareholding Patterns, Homefirst SDD - Shareholding Patterns",
+     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUVlV0ZpQ2pxVXphRzAyUEl6UlF0QUdTSVR1RUM3dEFrZVhZSUJrVTh3QjdlVDhkVS03ajhYaFJIemozOEpKcXdncWptZHI1WVZiTmlBanowZHZEZW93MENJVnI0cjdJaG01SVdsRFJTYkIyRHlqcUtUTF9tTmlkR0dnZmpwM0I5b19mcy1lZlVhTjMtV3dBNUpSWElfNy1mYTZ1Y0RPWTZqSTF3MWhRWVVWcU1mRHFHdDFjbWZvbTY?oc=5",
+     "when": "2026-12-05T11:19:33+00:00",
+     "src": "BSE India",
+     "dom": "bseindia.com"
+    }
+   ]
+  },
+  {
+   "name": "Angel One",
+   "symbol": "ANGELONE.NS",
+   "price": 389.45,
+   "day_pct": -1.03,
+   "news": []
+  },
+  {
+   "name": "Metro Brands",
+   "symbol": "METROBRAND.NS",
+   "price": 820.35,
+   "day_pct": -0.59,
+   "news": []
+  },
+  {
+   "name": "Fedbank Financial Services",
+   "symbol": "FEDFINA.NS",
+   "price": 128.25,
+   "day_pct": -1.58,
+   "news": []
+  },
+  {
+   "name": "Blue Star",
+   "symbol": "BLUESTARCO.NS",
+   "price": 1763.0,
+   "day_pct": 0.17,
+   "news": []
+  }
+ ],
+ "alerts": []
+}
