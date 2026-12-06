@@ -1,0 +1,399 @@
+{
+ "asof": "6 Dec 2026",
+ "note": "Facts come from the linked sources, gathered on the date above. Scores are my reading of those facts, not a rating, and valuation data was incomplete for several stocks. Facts go out of date after each quarterly result; ask Claude to refresh.",
+ "weights": {
+  "Valuation": 0.25,
+  "Growth": 0.25,
+  "Balance sheet": 0.2,
+  "Governance": 0.15,
+  "News tone": 0.15
+ },
+ "macro": {
+  "title": "RBI raised the repo rate 50 bps to 6.00% on 4 Dec 2026",
+  "text": "Inflation moved above the 6% upper limit. Lenders (Ujjivan, MAS, Home First, Fedbank) face higher funding costs, and market activity can slow for brokers like Angel One.",
+  "url": "https://www.angelone.in/news/research/rbi-monetary-policy-review-report-december-2026-repo-rate-hiked-by-50-bps-to-6-growth-and-inflation-projections"
+ },
+ "research_page": "https://claude.ai/artifact/7V1CnWi6tAR2asxb3YFTqL",
+ "stocks": {
+  "SONACOMS.NS": {
+   "f": [
+    "Q2 FY27 revenue up about 35% to roughly ₹1,546 cr; profit after tax up 29% to ₹223 cr. Both were record highs.",
+    "Net order book ₹25,100 cr; electric-vehicle, robotics and similar programmes are 65% of it. Electric vehicles are now 51% of automotive revenue.",
+    "Stock hit a lifetime high near ₹859 on results day. Elara raised its target to ₹1,005 (Buy)."
+   ],
+   "c": [
+    "CEO called it almost a perfect quarter and said cash generation was strong.",
+    "₹3,600 cr of new business won in the quarter."
+   ],
+   "r": [
+    "Price is at record highs, so little room for disappointment. I could not retrieve its P/E, so valuation is unverified.",
+    "Heavy reliance on electric-vehicle demand."
+   ],
+   "chg": "A slowdown in electric-vehicle orders or margin falling below the 23% reported.",
+   "L": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/markets/news/sona-blw-precision-share-price-zooms-9-stock-hits-new-high-on-record-q2-earnings-126102700463_1.html"
+    },
+    {
+     "t": "5paisa",
+     "u": "https://www.5paisa.com/blog/sona-blw-precision-forgings-posts-35-revenue-growth-as-bevs-reach-51-of-automotive-revenue"
+    },
+    {
+     "t": "Q2 transcript",
+     "u": "https://stockanalysis.com/quote/nse/SONACOMS/transcripts/707879-q2-26-27/"
+    }
+   ],
+   "s": {
+    "Valuation": 4,
+    "Growth": 9,
+    "Balance sheet": 8,
+    "Governance": 8,
+    "News tone": 9
+   },
+   "score": 7.4,
+   "lean": "Hold",
+   "leanNote": "Its score (7.4) is a Buy on the numbers, but it was your largest position (about 15% of the portfolio), so adding more raises concentration. Hold fits."
+  },
+  "TIPSMUSIC.NS": {
+   "f": [
+    "Q2 FY27 revenue up 35% to ₹120 cr; profit after tax up 23% to ₹65.5 cr. Operating margin about 70%.",
+    "Interim dividend of ₹6.50 per share. Stock up about 41% in a year and 135% in three years.",
+    "Digital share of revenue was 71%, down from 75% in the previous quarter."
+   ],
+   "c": [
+    "FY27 revenue growth guidance raised to 22–23%; first half was already up 28%.",
+    "Content spending of ₹90–100 cr planned for the year; YouTube Shorts launch expected in Q4."
+   ],
+   "r": [
+    "Content cost nearly doubled in the quarter.",
+    "Promoter-linked Tips Films is a related party, per Screener. Check related-party dealings in filings."
+   ],
+   "chg": "Digital share falling further, or content spending not turning into growth.",
+   "L": [
+    {
+     "t": "Business Standard",
+     "u": "https://www.business-standard.com/markets/news/tips-music-zooms-10-to-hit-52-wk-high-after-q2-nos-6-50-share-dividend-126101600665_1.html"
+    },
+    {
+     "t": "Concall summary",
+     "u": "https://www.sovrenn.com/knowledge/tips-music-concall-q2-fy27-results-35-revenue-growth-digital-share-hits-71-outlook"
+    },
+    {
+     "t": "Screener",
+     "u": "https://www.screener.in/company/TIPSMUSIC/consolidated"
+    }
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 8,
+    "Balance sheet": 8,
+    "Governance": 6,
+    "News tone": 8
+   },
+   "score": 6.9,
+   "lean": "Hold"
+  },
+  "GOLDCASE.NS": {
+   "f": [
+    "24K gold was about ₹1,24,340 per 10 g on 2 Dec 2026, down ₹420 that day (India Infoline).",
+    "Reports tie recent pressure to the RBI hike and expectations of a US Fed rate hike at its 8–9 Dec meeting.",
+    "Emkay called the correction an accumulation opportunity for the medium to long term."
+   ],
+   "c": [],
+   "r": [
+    "Sources disagree on recent gold levels and the size of recent moves, so check MCX or IBJA rates directly.",
+    "Rate hikes make non-yielding gold less attractive in the short term."
+   ],
+   "chg": "Not scored. It is an allocation decision: decide the share of gold you want, then compare with the 11% it is now.",
+   "L": [
+    {
+     "t": "India Infoline",
+     "u": "https://www.indiainfoline.com/news/gold/gold-and-silver-price-today-gold-slips-420-10-grams-silver-declines-by-1830-1kg"
+    },
+    {
+     "t": "Outlook Money",
+     "u": "https://www.outlookmoney.com/invest/impact-on-gold-amid-us-rate-hike-fears"
+    },
+    {
+     "t": "Emkay (FPJ)",
+     "u": "https://www.freepressjournal.in/business/gold-and-silver-price-correction-offers-accumulation-opportunity-as-medium-to-long-term-outlook-remains-positive-emkay-report"
+    }
+   ],
+   "lean": "Not scored"
+  },
+  "UJJIVANSFB.NS": {
+   "f": [
+    "Q2 FY27 profit ₹365 cr, up 200% from a weak year-ago quarter. Net interest income up 35% to ₹1,244 cr.",
+    "Gross loan book up 32% to ₹45,699 cr; deposits up 29% to ₹50,649 cr.",
+    "Board approved a ₹409 cr share issue to IFC and three insurers (needs shareholder approval)."
+   ],
+   "c": [
+    "Management targets secured loans at 56% of the book by FY27 end.",
+    "Cost of funds may rise as deposits reprice."
+   ],
+   "r": [
+    "The bank has an interim CEO (Carol Furtado). Watch for a permanent appointment.",
+    "Asset quality sources differ: gross NPA 2.10% in one summary, 1.2% in another. Check the bank’s filing."
+   ],
+   "chg": "Credit costs rising again in microfinance, or a delay naming a permanent CEO.",
+   "L": [
+    {
+     "t": "Company release",
+     "u": "https://www.ujjivansfb.bank.in/press-release/Board-approves-Capital-infusion-through-Preferential-allotment-16-10-2026"
+    },
+    {
+     "t": "Business update",
+     "u": "https://www.psuconnect.in/financial/ujjivan-sfb-gross-loan-book-jumps-32-yoy-to-45-699-cr"
+    },
+    {
+     "t": "Concall summary",
+     "u": "https://www.sovrenn.com/knowledge/ujjivan-small-finance-bank-concall-q2-fy27-results-capital-raise-of-rs-409-cr-microbanking-growth-outlook"
+    }
+   ],
+   "s": {
+    "Valuation": 6,
+    "Growth": 8,
+    "Balance sheet": 6,
+    "Governance": 6,
+    "News tone": 7
+   },
+   "score": 6.6,
+   "lean": "Hold"
+  },
+  "MASFIN.NS": {
+   "f": [
+    "Q2 FY27 assets under management up 23% to ₹17,043 cr; profit after tax up 26% to ₹115 cr.",
+    "P/E about 11 and P/B about 1.4 (Rupeezy). Stock is down about 18% in a year and 26% below its 52-week high.",
+    "Operating margin fell to 69.0% from 72.1% a year earlier; interest takes 62% of operating profit."
+   ],
+   "c": [
+    "The Q2 call’s tone was rated cautious by Rupeezy.",
+    "Brokerage InCred kept an Add rating with a ₹400 target in late October."
+   ],
+   "r": [
+    "Heavy dependence on borrowing, which matters after the rate hike.",
+    "Share price weak despite growth: the market is worried about margins."
+   ],
+   "chg": "Operating margin recovering, or borrowing costs rising faster than lending yields.",
+   "L": [
+    {
+     "t": "Q2 results (FPJ)",
+     "u": "https://www.freepressjournal.in/business/mas-financial-services-posts-strong-q2-fy27-results-consolidated-aum-hits-17042-crore-pat-at-115-crore"
+    },
+    {
+     "t": "Rupeezy",
+     "u": "https://rupeezy.in/stocks/eq/MASFIN"
+    },
+    {
+     "t": "Sovrenn",
+     "u": "https://www.sovrenn.com/financial-results/mas-financial-services?view=consolidated"
+    }
+   ],
+   "s": {
+    "Valuation": 7,
+    "Growth": 7,
+    "Balance sheet": 5,
+    "Governance": 7,
+    "News tone": 4
+   },
+   "score": 6.1,
+   "lean": "Hold"
+  },
+  "HOMEFIRST.NS": {
+   "f": [
+    "Q2 FY27 profit ₹170 cr, up 29%; assets under management up 27% to ₹18,010 cr. Record disbursements of ₹1,705 cr.",
+    "Gross NPA 1.74%, net NPA 1.34%; Stage 3 provision cover is 23.6%. Capital adequacy is 39.8%.",
+    "Stock was down about 16% over 12 months as of late October."
+   ],
+   "c": [
+    "FY27 targets stay at 25% AUM growth and a 15% exit return on equity.",
+    "PL Capital rates it Buy but calls margins a key monitorable."
+   ],
+   "r": [
+    "Housing loans are rate-sensitive: a 6% repo rate may squeeze spreads.",
+    "Provision cover on bad loans is modest."
+   ],
+   "chg": "Net interest margin falling, or gross NPA moving above 2%.",
+   "L": [
+    {
+     "t": "Q2 transcript",
+     "u": "https://stockanalysis.com/quote/nse/HOMEFIRST/transcripts/711345-q2-26-27/"
+    },
+    {
+     "t": "India IPO",
+     "u": "https://www.indiaipo.in/news/detail/home-first-finance-q2-results-net-profit-rises-29-to-170-crore-nii-up-29"
+    },
+    {
+     "t": "PL Capital",
+     "u": "https://www.plindia.com/?p=45221"
+    }
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 8,
+    "Balance sheet": 7,
+    "Governance": 7,
+    "News tone": 6
+   },
+   "score": 6.6,
+   "lean": "Hold"
+  },
+  "ANGELONE.NS": {
+   "f": [
+    "Q2 FY27 profit up 58% to ₹335 cr; operating margin 45.1% vs 34.5% a year earlier.",
+    "About 1.5 million new clients in the quarter; client base near 40 million. Average funding book ₹7,450 cr, up 40%.",
+    "Order volumes slowed: 366 million in Q2 vs 406 million in Q1. Stock was up about 28% year to date in October."
+   ],
+   "c": [
+    "Management kept its roughly 45% operating margin guidance.",
+    "A US stocks pilot has begun; recent SEBI rule changes are expected to help."
+   ],
+   "r": [
+    "Earnings depend on trading activity, which can fall in weak markets or when rates rise.",
+    "Rules on derivatives trading can change quickly."
+   ],
+   "chg": "Active clients or order volumes falling for two quarters, or new SEBI limits on derivatives.",
+   "L": [
+    {
+     "t": "5paisa",
+     "u": "https://www.5paisa.com/blog/angel-one-q2-fy27-earnings-margin-guidance"
+    },
+    {
+     "t": "Concall summary",
+     "u": "https://www.sovrenn.com/knowledge/angel-one-concall-q2-fy27-results-45-standalone-opm-guidance-us-stocks-pilot-commodities-boom"
+    },
+    {
+     "t": "Kotak Neo",
+     "u": "https://www.kotakneo.com/news/stocks/angel-one-share-price-in-focus-as-company-announces-q2-fy27-results/"
+    }
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 8,
+    "Balance sheet": 6,
+    "Governance": 7,
+    "News tone": 6
+   },
+   "score": 6.4,
+   "lean": "Hold"
+  },
+  "METROBRAND.NS": {
+   "f": [
+    "Q2 FY27 revenue up 12% to ₹730 cr; profit up 12% to ₹77 cr. EBITDA margin 27.1%, below its 30% full-year guidance.",
+    "1,053 stores. Sales per store grew only 1.4% (PL Capital). Management said festive sales shifted into Q3.",
+    "Inventory rose to ₹957 cr from ₹786 cr; working-capital days went from 83 to 97."
+   ],
+   "c": [
+    "Employee costs up 28%; sales-force pay structure to change.",
+    "Clarks exclusive stores planned for later in the year."
+   ],
+   "r": [
+    "Weak sales per store while costs rise.",
+    "Stock is about 23% below your purchase cost."
+   ],
+   "chg": "Festive-quarter results showing same-store growth and margin back near 30%.",
+   "L": [
+    {
+     "t": "Kotak Neo",
+     "u": "https://www.kotakneo.com/news/stocks/metro-brands-share-price-in-focus-as-company-announces-q2-fy27-results/"
+    },
+    {
+     "t": "PL Capital",
+     "u": "https://www.plindia.com/pl-research/metro-brands-metrobra-in-q2fy27-result-update-festival-season-begins-well-all-eyes-on-sustenance-hold/"
+    },
+    {
+     "t": "Call analysis",
+     "u": "https://compoundingai.in/market-news/metrobrand-q2-fy27-earnings-call"
+    }
+   ],
+   "s": {
+    "Valuation": 4,
+    "Growth": 6,
+    "Balance sheet": 6,
+    "Governance": 8,
+    "News tone": 5
+   },
+   "score": 5.6,
+   "lean": "Hold"
+  },
+  "FEDFINA.NS": {
+   "f": [
+    "Q2 FY27 profit up 63% to ₹130.8 cr; assets under management up 37% to ₹22,035 cr. Return on equity 17%.",
+    "Gold loans are 54% of assets (₹11,917 cr, up 77%). Gross NPA 1.8%.",
+    "Debt-to-equity 4.61, down from 4.89 after selling about ₹700 cr of gold loans."
+   ],
+   "c": [
+    "FY27 AUM growth guidance of 20–25% held; 150 more branches planned in H2.",
+    "Management says higher gold loan NPA is a lending-practice change, not extra risk."
+   ],
+   "r": [
+    "High debt, so a rate hike hits funding costs.",
+    "Concentrated in gold loans; a sharp gold price fall would matter."
+   ],
+   "chg": "Gold loan NPA rising for a second quarter, or debt-to-equity rising again.",
+   "L": [
+    {
+     "t": "Concall transcript (NSE)",
+     "u": "https://nsearchives.nseindia.com/corporate/FEDFINA_22102026192128_SEIntimationInvestormeettranscriptsigned.pdf"
+    },
+    {
+     "t": "Multibagg",
+     "u": "https://www.multibagg.ai/market-pulse/articles/fedbank-financial-q2-fy27-results-cmvapg8ja00042umt8k9a77k1"
+    },
+    {
+     "t": "ScanX",
+     "u": "https://scanx.trade/stock-market-news/companies/fedbank-financial-services-sets-q2fy27-earnings-call-oct-15/53124153"
+    }
+   ],
+   "s": {
+    "Valuation": 6,
+    "Growth": 9,
+    "Balance sheet": 4,
+    "Governance": 7,
+    "News tone": 7
+   },
+   "score": 6.6,
+   "lean": "Hold"
+  },
+  "BLUESTARCO.NS": {
+   "f": [
+    "Q2 FY27 revenue up 21% to ₹2,931 cr; profit up 25% to ₹124 cr, which includes a ₹23 cr one-off gain from selling the MedTech business.",
+    "Room AC unit segment margin dropped to 2.3% from 6.2%; input costs up about 18% since January vs price rises of about 13%.",
+    "Net cash ₹289 cr; order book about ₹7,229 cr, with data centres the main source of project orders."
+   ],
+   "c": [
+    "Targets about 25% room AC revenue growth and at least a 6.5% unitary margin for FY27.",
+    "A roughly 5% cost gap remains after the October price rise."
+   ],
+   "r": [
+    "First-half standalone profit fell to ₹108 cr from ₹178 cr.",
+    "Margin recovery depends on price rises holding through the festive and pre-summer seasons."
+   ],
+   "chg": "Unitary margin back above 5% in Q3, or further price rises not sticking.",
+   "L": [
+    {
+     "t": "5paisa",
+     "u": "https://www.5paisa.com/blog/blue-star-q2-fy27-results-profit-revenue"
+    },
+    {
+     "t": "Concall summary",
+     "u": "https://www.multibagg.ai/market-pulse/articles/blue-star-fy27-margin-recovery-concall-cmw3ky0bv006h2kqqhdtabgvj"
+    },
+    {
+     "t": "Q2 transcript",
+     "u": "https://stockanalysis.com/quote/bom/500067/transcripts/727122-q2-26-27/"
+    }
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 7,
+    "Balance sheet": 8,
+    "Governance": 8,
+    "News tone": 5
+   },
+   "score": 6.5,
+   "lean": "Hold"
+  }
+ }
+}
