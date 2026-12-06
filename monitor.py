@@ -15,19 +15,12 @@ from email.utils import parsedate_to_datetime
 
 import yfinance as yf
 
-# name, Yahoo symbol, search phrase, regex the headline must contain (None = no news alerts)
-HOLDINGS = [
-    ("Sona BLW Precision", "SONACOMS.NS", "Sona BLW Precision Forgings", r"Sona (BLW|Comstar)"),
-    ("Tips Music", "TIPSMUSIC.NS", "Tips Music", r"Tips Music"),
-    ("GOLDCASE gold ETF", "GOLDCASE.NS", "", None),
-    ("Ujjivan Small Finance Bank", "UJJIVANSFB.NS", "Ujjivan Small Finance Bank", r"Ujjivan"),
-    ("MAS Financial Services", "MASFIN.NS", "MAS Financial Services", r"MAS Financial"),
-    ("Home First Finance", "HOMEFIRST.NS", "Home First Finance Company", r"Home First"),
-    ("Angel One", "ANGELONE.NS", "Angel One", r"Angel One"),
-    ("Metro Brands", "METROBRAND.NS", "Metro Brands", r"Metro Brands"),
-    ("Fedbank Financial Services", "FEDFINA.NS", "Fedbank Financial Services", r"Fedbank"),
-    ("Blue Star", "BLUESTARCO.NS", "Blue Star Ltd", r"Blue Star"),
-]
+# Your stocks live in holdings.json (name, symbol, search; optional match).
+HOLDINGS = []
+for _h in json.load(open("holdings.json", encoding="utf-8")):
+    _ph = _h.get("search", "")
+    _m = _h.get("match") or (re.escape(" ".join(_ph.split()[:2])) if _ph else None)
+    HOLDINGS.append((_h["name"], _h["symbol"], _ph, _m))
 TRUSTED = {"moneycontrol.com", "economictimes.indiatimes.com", "business-standard.com",
            "livemint.com", "bseindia.com", "nseindia.com"}
 OFFICIAL = {"bseindia.com", "nseindia.com"}
