@@ -5,40 +5,63 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio monitor</title>
 <style>
-:root{--bg:#eef1f4;--card:#fff;--ink:#14202b;--mute:#5b6b7a;--line:#d6dde4;--up:#0f7b6c;--dn:#b3402f;--hi:#b3402f;--md:#a8690f}
-@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#17212c;--ink:#e8edf2;--mute:#9aa9b8;--line:#2a3846;--up:#4cc5b0;--dn:#ec7d6b;--hi:#ec7d6b;--md:#e0a64a}}
+:root{--bg:#eef1f4;--card:#fff;--ink:#14202b;--mute:#5b6b7a;--line:#d6dde4;--up:#0f7b6c;--dn:#b3402f;--md:#a8690f;--ac:#2b6cb0;--hb:#f8ecd6;--rb:#f6dfda}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#17212c;--ink:#e8edf2;--mute:#9aa9b8;--line:#2a3846;--up:#4cc5b0;--dn:#ec7d6b;--md:#e0a64a;--ac:#8fb0e6;--hb:#3a2d12;--rb:#3b1f1a}}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
 .w{max-width:760px;margin:0 auto;padding:18px 14px 40px}
-h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}
-.m{color:var(--mute);font-size:13px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}h3{font-size:14px;margin:14px 0 4px}
+.m{color:var(--mute);font-size:13px}a{color:var(--ac)}
 .c{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
 .r{display:flex;justify-content:space-between;gap:10px;font-weight:600}
 .up{color:var(--up)}.dn{color:var(--dn)}
 .c ul{margin:8px 0 0;padding-left:18px}.c li{margin-bottom:4px;font-size:14px}
-.a{border-left:5px solid var(--md)}.a.high{border-left-color:var(--hi)}
-a{color:#2b6cb0}@media (prefers-color-scheme:dark){a{color:#8fb0e6}}
+.a{border-left:5px solid var(--dn)}
+.macro{background:var(--rb);border-left:5px solid var(--dn);border-radius:6px;padding:10px 12px;margin:14px 0;font-size:14px}
+.tg{background:none;border:1px solid var(--line);color:var(--ac);border-radius:6px;padding:6px 10px;margin-top:10px;font:inherit;font-size:13.5px;cursor:pointer}
+.det{display:none;border-top:1px solid var(--line);margin-top:10px;padding-top:4px}.c.open .det{display:block}
+.lean{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--hb);color:var(--md);margin-left:6px}
+.bar{display:grid;grid-template-columns:104px 1fr 22px;gap:8px;align-items:center;font-size:13px;margin-top:6px}
+.t{height:7px;background:var(--line);border-radius:4px;overflow:hidden}.t i{display:block;height:100%}
 </style>
 </head>
 <body>
 <div class="w">
 <h1>Portfolio monitor</h1>
 <div class="m" id="up">Loading…</div>
+<div id="mc"></div>
 <h2>Recent alerts</h2><div id="al"></div>
 <h2>Holdings</h2><div id="hs"></div>
-<p class="m">Prices are delayed (Yahoo Finance); a price shows n/a if the data is stale. Only headlines from Moneycontrol, Economic Times, Business Standard, Mint, BSE and NSE that name the company are shown. Research aid only, not advice.</p>
+<p class="m" id="ft"></p>
 </div>
 <script>
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
-function link(u){return /^https:\/\//.test(u)?u:"#"}
-fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
-document.getElementById("up").textContent="Updated "+d.updated;
+function lk(u){return /^https:\/\//.test(u)?u:"#"}
+function ul(a){return a&&a.length?"<ul>"+a.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+"</ul>":""}
+function col(n){return n>=7?"var(--up)":n>=5?"var(--md)":"var(--dn)"}
+var t=Date.now();
+function j(u,fb){return fetch(u+"?"+t).then(function(r){return r.json()}).catch(function(){return fb})}
+Promise.all([j("data.json",null),j("analysis.json",{stocks:{}})]).then(function(r){
+var d=r[0],A=r[1];
+if(!d){document.getElementById("up").textContent="No data yet. Run the workflow once from the Actions tab.";return}
+document.getElementById("up").textContent="Prices and news updated "+d.updated;
+if(A.macro)document.getElementById("mc").innerHTML='<div class="macro"><b>'+esc(A.macro.title)+'</b><br>'+esc(A.macro.text)+' <a href="'+esc(lk(A.macro.url))+'" target="_blank" rel="noopener">Source</a></div>';
 document.getElementById("al").innerHTML=d.alerts.length?d.alerts.slice(0,12).map(function(a){
-return'<div class="c a high">'+esc(a.text)+'<div class="m">'+esc(a.at)+(a.link?' · <a href="'+esc(link(a.link))+'" target="_blank" rel="noopener">open</a>':"")+'</div></div>'}).join(""):'<div class="c m">No confirmed alerts. Silence means nothing confirmed.</div>';
-document.getElementById("hs").innerHTML=d.holdings.map(function(h){
-var p=h.day_pct,cls=p==null?"":p>=0?"up":"dn";
+return'<div class="c a">'+esc(a.text)+'<div class="m">'+esc(a.at)+(a.link?' · <a href="'+esc(lk(a.link))+'" target="_blank" rel="noopener">open</a>':"")+'</div></div>'}).join(""):'<div class="c m">No confirmed alerts. Silence means nothing confirmed.</div>';
+document.getElementById("hs").innerHTML=d.holdings.map(function(h,i){
+var p=h.day_pct,cls=p==null?"":p>=0?"up":"dn",s=A.stocks[h.symbol],det="";
+if(s){
+var bars=s.s?Object.keys(s.s).map(function(k){return'<div class="bar"><span>'+esc(k)+'</span><div class="t"><i style="width:'+s.s[k]*10+'%;background:'+col(s.s[k])+'"></i></div><b>'+s.s[k]+'</b></div>'}).join(""):"";
+det='<button class="tg" data-i="'+i+'" aria-expanded="false">Detailed analysis</button><div class="det"><div class="m" style="margin-top:8px">As of '+esc(A.asof)+'. Lean: <b>'+esc(s.lean)+'</b>'+(s.score?' (score '+s.score+'/10)':'')+'</div>'+
+(s.leanNote?'<p class="m" style="margin:4px 0 0">'+esc(s.leanNote)+'</p>':'')+
+'<h3>What the sources say</h3>'+ul(s.f)+(s.c&&s.c.length?'<h3>From the latest concall</h3>'+ul(s.c):'')+'<h3>Risks to watch</h3>'+ul(s.r)+
+(bars?'<h3>Checklist (my reading)</h3>'+bars:'')+'<h3>What would change the view</h3><p style="margin:0;font-size:14px">'+esc(s.chg)+'</p>'+
+'<p class="m" style="margin-top:10px">Sources: '+s.L.map(function(l){return'<a href="'+esc(lk(l.u))+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>'}).join(", ")+'</p></div>';
+}else det='<div class="m" style="margin-top:8px">No detailed analysis for this stock yet. Ask Claude to research it.</div>';
 return'<div class="c"><div class="r"><span>'+esc(h.name)+'</span><span>'+(h.price==null?"n/a":"₹"+h.price)+' <span class="'+cls+'">'+(p==null?"":(p>=0?"+":"")+p+"%")+'</span></span></div>'+
-(h.news.length?'<ul>'+h.news.slice(0,3).map(function(n){return'<li><a href="'+esc(link(n.link))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> <span class="m">'+esc(n.src)+'</span></li>'}).join("")+'</ul>':'<div class="m">No verified headlines in the last 2 days.</div>')+'</div>'}).join("");
-}).catch(function(){document.getElementById("up").textContent="No data yet. Run the workflow once from the Actions tab."});
+(h.news.length?'<ul>'+h.news.slice(0,3).map(function(n){return'<li><a href="'+esc(lk(n.link))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> <span class="m">'+esc(n.src)+'</span></li>'}).join("")+'</ul>':'<div class="m">No verified headlines in the last 2 days.</div>')+det+'</div>'}).join("");
+document.getElementById("ft").innerHTML='Prices are delayed (Yahoo Finance); a price shows n/a if the data is stale. Headlines come only from Moneycontrol, Economic Times, Business Standard, Mint, BSE and NSE. '+(A.note?esc(A.note)+' ':'')+(A.research_page?'<a href="'+esc(lk(A.research_page))+'" target="_blank" rel="noopener">Full research page</a>. ':'')+'Research aid only, not advice.';
+});
+document.addEventListener("click",function(e){var b=e.target.closest(".tg");if(b){b.setAttribute("aria-expanded",b.parentNode.classList.toggle("open"))}});
 </script>
 </body>
 </html>
