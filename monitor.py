@@ -109,7 +109,7 @@ def telegram(text):
     get(f"https://api.telegram.org/bot{tok}/sendMessage", body)
 
 
-if _name_ == "_main_":
+if __name__ == "__main__":
     first_run = not os.path.exists("state.json")
     state = {"seen": [], "alerts": []} if first_run else json.load(open("state.json"))
     seen, new_alerts, holdings = set(state["seen"]), [], []
