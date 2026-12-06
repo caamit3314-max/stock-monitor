@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio monitor</title>
+<style>
+:root{--bg:#eef1f4;--card:#fff;--ink:#14202b;--mute:#5b6b7a;--line:#d6dde4;--up:#0f7b6c;--dn:#b3402f;--hi:#b3402f;--md:#a8690f}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1720;--card:#17212c;--ink:#e8edf2;--mute:#9aa9b8;--line:#2a3846;--up:#4cc5b0;--dn:#ec7d6b;--hi:#ec7d6b;--md:#e0a64a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.w{max-width:760px;margin:0 auto;padding:18px 14px 40px}
+h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}
+.m{color:var(--mute);font-size:13px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 14px;margin-bottom:10px}
+.r{display:flex;justify-content:space-between;gap:10px;font-weight:600}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.c ul{margin:8px 0 0;padding-left:18px}.c li{margin-bottom:4px;font-size:14px}
+.a{border-left:5px solid var(--md)}.a.high{border-left-color:var(--hi)}
+a{color:#2b6cb0}@media (prefers-color-scheme:dark){a{color:#8fb0e6}}
+</style>
+</head>
+<body>
+<div class="w">
+<h1>Portfolio monitor</h1>
+<div class="m" id="up">Loading…</div>
+<h2>Recent alerts</h2><div id="al"></div>
+<h2>Holdings</h2><div id="hs"></div>
+<p class="m">Prices are delayed (Yahoo Finance); a price shows n/a if the data is stale. Only headlines from Moneycontrol, Economic Times, Business Standard, Mint, BSE and NSE that name the company are shown. Research aid only, not advice.</p>
+</div>
+<script>
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+function link(u){return /^https:\/\//.test(u)?u:"#"}
+fetch("data.json?"+Date.now()).then(function(r){return r.json()}).then(function(d){
+document.getElementById("up").textContent="Updated "+d.updated;
+document.getElementById("al").innerHTML=d.alerts.length?d.alerts.slice(0,12).map(function(a){
+return'<div class="c a high">'+esc(a.text)+'<div class="m">'+esc(a.at)+(a.link?' · <a href="'+esc(link(a.link))+'" target="_blank" rel="noopener">open</a>':"")+'</div></div>'}).join(""):'<div class="c m">No confirmed alerts. Silence means nothing confirmed.</div>';
+document.getElementById("hs").innerHTML=d.holdings.map(function(h){
+var p=h.day_pct,cls=p==null?"":p>=0?"up":"dn";
+return'<div class="c"><div class="r"><span>'+esc(h.name)+'</span><span>'+(h.price==null?"n/a":"₹"+h.price)+' <span class="'+cls+'">'+(p==null?"":(p>=0?"+":"")+p+"%")+'</span></span></div>'+
+(h.news.length?'<ul>'+h.news.slice(0,3).map(function(n){return'<li><a href="'+esc(link(n.link))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> <span class="m">'+esc(n.src)+'</span></li>'}).join("")+'</ul>':'<div class="m">No verified headlines in the last 2 days.</div>')+'</div>'}).join("");
+}).catch(function(){document.getElementById("up").textContent="No data yet. Run the workflow once from the Actions tab."});
+</script>
+</body>
+</html>
