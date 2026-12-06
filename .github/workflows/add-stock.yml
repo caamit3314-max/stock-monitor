@@ -1,0 +1,44 @@
+name: Manage stocks
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: monitor
+  cancel-in-progress: false
+jobs:
+  manage:
+    # Only the repository owner can change the list, and only with these two title prefixes
+    if: github.event.issue.user.login == github.repository_owner && (startsWith(github.event.issue.title, 'ADD:') || startsWith(github.event.issue.title, 'REMOVE:'))
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install yfinance
+      - name: Update list
+        run: python manage_stock.py
+        env:
+          TITLE: ${{ github.event.issue.title }}
+      - name: Refresh data
+        run: python monitor.py
+        env:
+          TG_TOKEN: ${{ secrets.TG_TOKEN }}
+          TG_CHAT: ${{ secrets.TG_CHAT }}
+      - name: Save data
+        run: |
+          git config user.name "monitor-bot"
+          git config user.email "monitor-bot@users.noreply.github.com"
+          git add holdings.json data.json state.json
+          git diff --cached --quiet || (git commit -m "update stock list" && git pull --rebase && git push)
+      - name: Reply and close
+        run: |
+          gh issue comment "$NUM" --body-file result.txt
+          gh issue close "$NUM"
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUM: ${{ github.event.issue.number }}
