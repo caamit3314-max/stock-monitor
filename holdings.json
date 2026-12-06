@@ -1,0 +1,12 @@
+[
+ {"name": "Sona BLW Precision", "symbol": "SONACOMS.NS", "search": "Sona BLW Precision Forgings", "match": "Sona (BLW|Comstar)"},
+ {"name": "Tips Music", "symbol": "TIPSMUSIC.NS", "search": "Tips Music"},
+ {"name": "GOLDCASE gold ETF", "symbol": "GOLDCASE.NS", "search": ""},
+ {"name": "Ujjivan Small Finance Bank", "symbol": "UJJIVANSFB.NS", "search": "Ujjivan Small Finance Bank", "match": "Ujjivan"},
+ {"name": "MAS Financial Services", "symbol": "MASFIN.NS", "search": "MAS Financial Services", "match": "MAS Financial"},
+ {"name": "Home First Finance", "symbol": "HOMEFIRST.NS", "search": "Home First Finance Company", "match": "Home First"},
+ {"name": "Angel One", "symbol": "ANGELONE.NS", "search": "Angel One"},
+ {"name": "Metro Brands", "symbol": "METROBRAND.NS", "search": "Metro Brands"},
+ {"name": "Fedbank Financial Services", "symbol": "FEDFINA.NS", "search": "Fedbank Financial Services", "match": "Fedbank"},
+ {"name": "Blue Star", "symbol": "BLUESTARCO.NS", "search": "Blue Star Ltd", "match": "Blue Star"}
+]
