@@ -31,6 +31,10 @@ h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}h3{font-siz
 <div id="mc"></div>
 <h2>Recent alerts</h2><div id="al"></div>
 <h2>Holdings</h2><div id="hs"></div>
+<h2>Add or remove a stock</h2>
+<div class="c"><input id="nm" type="text" maxlength="60" placeholder="Company name or symbol, e.g. Infosys" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit">
+<div style="margin-top:8px"><button class="tg" id="ad" style="margin-top:0">Add</button> <button class="tg" id="rm" style="margin-top:0">Remove</button></div>
+<div class="m" style="margin-top:8px">This opens a GitHub page. Tap <b>Submit new issue</b> and the list updates in about a minute. You must be signed in to your GitHub account.</div></div>
 <p class="m" id="ft"></p>
 </div>
 <script>
@@ -61,6 +65,8 @@ return'<div class="c"><div class="r"><span>'+esc(h.name)+'</span><span>'+(h.pric
 (h.news.length?'<ul>'+h.news.slice(0,3).map(function(n){return'<li><a href="'+esc(lk(n.link))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> <span class="m">'+esc(n.src)+'</span></li>'}).join("")+'</ul>':'<div class="m">No verified headlines in the last 2 days.</div>')+det+'</div>'}).join("");
 document.getElementById("ft").innerHTML='Prices are delayed (Yahoo Finance); a price shows n/a if the data is stale. Headlines come only from Moneycontrol, Economic Times, Business Standard, Mint, BSE and NSE. '+(A.note?esc(A.note)+' ':'')+(A.research_page?'<a href="'+esc(lk(A.research_page))+'" target="_blank" rel="noopener">Full research page</a>. ':'')+'Research aid only, not advice.';
 });
+function go(k){var v=document.getElementById("nm").value.trim();if(!v)return;var o=location.hostname.split(".")[0],r=location.pathname.split("/")[1];window.open("https://github.com/"+o+"/"+r+"/issues/new?title="+encodeURIComponent(k+": "+v)+"&body="+encodeURIComponent("Sent from the dashboard. Just tap Submit new issue."),"_blank","noopener")}
+document.getElementById("ad").onclick=function(){go("ADD")};document.getElementById("rm").onclick=function(){go("REMOVE")};
 document.addEventListener("click",function(e){var b=e.target.closest(".tg");if(b){b.setAttribute("aria-expanded",b.parentNode.classList.toggle("open"))}});
 </script>
 </body>
