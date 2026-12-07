@@ -1,46 +1,46 @@
 {
- "updated": "07 Dec 2026, 13:42 IST",
+ "updated": "07 Dec 2026, 15:21 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 981.65,
-   "day_pct": 2.42,
+   "price": 975.95,
+   "day_pct": 1.82,
    "news": []
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 807.05,
-   "day_pct": -0.71,
+   "price": 810.2,
+   "day_pct": -0.33,
    "news": []
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.24,
-   "day_pct": 3.85,
+   "price": 20.18,
+   "day_pct": 3.54,
    "news": []
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.75,
-   "day_pct": -1.01,
+   "price": 53.87,
+   "day_pct": -0.79,
    "news": []
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 246.0,
-   "day_pct": -1.38,
+   "price": 245.35,
+   "day_pct": -1.64,
    "news": []
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 942.75,
-   "day_pct": -1.54,
+   "price": 949.4,
+   "day_pct": -0.85,
    "news": [
     {
      "title": "Home First Finance Company India Ltd SDD - Shareholding Patterns, Homefirst SDD - Shareholding Patterns",
@@ -54,9 +54,16 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 380.85,
-   "day_pct": -2.21,
+   "price": 383.6,
+   "day_pct": -1.5,
    "news": [
+    {
+     "title": "Angel One shares fall 2% as gross client acquisitions fall 19% YoY",
+     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1A3dVNyTEVva0Vxd09xUTRaZTVSbnFSRERtUDJMZi1BdUFZMjcyYlMxbVI4OEtPeU1kamloNmZpY2dtbXV2aFR4WUlSN2dHaGdCUkZGc3ZNZVExQnBUd0h4Rnp5bkxRRHRQcGh2WHgtZUdBdnI3UV9NVVZpSVJ6NUNqcGVnS1Z3UkQ3VHg3WnVsUjA3OGZzQmVxdFpTbnoxMnhESHRIV01pQzBKM3AxNTBpREtXbExxdGs5UElKbWFhbTctVWt0MA?oc=5",
+     "when": "2026-12-07T09:13:01+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    },
     {
      "title": "Nifty turns indecisive, 25,500 key support; BDL among top picks: Angel One",
      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU0hjeXFTMmlsWWVia1czcnFRVVhKNkNTODA1UTN4dzlqUW0wblFzUXNoRXBvcFVIalVZdkVkZXpWLURtVzVGb2s5OXp5SktQUDNyMmlqTEFTWEVCa2cwVGU4T3BYWDh0V25CTDRVMng3bXZWS3BSUFJxQWE4amR2UTAza0w1ZGZ3U0pYcllkdzdabTBPLTJFVEEwZ25DazlVV0pOZmxyQVE2am5jRmlwdHZmdHcxN2ZJeFJzeFpLbjBQMl9JY2tKbTRjaHpVR3JOeXFtMEZaS29aQlhIZkdiUHFyZzQ2eFHSAewBQVVfeXFMT3d6ek1UTGdpVFZHb213blBjV2VZcWhSREE5VUJrdFF2QWlCRjBvOVVjTGNnbG9vR1hZZ05BRTZKWHgzUDFHeVJQZ2g1WW9zemxRajlfRVFDQmVwQkJST0FDaXdOZFNjbWpSeGd6M2VRR3RXZXlDSXgyNWRwZHRwdVZqZnR3VXNOS0pVNTdIa29qM0d1QzRXR3FxN3BKLWZaYkRSOWhpa21HSDNSbTRYY0h1aFRLVl9ZWmhKRXBla25lWkZVZ1l3dW5mdUlqRHFTbTRSQXhwT2dTcVZBQnBCTTdtLW1jS0Ytd3NHWjg?oc=5",
@@ -76,22 +83,22 @@
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.54,
-   "day_pct": 0.23,
+   "price": 128.0,
+   "day_pct": -0.19,
    "news": []
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1762.1,
-   "day_pct": -0.05,
+   "price": 1767.7,
+   "day_pct": 0.27,
    "news": []
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 139.61,
-   "day_pct": 4.6,
+   "price": 138.72,
+   "day_pct": 3.93,
    "news": [
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
