@@ -8,5 +8,6 @@
  {"name": "Angel One", "symbol": "ANGELONE.NS", "search": "Angel One"},
  {"name": "Metro Brands", "symbol": "METROBRAND.NS", "search": "Metro Brands"},
  {"name": "Fedbank Financial Services", "symbol": "FEDFINA.NS", "search": "Fedbank Financial Services", "match": "Fedbank"},
- {"name": "Blue Star", "symbol": "BLUESTARCO.NS", "search": "Blue Star Ltd", "match": "Blue Star"}
+ {"name": "Blue Star", "symbol": "BLUESTARCO.NS", "search": "Blue Star Ltd", "match": "Blue Star"},
+ {"name": "Sula Vineyards", "symbol": "SULA.NS", "search": "Sula Vineyards"}
 ]

@@ -1,54 +1,46 @@
 {
- "updated": "07 Dec 2026, 07:43 IST",
+ "updated": "07 Dec 2026, 10:03 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 958.5,
-   "day_pct": -1.08,
+   "price": 983.3,
+   "day_pct": 2.59,
    "news": []
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 812.85,
-   "day_pct": 1.32,
-   "news": [
-    {
-     "title": "Tips Music MD Kumar Taurani on betting on evergreen hits and rolling with the punches",
-     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQU3hmRWJfUUdYckx4X3hTN0ZQV0hQRzkyMm4zcVVaa01VX3FDdmJpQ1BuTEs4b2lYRHB5a0pfVlJLT2wyZmJRcE5jZTllVlhWeU84b0ZvbVI5RzhCUXVVTEVJbkhBOW9GOGxXcktCd1dUR3FMR09WWWNUSGszZHFKRlZOQlM1cHRtcFktSHFDc3dValdha29jZ05UeExScE9IRWxYbnBtOGlDem9pTVNPYUR4MTN0ellMSGpiSNIBwgFBVV95cUxNZURqSDFBVmpUSV9ESjh1RmZjeXVUOUlFQVhsMVkxWGlLVHEwNERsb0dKa05RbDRRZ0ZBUGlYbEdUNlFKVVM3bjN0bFEyRjhuV2JPOXZLSmFLWUIxaGN2dkw1M2F0aXJZSGoydzFuVy1GM3ZqcXZ1Q3dpbVZ4eUZDOFdxekY2d3IyRXNFcVdiY2dwQjFxNkkzX2VCNFRVN0dSNGZQSVJMMmg1WmNHLVQwUGFXM2s3Zm00cWpGcThCXzBVZw?oc=5",
-     "when": "2026-12-05T03:31:05+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
-    }
-   ]
+   "price": 820.75,
+   "day_pct": 0.97,
+   "news": []
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.49,
-   "day_pct": -1.17,
+   "price": 20.1,
+   "day_pct": 3.13,
    "news": []
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 54.3,
-   "day_pct": -0.59,
+   "price": 54.01,
+   "day_pct": -0.53,
    "news": []
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 249.45,
-   "day_pct": -0.02,
+   "price": 245.55,
+   "day_pct": -1.56,
    "news": []
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 957.5,
-   "day_pct": -0.73,
+   "price": 950.7,
+   "day_pct": -0.71,
    "news": [
     {
      "title": "Home First Finance Company India Ltd SDD - Shareholding Patterns, Homefirst SDD - Shareholding Patterns",
@@ -62,31 +54,60 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 389.45,
-   "day_pct": -1.03,
-   "news": []
+   "price": 382.45,
+   "day_pct": -1.8,
+   "news": [
+    {
+     "title": "Nifty turns indecisive, 25,500 key support; BDL among top picks: Angel One",
+     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU0hjeXFTMmlsWWVia1czcnFRVVhKNkNTODA1UTN4dzlqUW0wblFzUXNoRXBvcFVIalVZdkVkZXpWLURtVzVGb2s5OXp5SktQUDNyMmlqTEFTWEVCa2cwVGU4T3BYWDh0V25CTDRVMng3bXZWS3BSUFJxQWE4amR2UTAza0w1ZGZ3U0pYcllkdzdabTBPLTJFVEEwZ25DazlVV0pOZmxyQVE2am5jRmlwdHZmdHcxN2ZJeFJzeFpLbjBQMl9JY2tKbTRjaHpVR3JOeXFtMEZaS29aQlhIZkdiUHFyZzQ2eFHSAewBQVVfeXFMT3d6ek1UTGdpVFZHb213blBjV2VZcWhSREE5VUJrdFF2QWlCRjBvOVVjTGNnbG9vR1hZZ05BRTZKWHgzUDFHeVJQZ2g1WW9zemxRajlfRVFDQmVwQkJST0FDaXdOZFNjbWpSeGd6M2VRR3RXZXlDSXgyNWRwZHRwdVZqZnR3VXNOS0pVNTdIa29qM0d1QzRXR3FxN3BKLWZaYkRSOWhpa21HSDNSbTRYY0h1aFRLVl9ZWmhKRXBla25lWkZVZ1l3dW5mdUlqRHFTbTRSQXhwT2dTcVZBQnBCTTdtLW1jS0Ytd3NHWjg?oc=5",
+     "when": "2026-12-07T02:20:53+00:00",
+     "src": "Business Standard",
+     "dom": "business-standard.com"
+    }
+   ]
   },
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 820.35,
-   "day_pct": -0.59,
+   "price": 825.7,
+   "day_pct": 0.65,
    "news": []
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.25,
-   "day_pct": -1.58,
+   "price": 127.84,
+   "day_pct": -0.32,
    "news": []
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1763.0,
-   "day_pct": 0.17,
+   "price": 1734.2,
+   "day_pct": -1.63,
    "news": []
+  },
+  {
+   "name": "Sula Vineyards",
+   "symbol": "SULA.NS",
+   "price": 144.8,
+   "day_pct": 8.49,
+   "news": [
+    {
+     "title": "Sula Vineyards Share Price, Sula Vineyards Stock Price, Sula Vineyards Ltd. Stock Price, Share Price, Live BSE/NSE, Sula Vineyards Ltd. Bids Offers. Buy/Sell Sula Vineyards Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcll1cmlHR1owYUhOcVZmVjRxM25DQW9mOFpxVUstX2FkV3Vnd0xNcGJuVkR3UGpQOE0xMU4zbzNHSEVBWjJZb2s2eEY1dEszN1NBdWt5emZTQW9ZajFOYU44RVNjcTlnMEs4T2Q1Q1hLcUw2NTRwMUU3R0dGQUJwTFEzV0Fsdkp1YVNvYWpndW01TUhQU1E?oc=5",
+     "when": "2026-12-06T17:20:12+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ]
   }
  ],
- "alerts": []
+ "alerts": [
+  {
+   "text": "Sula Vineyards: price +8.5% in a day (₹144.8). Check the news before acting.",
+   "link": "",
+   "at": "07 Dec 2026, 10:03 IST"
+  }
+ ]
 }
