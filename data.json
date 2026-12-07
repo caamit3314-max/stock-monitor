@@ -1,39 +1,39 @@
 {
- "updated": "07 Dec 2026, 15:21 IST",
+ "updated": "07 Dec 2026, 17:01 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 975.95,
-   "day_pct": 1.82,
+   "price": 979.0,
+   "day_pct": 2.14,
    "news": []
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 810.2,
-   "day_pct": -0.33,
+   "price": 809.2,
+   "day_pct": -0.45,
    "news": []
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.18,
-   "day_pct": 3.54,
+   "price": 20.2,
+   "day_pct": 3.64,
    "news": []
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.87,
-   "day_pct": -0.79,
+   "price": 54.28,
+   "day_pct": -0.04,
    "news": []
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 245.35,
-   "day_pct": -1.64,
+   "price": 245.15,
+   "day_pct": -1.72,
    "news": []
   },
   {
@@ -41,21 +41,13 @@
    "symbol": "HOMEFIRST.NS",
    "price": 949.4,
    "day_pct": -0.85,
-   "news": [
-    {
-     "title": "Home First Finance Company India Ltd SDD - Shareholding Patterns, Homefirst SDD - Shareholding Patterns",
-     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcUVlV0ZpQ2pxVXphRzAyUEl6UlF0QUdTSVR1RUM3dEFrZVhZSUJrVTh3QjdlVDhkVS03ajhYaFJIemozOEpKcXdncWptZHI1WVZiTmlBanowZHZEZW93MENJVnI0cjdJaG01SVdsRFJTYkIyRHlqcUtUTF9tTmlkR0dnZmpwM0I5b19mcy1lZlVhTjMtV3dBNUpSWElfNy1mYTZ1Y0RPWTZqSTF3MWhRWVVWcU1mRHFHdDFjbWZvbTY?oc=5",
-     "when": "2026-12-05T11:19:33+00:00",
-     "src": "BSE India",
-     "dom": "bseindia.com"
-    }
-   ]
+   "news": []
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 383.6,
-   "day_pct": -1.5,
+   "price": 384.5,
+   "day_pct": -1.27,
    "news": [
     {
      "title": "Angel One shares fall 2% as gross client acquisitions fall 19% YoY",
@@ -76,30 +68,37 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 825.0,
-   "day_pct": 0.57,
+   "price": 825.1,
+   "day_pct": 0.58,
    "news": []
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.0,
-   "day_pct": -0.19,
+   "price": 128.1,
+   "day_pct": -0.12,
    "news": []
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1767.7,
-   "day_pct": 0.27,
+   "price": 1759.2,
+   "day_pct": -0.22,
    "news": []
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 138.72,
-   "day_pct": 3.93,
+   "price": 138.25,
+   "day_pct": 3.58,
    "news": [
+    {
+     "title": "Sula Vineyards Share Price Today, Sula Vineyards Stock Price Live NSE/BSE Updates",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0o4bXV2NlhjR1VxaWwzRTkya19XSXZBRDRpMlJKRmoxTHlseXlVdFFwZEUyRjZDdlYzXzBFTGZieThRdW1aYmdKb2RMX2s3Z1k1c3RNcGN1a3JhcVFIR1NENkJ2TnhkMWdJUERGVjhDUzdJR3gyaWdTNElKaGFiR0RqYUNaQ2hJWHFwTQ?oc=5",
+     "when": "2026-12-07T09:41:44+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
+    },
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUzRVWWJLZWp2S0ozeG4tUDItWjliYThGbURyMjZnRFV0NkhFUHBvZVQzVW9QRHg1WWpkVnVrRzZXVmp2cTlEN0J6ajhhRzBXZlJhV3pXQ2VVa2dXY21vYjJWNmVaN3VuMlBNbnJzVnJLcVcxUGlNRGVQV3JoMUx3U3RQYkFfRkp2OXh3LTFRanBUc3VObTFjMmFaUklwVE1LSmRjLVpyNExhUXhxVnU3R09sT2tubXg0UWZEc01JT2w5RnBpWVMzVGUzYjlwVlppMklzc0dfM1QwcENTLWhJSDdBb3bSAeoBQVVfeXFMTzc2aXNzNXRiaDlOTWtxNzAyb0tVRlhBQkdrZC05R1l0QmVPeUNZdHNVYWFDS0IyUVZuSndBNDA3QzlEV2JRa1pHbGZGLUV0Y2ZDNy1uaXVUVF9WSmxyLU1UZXRGQnFMallkVC1aTld3c25aRXpaaVRKWVZySjRTLXc2ckVMSDVUcDNZQVpVVW40Z0dtdDNuUnZtOVBpb21uRmhRbEhDQURQOURDOXNoak8zejc1dGc3clpGUTVsdUVGRzVydGhxMWtzNGUwY1dVVXpCS2dNVldSb0xGMHpSekktR3pPMUNZMnV3?oc=5",
