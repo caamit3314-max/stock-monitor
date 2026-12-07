@@ -1,46 +1,46 @@
 {
- "updated": "07 Dec 2026, 11:14 IST",
+ "updated": "07 Dec 2026, 13:42 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 986.0,
-   "day_pct": 2.87,
+   "price": 981.65,
+   "day_pct": 2.42,
    "news": []
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 817.8,
-   "day_pct": 0.61,
+   "price": 807.05,
+   "day_pct": -0.71,
    "news": []
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.05,
-   "day_pct": 2.87,
+   "price": 20.24,
+   "day_pct": 3.85,
    "news": []
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 54.15,
-   "day_pct": -0.28,
+   "price": 53.75,
+   "day_pct": -1.01,
    "news": []
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 244.05,
-   "day_pct": -2.16,
+   "price": 246.0,
+   "day_pct": -1.38,
    "news": []
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 950.85,
-   "day_pct": -0.69,
+   "price": 942.75,
+   "day_pct": -1.54,
    "news": [
     {
      "title": "Home First Finance Company India Ltd SDD - Shareholding Patterns, Homefirst SDD - Shareholding Patterns",
@@ -54,8 +54,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 377.65,
-   "day_pct": -3.03,
+   "price": 380.85,
+   "day_pct": -2.21,
    "news": [
     {
      "title": "Nifty turns indecisive, 25,500 key support; BDL among top picks: Angel One",
@@ -76,22 +76,22 @@
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 127.58,
-   "day_pct": -0.52,
+   "price": 128.54,
+   "day_pct": 0.23,
    "news": []
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1751.1,
-   "day_pct": -0.67,
+   "price": 1762.1,
+   "day_pct": -0.05,
    "news": []
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 140.45,
-   "day_pct": 5.23,
+   "price": 139.61,
+   "day_pct": 4.6,
    "news": [
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
