@@ -1,19 +1,19 @@
 {
- "updated": "08 Dec 2026, 10:35 IST",
+ "updated": "08 Dec 2026, 10:39 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 981.0,
-   "day_pct": 0.2,
+   "price": 981.2,
+   "day_pct": 0.22,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 800.45,
-   "day_pct": -1.53,
+   "price": 800.9,
+   "day_pct": -1.47,
    "news": [
     {
      "title": "TIPS MUSIC LIMITED",
@@ -28,16 +28,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.14,
-   "day_pct": 3.34,
+   "price": 20.09,
+   "day_pct": 3.08,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 54.15,
-   "day_pct": -0.28,
+   "price": 54.21,
+   "day_pct": -0.17,
    "news": [],
    "results": null
   },
@@ -52,16 +52,16 @@
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 951.3,
-   "day_pct": -0.65,
+   "price": 951.4,
+   "day_pct": -0.64,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 383.2,
-   "day_pct": -0.34,
+   "price": 382.9,
+   "day_pct": -0.42,
    "news": [
     {
      "title": "Groww adds nearly 96,000 active clients in November; Angel One retains second spot",
@@ -90,32 +90,32 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 822.95,
-   "day_pct": 0.32,
+   "price": 823.05,
+   "day_pct": 0.33,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 131.11,
-   "day_pct": 2.35,
+   "price": 130.88,
+   "day_pct": 2.17,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1786.6,
-   "day_pct": 1.34,
+   "price": 1787.3,
+   "day_pct": 1.38,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 137.7,
-   "day_pct": -0.4,
+   "price": 138.03,
+   "day_pct": -0.16,
    "news": [
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
@@ -144,40 +144,40 @@
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1533.7,
-   "day_pct": 0.41,
+   "price": 1535.0,
+   "day_pct": 0.49,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.82,
-   "day_pct": 4.63,
+   "price": 15.79,
+   "day_pct": 4.43,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 667.2,
-   "day_pct": 1.08,
+   "price": 666.55,
+   "day_pct": 0.98,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 533.55,
-   "day_pct": -0.07,
+   "price": 533.1,
+   "day_pct": -0.16,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 214.25,
-   "day_pct": 0.34,
+   "price": 213.95,
+   "day_pct": 0.2,
    "news": [
     {
      "title": "CMS Info Systems Ltd.",
