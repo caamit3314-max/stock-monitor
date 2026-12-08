@@ -9,5 +9,10 @@
  {"name": "Metro Brands", "symbol": "METROBRAND.NS", "search": "Metro Brands"},
  {"name": "Fedbank Financial Services", "symbol": "FEDFINA.NS", "search": "Fedbank Financial Services", "match": "Fedbank"},
  {"name": "Blue Star", "symbol": "BLUESTARCO.NS", "search": "Blue Star Ltd", "match": "Blue Star"},
- {"name": "Sula Vineyards", "symbol": "SULA.NS", "search": "Sula Vineyards"}
+ {"name": "Sula Vineyards", "symbol": "SULA.NS", "search": "Sula Vineyards"},
+ {"name": "Safari Industries (India)", "symbol": "SAFARI.NS", "search": "Safari Industries India", "match": "Safari Industries"},
+ {"name": "Zerodha Silver ETF", "symbol": "SILVERCASE.NS", "search": ""},
+ {"name": "EID Parry India", "symbol": "EIDPARRY.NS", "search": "EID Parry", "match": "Parry"},
+ {"name": "Raymond Lifestyle", "symbol": "RAYMONDLSL.NS", "search": "Raymond Lifestyle"},
+ {"name": "CMS Info Systems", "symbol": "CMSINFO.NS", "search": "CMS Info Systems", "match": "CMS Info"}
 ]
