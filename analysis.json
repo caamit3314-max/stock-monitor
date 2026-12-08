@@ -394,6 +394,306 @@
    },
    "score": 6.5,
    "lean": "Hold"
+  },
+  "SULA.NS": {
+   "asof": "7 Dec 2026",
+   "f": [
+    "Q2 FY27 (Jul–Sep 2026): net revenue about ₹136 cr, up 4%. Operating EBITDA ₹27.5 cr, up 8%, with margin at 20.3% vs 19.4% a year earlier.",
+    "Profit after tax ₹8.1 cr, up 34% from ₹6.0 cr, but that is a small base. Profit rose because operating costs fell 4% and finance costs fell 16%, while gross margin fell 2.8 points to 66.2% on higher grape costs.",
+    "Elite & Premium wines were 82% of own-brand sales (up 4.2 points); Economy & Popular revenue fell 16%. Wine tourism revenue rose 24% to ₹16.3 cr, but occupancy fell to 66% from 76% after rooms rose 50% with the third resort, The Haven.",
+    "Net debt was about ₹319 cr in June 2026 vs ₹345 cr a year earlier. An aggregator shows market cap near ₹1,200 cr and P/E near 45; verify on Screener, as I could not confirm peers or promoter holding."
+   ],
+   "c": [
+    "Management expects grape-cost pressure to ease from Q4 FY27 and gross margin to normalise from Q1 FY28, as it buys more cheaper table grapes in Harvest 2027. It cut wine inventory by about 80 days over the past year.",
+    "One summary (Sahi) reports a 22–23% EBITDA margin target; another says no full-year numbers were guided. Check the transcript before relying on that figure.",
+    "Wine-based ready-to-drink products are planned for launch in Q3 FY27."
+   ],
+   "r": [
+    "Recent history is weak: Q2 FY26 profit fell 58% and Q4 FY26 profit fell 34%, so this quarter’s 34% rise is off a low base.",
+    "ICRA moved its outlook on the company’s rating to Negative in Nov 2025. I did not find a later update, so check ICRA’s site.",
+    "At about 45 times earnings with 4% revenue growth, there is little room for the margin recovery to slip."
+   ],
+   "chg": "Gross margin improving in the Q3 and Q4 FY27 results (due early 2027) and net debt falling would help the case. Grape costs staying high, or a rating downgrade, would hurt it.",
+   "L": [
+    {
+     "t": "Q2 press release (NSE)",
+     "u": "https://nsearchives.nseindia.com/corporate/SULA_05112026190812_SE_intimation_Press_release.pdf"
+    },
+    {
+     "t": "Margins and grape costs",
+     "u": "https://www.multibagg.ai/market-pulse/articles/sula-q2-profit-grape-costs-ppt-cmw3o0i1i00izjk2rxqb7i370"
+    },
+    {
+     "t": "Margin outlook (Sahi)",
+     "u": "https://www.sahi.com/news/sula-vineyards-targets-22-23-ebitda-margins-as-grape-costs-normalize-from-q4-fy27"
+    },
+    {
+     "t": "Concall summary",
+     "u": "https://www.sovrenn.com/concall-summary/sula-vineyards"
+    },
+    {
+     "t": "ICRA rating note",
+     "u": "https://www.icra.in/Rating/GetRationalReportFilePdf?id=139061"
+    }
+   ],
+   "s": {
+    "Valuation": 4,
+    "Growth": 5,
+    "Balance sheet": 5,
+    "Governance": 6,
+    "News tone": 6
+   },
+   "score": 5.0,
+   "lean": "Review"
+  },
+  "SAFARI.NS": {
+   "asof": "7 Dec 2026",
+   "f": [
+    "Q2 FY27 (Jul–Sep 2026): revenue ₹582 cr, up 9.1%. Profit after tax ₹36.9 cr, down 21% from ₹46.9 cr, because expenses grew faster (about 13.5%) than sales.",
+    "Operating margin was about 10%, roughly 4 points lower than a year earlier. Sources differ slightly on operating profit (₹60–67 cr).",
+    "The board approved capex of up to ₹230 cr for more manufacturing capacity, and an interim dividend of ₹2 per share (ex-date 12 Nov 2026).",
+    "Promoter holding was 44.70% in Sep 2026 vs 44.91% a year earlier. In FY26 operations generated ₹173 cr of cash and capex was ₹70 cr (Rupeezy)."
+   ],
+   "c": [
+    "No earnings-call transcript or summary was available for Q2 FY27, so only the results statement is covered.",
+    "Brokerage PL Capital rates it Buy after cutting its profit estimates by 6–7% for FY27 to FY29."
+   ],
+   "r": [
+    "Profit is falling while sales grow, which points to margin pressure from costs and competition.",
+    "The new capacity (₹230 cr) must be filled with demand to restore margins."
+   ],
+   "chg": "Operating margin recovering towards the year-ago level as new capacity ramps up. Profit continuing to fall while sales rise would weaken the case.",
+   "L": [
+    {
+     "t": "Q2 results (Kotak Neo)",
+     "u": "https://www.kotakneo.com/financial-results/safari-industries-india-share-price-q2fy2026-27-results/"
+    },
+    {
+     "t": "Capex and dividend (FPJ)",
+     "u": "https://www.freepressjournal.in/business/safari-industries-q2-fy27-profit-at-3693-crore-revenue-rises-91-as-company-unveils-230-crore-expansion-plan"
+    },
+    {
+     "t": "PL Capital note",
+     "u": "https://www.plindia.com/pl-research/safari-industries-india-sii-in-q2fy27-result-update-capacity-expansion-to-drive-growth-buy/"
+    },
+    {
+     "t": "Rupeezy",
+     "u": "https://rupeezy.in/stocks/safari-ind-india-ltd"
+    }
+   ],
+   "gaps": [
+    "Valuation against peers not verified",
+    "Borrowings not retrieved",
+    "Q2 FY27 concall not available"
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 6,
+    "Balance sheet": 6,
+    "Governance": 7,
+    "News tone": 5
+   },
+   "score": 5.7,
+   "lean": "Hold"
+  },
+  "SILVERCASE.NS": {
+   "asof": "7 Dec 2026",
+   "f": [
+    "Tracks the domestic silver price. Annual cost is 0.39%. Fund size is about ₹1,000 cr (sources show ₹972–1,139 cr).",
+    "Silver ETFs fell over 6% in a day on 20 Nov 2026 to 52-week lows. Zerodha Silver ETF’s 52-week range is ₹14.44 to ₹38.01, so it is about 60% below its high (my arithmetic).",
+    "Silver was about ₹1,51,240 per kg on 2 Dec 2026, vs about ₹1,94,990 on 29 Oct, a fall of about 22% in a month (my arithmetic).",
+    "Tata Mutual Fund’s December outlook says gold and silver may stay volatile with US rate expectations and the dollar, and suggests a 70:30 gold-to-silver split."
+   ],
+   "c": [
+    "The Silver Institute expects supply to fall short of demand for a sixth year in 2026, but prices were expected to stay under pressure in the near term (Business Standard, Oct 2026)."
+   ],
+   "r": [
+    "Silver is much more volatile than gold, as the 60% fall from the high shows.",
+    "Higher US interest rates weigh on silver; the Fed decides on 9 Dec."
+   ],
+   "chg": "Not scored. This is an allocation decision: compare its share of your portfolio with the share you want in precious metals.",
+   "L": [
+    {
+     "t": "Silver ETFs hit lows (BS)",
+     "u": "https://www.business-standard.com/markets/news/gold-silver-prices-crash-gold-etfs-down-5-silver-etfs-plunge-over-6-trade-at-52-week-lows-126112000221_1.html"
+    },
+    {
+     "t": "ETF details (Angel One)",
+     "u": "https://www.angelone.in/etf/zerodha-silver-etf"
+    },
+    {
+     "t": "Silver price 2 Dec",
+     "u": "https://www.indiainfoline.com/news/gold/gold-and-silver-price-today-gold-slips-420-10-grams-silver-declines-by-1830-1kg"
+    },
+    {
+     "t": "Tata MF outlook (BS)",
+     "u": "https://www.business-standard.com/finance/personal-finance/gold-or-silver-tata-mf-suggests-70-30-split-for-precious-metals-allocation-126120200157_1.html"
+    }
+   ],
+   "gaps": [
+    "Sources disagree on fund size and recent price levels; check the exact figures on NSE"
+   ],
+   "lean": "Not scored"
+  },
+  "EIDPARRY.NS": {
+   "asof": "7 Dec 2026",
+   "f": [
+    "Q2 FY27 consolidated: revenue about ₹11,213 cr and profit about ₹479 cr, down about 37% from a year earlier. Sources disagree on revenue growth (+7% vs −3.5%), so check the filing.",
+    "These totals include the Coromandel subsidiary, and I could not split the fall by business. The shares were down about 37% over the year to mid-November.",
+    "Sugar revenue rose to ₹486 cr from ₹368 cr (84,000 tonnes at ₹45.11 per kg). The company’s own segments had a combined loss of ₹48 cr, down from ₹88 cr a year earlier. Consumer products revenue fell to ₹120 cr from ₹165 cr.",
+    "On 13 Nov 2026 the board approved the results and a proposed sale of the Sivagangai distillery unit."
+   ],
+   "c": [
+    "Management says India may need to import sugar in the 2027 season, as the crop is expected to be about 10% lower after a weak monsoon.",
+    "It targets break-even in the consumer segment by FY28. A jaggery facility slipped by one quarter to Q4 FY27."
+   ],
+   "r": [
+    "Profit is down sharply, and consumer products and co-generation are still loss-making.",
+    "Earnings depend on the monsoon, cane costs and government sugar policy."
+   ],
+   "chg": "Consumer segment moving towards break-even by FY28, sugar prices holding above ₹45 per kg, and profit stabilising over the next two quarters.",
+   "L": [
+    {
+     "t": "Investor deck",
+     "u": "https://eidparry.com/wp-content/assets/2026/11/Investor-Deck.pdf"
+    },
+    {
+     "t": "Concall transcript",
+     "u": "https://eidparry.com/wp-content/assets/2026/11/Transcript.pdf"
+    },
+    {
+     "t": "Concall summary",
+     "u": "https://www.sovrenn.com/concall-summary/eid-parry-india/eid-parry-india-q2-fy27-concall-rs-500-cr-consumer-revenue-target-ethanol-guidance-outlook"
+    },
+    {
+     "t": "Sugar outlook",
+     "u": "https://www.multibagg.ai/market-pulse/articles/eid-parry-india-sugar-imports-concall-cmwovrvl800382dpp78tzbg8s"
+    },
+    {
+     "t": "Screener",
+     "u": "https://www.screener.in/company/EIDPARRY/consolidated/"
+    }
+   ],
+   "gaps": [
+    "Valuation against peers not verified",
+    "Debt and promoter holding not retrieved",
+    "Revenue growth is reported differently by different sources"
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 4,
+    "Balance sheet": 5,
+    "Governance": 6,
+    "News tone": 5
+   },
+   "score": 4.9,
+   "lean": "Review"
+  },
+  "RAYMONDLSL.NS": {
+   "asof": "7 Dec 2026",
+   "f": [
+    "Q2 FY27: total income ₹2,125 cr, up 14% and a record. Operating profit (EBITDA) ₹270 cr, up 4%, with margin at 12.7% vs 13.9% a year earlier.",
+    "Net profit ₹67.5 cr, down 10% from ₹75 cr, and below the ₹76.5 cr analysts expected (as reported by CNBC TV18).",
+    "Garmenting revenue rose 26% to ₹339 cr and branded apparel rose 20% to ₹559 cr. Store count fell to 1,634 from 1,663.",
+    "Net cash was ₹69 cr in Sep 2026, vs net debt of ₹246 cr a year earlier."
+   ],
+   "c": [
+    "Management cited freight, raw material costs and channel changes as headwinds in H1. It expects double-digit revenue growth and mid-double-digit EBITDA growth for FY27, with a stronger H2 (as summarised from its BSE filing).",
+    "Priorities: more high-margin fabrics, new premium launches and smart casual wear. About ₹50 cr is set aside for a software upgrade."
+   ],
+   "r": [
+    "Margins are being squeezed by freight, input costs and marketing spend.",
+    "Profit missed estimates and the store count is shrinking slightly."
+   ],
+   "chg": "H2 FY27 showing double-digit sales growth and EBITDA growth as guided. Margins staying near 11–12% would weaken the case.",
+   "L": [
+    {
+     "t": "Results release (BS)",
+     "u": "https://www.business-standard.com/content/press-releases-ani/raymond-lifestyle-limited-delivered-a-record-total-income-healthy-q2-fy27-h1-fy27-performance-126102900689_1.html"
+    },
+    {
+     "t": "Margins and net cash",
+     "u": "https://www.multibagg.ai/market-pulse/articles/raymond-lifestyle-q2-income-growth-cmvzli39i002x2vpehta6q6ae"
+    },
+    {
+     "t": "Q2 concall transcript",
+     "u": "https://stockanalysis.com/quote/nse/RAYMONDLSL/transcripts/722656-q2-26-27/"
+    },
+    {
+     "t": "Profit miss",
+     "u": "https://www.indiaipo.in/news/detail/raymond-lifestyle-q2-results-profit-falls-10-as-higher-raw-material-freight-costs-squeeze-margins"
+    },
+    {
+     "t": "Guidance (BSE summary)",
+     "u": "https://www.investywise.com/?p=130927"
+    }
+   ],
+   "gaps": [
+    "Valuation against peers not verified",
+    "Promoter holding not retrieved"
+   ],
+   "s": {
+    "Valuation": 5,
+    "Growth": 7,
+    "Balance sheet": 8,
+    "Governance": 6,
+    "News tone": 5
+   },
+   "score": 6.2,
+   "lean": "Hold"
+  },
+  "CMSINFO.NS": {
+   "asof": "7 Dec 2026",
+   "f": [
+    "Q2 FY27: total revenue ₹650 cr, up 6.7%. Services revenue ₹644 cr, up 16.2% and a fourth straight record. Operating profit (EBITDA) ₹173 cr, up 24.8%, margin 26.7% vs 22.8%. Profit after tax ₹81 cr, up 10.3%.",
+    "For the first half, services revenue rose 12.7% but total revenue rose only 3.9% and profit after tax fell 1.4% to ₹165 cr.",
+    "Technology and payments are 20% of services revenue, running at about ₹500 cr a year. It won two large bank mandates (branch surveillance and ATM software).",
+    "The shares were about ₹210 on 17 Nov 2026. With first-half earnings of ₹10.15 per share, that is roughly 10 times annualised earnings (my arithmetic; peers not checked)."
+   ],
+   "c": [
+    "FY27 guidance was kept: services revenue ₹2,650–2,750 cr, total revenue ₹2,750–2,850 cr, EBITDA margin 27% and capex ₹100–125 cr.",
+    "All new business wins are on fixed-fee contracts. A longer-term target of ₹3,800–3,900 cr revenue by FY30 was stated in the Q1 call."
+   ],
+   "r": [
+    "ATM and retail cash solutions grew about 10% vs 13% growth in currency circulation, so the core business is growing slightly slower than its market.",
+    "Employee costs rose 19% and finance costs rose 35%. The Company Secretary and Compliance Officer resigned alongside the results; check the filing for details."
+   ],
+   "chg": "Q3 and Q4 results keeping services revenue on track for the ₹2,650–2,750 cr guidance with margin near 27%. Slower services growth or a guidance cut would weaken the case.",
+   "L": [
+    {
+     "t": "Q2 summary (Quartr)",
+     "u": "https://quartr.com/events/cms-info-systems-limited-cmsinfo-q2-26-27_FLXvdhXH"
+    },
+    {
+     "t": "Q2 transcript",
+     "u": "https://stockanalysis.com/quote/nse/CMSINFO/transcripts/729556-q2-26-27/"
+    },
+    {
+     "t": "Results (JM Financial)",
+     "u": "https://www.jmfinancialservices.in/market-news-and-insights/1749960"
+    },
+    {
+     "t": "Margins and guidance",
+     "u": "https://www.multibagg.ai/market-pulse/articles/cms-services-revenue-record-q2-cmwm0vkuc000n2io1t14hgmew"
+    },
+    {
+     "t": "Company Secretary exit",
+     "u": "https://www.investywise.com/?p=137234"
+    }
+   ],
+   "gaps": [
+    "Valuation against peers not verified",
+    "Shareholding pattern not retrieved"
+   ],
+   "s": {
+    "Valuation": 6,
+    "Growth": 7,
+    "Balance sheet": 7,
+    "Governance": 6,
+    "News tone": 8
+   },
+   "score": 6.7,
+   "lean": "Hold"
   }
  }
 }
