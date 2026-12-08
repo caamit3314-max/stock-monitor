@@ -19,6 +19,7 @@ h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}h3{font-siz
 .macro{background:var(--rb);border-left:5px solid var(--dn);border-radius:6px;padding:10px 12px;margin:14px 0;font-size:14px}
 .tg{background:none;border:1px solid var(--line);color:var(--ac);border-radius:6px;padding:6px 10px;margin-top:10px;font:inherit;font-size:13.5px;cursor:pointer}
 .det{display:none;border-top:1px solid var(--line);margin-top:10px;padding-top:4px}.c.open .det{display:block}
+.rs{background:var(--hb);border-left:4px solid var(--md);border-radius:6px;padding:7px 10px;margin-top:8px;font-size:13.5px}
 .lean{font-size:12.5px;font-weight:600;padding:2px 9px;border-radius:99px;background:var(--hb);color:var(--md);margin-left:6px}
 .bar{display:grid;grid-template-columns:104px 1fr 22px;gap:8px;align-items:center;font-size:13px;margin-top:6px}
 .t{height:7px;background:var(--line);border-radius:4px;overflow:hidden}.t i{display:block;height:100%}
@@ -31,9 +32,9 @@ h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}h3{font-siz
 <div id="mc"></div>
 <h2>Recent alerts</h2><div id="al"></div>
 <h2>Holdings</h2><div id="hs"></div>
-<h2>Add or remove a stock</h2>
+<h2>Add, remove or refresh a stock</h2>
 <div class="c"><input id="nm" type="text" maxlength="60" placeholder="Company name or symbol, e.g. Infosys" style="width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit">
-<div style="margin-top:8px"><button class="tg" id="ad" style="margin-top:0">Add</button> <button class="tg" id="rm" style="margin-top:0">Remove</button></div>
+<div style="margin-top:8px"><button class="tg" id="ad" style="margin-top:0">Add</button> <button class="tg" id="rm" style="margin-top:0">Remove</button> <button class="tg" id="an" style="margin-top:0">Refresh analysis</button></div>
 <div class="m" style="margin-top:8px">This opens a GitHub page. Tap <b>Submit new issue</b> and the list updates in about a minute. You must be signed in to your GitHub account.</div></div>
 <p class="m" id="ft"></p>
 </div>
@@ -41,6 +42,7 @@ h1{font-size:24px;margin:0 0 4px}h2{font-size:17px;margin:22px 0 8px}h3{font-siz
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
 function lk(u){return /^https:\/\//.test(u)?u:"#"}
 function ul(a){return a&&a.length?"<ul>"+a.map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+"</ul>":""}
+function stale(d){var t=Date.parse(d);return t&&(Date.now()-t)>75*864e5}
 function col(n){return n>=7?"var(--up)":n>=5?"var(--md)":"var(--dn)"}
 var t=Date.now();
 function j(u,fb){return fetch(u+"?"+t).then(function(r){return r.json()}).catch(function(){return fb})}
@@ -52,21 +54,21 @@ if(A.macro)document.getElementById("mc").innerHTML='<div class="macro"><b>'+esc(
 document.getElementById("al").innerHTML=d.alerts.length?d.alerts.slice(0,12).map(function(a){
 return'<div class="c a">'+esc(a.text)+'<div class="m">'+esc(a.at)+(a.link?' · <a href="'+esc(lk(a.link))+'" target="_blank" rel="noopener">open</a>':"")+'</div></div>'}).join(""):'<div class="c m">No confirmed alerts. Silence means nothing confirmed.</div>';
 document.getElementById("hs").innerHTML=d.holdings.map(function(h,i){
-var p=h.day_pct,cls=p==null?"":p>=0?"up":"dn",s=A.stocks[h.symbol],det="";
+var p=h.day_pct,cls=p==null?"":p>=0?"up":"dn",s=A.stocks[h.symbol]||A.stocks[h.symbol.replace(/\.(NS|BO)$/,"")+".NS"]||A.stocks[h.symbol.replace(/\.(NS|BO)$/,"")+".BO"],det="",rs=!!(h.results&&s&&Date.parse(h.results.date)>Date.parse(s.asof||A.asof)+864e5);
 if(s){
 var bars=s.s?Object.keys(s.s).map(function(k){return'<div class="bar"><span>'+esc(k)+'</span><div class="t"><i style="width:'+s.s[k]*10+'%;background:'+col(s.s[k])+'"></i></div><b>'+s.s[k]+'</b></div>'}).join(""):"";
-det='<button class="tg" data-i="'+i+'" aria-expanded="false">Detailed analysis</button><div class="det"><div class="m" style="margin-top:8px">As of '+esc(A.asof)+'. Lean: <b>'+esc(s.lean)+'</b>'+(s.score?' (score '+s.score+'/10)':'')+'</div>'+
+det='<button class="tg" data-i="'+i+'" aria-expanded="false">Detailed analysis</button><div class="det"><div class="m" style="margin-top:8px">As of '+esc(s.asof||A.asof)+'.'+(stale(s.asof||A.asof)?' <b style="color:var(--dn)">Possibly out of date: newer results may be out. Ask Claude to refresh.</b>':'')+' Lean: <b>'+esc(s.lean)+'</b>'+(s.score?' (score '+s.score+'/10)':'')+'</div>'+
 (s.leanNote?'<p class="m" style="margin:4px 0 0">'+esc(s.leanNote)+'</p>':'')+
-'<h3>What the sources say</h3>'+ul(s.f)+(s.c&&s.c.length?'<h3>From the latest concall</h3>'+ul(s.c):'')+'<h3>Risks to watch</h3>'+ul(s.r)+
-(bars?'<h3>Checklist (my reading)</h3>'+bars:'')+'<h3>What would change the view</h3><p style="margin:0;font-size:14px">'+esc(s.chg)+'</p>'+
+(s.auto?'<p class="m" style="margin:6px 0 0">Generated automatically from web sources. Check the linked sources before relying on it.</p>':'')+'<h3>What the sources say</h3>'+ul(s.f)+(s.c&&s.c.length?'<h3>From the latest concall</h3>'+ul(s.c):'')+'<h3>Risks to watch</h3>'+ul(s.r)+
+(s.gaps&&s.gaps.length?'<h3>Not verified</h3>'+ul(s.gaps):'')+(bars?'<h3>Checklist</h3>'+bars:'')+'<h3>What would change the view</h3><p style="margin:0;font-size:14px">'+esc(s.chg)+'</p>'+
 '<p class="m" style="margin-top:10px">Sources: '+s.L.map(function(l){return'<a href="'+esc(lk(l.u))+'" target="_blank" rel="noopener">'+esc(l.t)+'</a>'}).join(", ")+'</p></div>';
 }else det='<div class="m" style="margin-top:8px">No detailed analysis for this stock yet. Ask Claude to research it.</div>';
 return'<div class="c"><div class="r"><span>'+esc(h.name)+'</span><span>'+(h.price==null?"n/a":"₹"+h.price)+' <span class="'+cls+'">'+(p==null?"":(p>=0?"+":"")+p+"%")+'</span></span></div>'+
-(h.news.length?'<ul>'+h.news.slice(0,3).map(function(n){return'<li><a href="'+esc(lk(n.link))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> <span class="m">'+esc(n.src)+'</span></li>'}).join("")+'</ul>':'<div class="m">No verified headlines in the last 2 days.</div>')+det+'</div>'}).join("");
+(h.news.length?'<ul>'+h.news.slice(0,3).map(function(n){return'<li><a href="'+esc(lk(n.link))+'" target="_blank" rel="noopener">'+esc(n.title)+'</a> <span class="m">'+esc(n.src)+'</span></li>'}).join("")+'</ul>':'<div class="m">No verified headlines in the last 2 days.</div>')+(rs?'<div class="rs"><b>New results announced '+esc(new Date(h.results.date).toLocaleDateString("en-IN",{day:"numeric",month:"short"}))+'.</b> The analysis below is outdated; ask Claude to refresh it. <a href="'+esc(lk(h.results.link))+'" target="_blank" rel="noopener">'+esc(h.results.src)+'</a></div>':'')+det+'</div>'}).join("");
 document.getElementById("ft").innerHTML='Prices are delayed (Yahoo Finance); a price shows n/a if the data is stale. Headlines come only from Moneycontrol, Economic Times, Business Standard, Mint, BSE and NSE. '+(A.note?esc(A.note)+' ':'')+(A.research_page?'<a href="'+esc(lk(A.research_page))+'" target="_blank" rel="noopener">Full research page</a>. ':'')+'Research aid only, not advice.';
 });
 function go(k){var v=document.getElementById("nm").value.trim();if(!v)return;var o=location.hostname.split(".")[0],r=location.pathname.split("/")[1];window.open("https://github.com/"+o+"/"+r+"/issues/new?title="+encodeURIComponent(k+": "+v)+"&body="+encodeURIComponent("Sent from the dashboard. Just tap Submit new issue."),"_blank","noopener")}
-document.getElementById("ad").onclick=function(){go("ADD")};document.getElementById("rm").onclick=function(){go("REMOVE")};
+document.getElementById("ad").onclick=function(){go("ADD")};document.getElementById("rm").onclick=function(){go("REMOVE")};document.getElementById("an").onclick=function(){go("ANALYSE")};
 document.addEventListener("click",function(e){var b=e.target.closest(".tg");if(b){b.setAttribute("aria-expanded",b.parentNode.classList.toggle("open"))}});
 </script>
 </body>
