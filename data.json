@@ -1,19 +1,19 @@
 {
- "updated": "08 Dec 2026, 13:23 IST",
+ "updated": "08 Dec 2026, 15:12 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 972.75,
-   "day_pct": -0.64,
+   "price": 973.95,
+   "day_pct": -0.52,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 795.25,
-   "day_pct": -2.17,
+   "price": 798.85,
+   "day_pct": -1.28,
    "news": [
     {
      "title": "TIPS MUSIC LIMITED",
@@ -28,41 +28,48 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.13,
-   "day_pct": 3.28,
+   "price": 20.11,
+   "day_pct": 3.18,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.98,
-   "day_pct": -0.59,
+   "price": 53.97,
+   "day_pct": -0.57,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 247.4,
-   "day_pct": -0.82,
+   "price": 247.45,
+   "day_pct": 0.94,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 946.6,
-   "day_pct": -1.14,
+   "price": 948.0,
+   "day_pct": -0.15,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 386.8,
-   "day_pct": 0.6,
+   "price": 390.3,
+   "day_pct": 1.51,
    "news": [
+    {
+     "title": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
+     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklNU1FzVFhuNjFPVE82dk1nMldLRVNlYXh4aTZZTXhSY2pFLWJiVkp4VEFxQzJtVC1jdFlQY3VGOXEyc1pjb0FfTFN5ZjQ4c3FqSWNqdDdmaVBVcFdERnh2UTMzZXdIVmRsRlVub0xiWFgtOXJCV3RzSThRUGtpaWpCN1JHcVdQZjF2RkhSRF91Y01uYjRsUnppcmt0WE10RWRZRVp2MXN4YlRua1NvakJjUk1pcVlWNmRUVl9NSS1vOGdiZ2FlY3lPQXBCeFRKRF80SlVRWlFpeUZsekhGSGdUVVFBekZLZ1JFNUdYS0pPcjFyTWRpNThZb3RPWFpVVHdaYjhHRm1aNUhB0gGSAkFVX3lxTE1xajZpZFFValhwMlNSMVlDLTJQanhCeTUwVXFvZzNoakVXbVdQT3RQSkJUMTE4NlROVVlENjd6eW13TkJIbHZGTDlsSkQ0STVWNEItaEdSQ09xRWFoM3M0NmZTX05adzNfRkxNLUdsVDhlSktQeUR6Ukg3SUVKQnRHNU1xSEpIUDJfZFh5X09Da2RjNTZia2t1OUtpX1o1blVkTVBwZkg3WTNjNlBXRC10alRlNFhYZWZGYTluMWdub2RDaGMteHdiOHZ6RklXbjM2eUhuaDdkenkwVnZYTjZYREF4NW96LUNIYU1JRTlyZ1BXUnZURHByRmFVeXhHZjlvMC1RS0hudEgxZEFxLVczckE?oc=5",
+     "when": "2026-12-08T08:50:53+00:00",
+     "src": "Livemint",
+     "dom": "livemint.com"
+    },
     {
      "title": "Buy Websol Energy System; target of Rs 88: Angel One",
      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWthV3NqclBMSVJBNmJubDRySEszN3lVV0V0dnpsYzFTSHI1YjgtQTNoa3pTQkduTTltQTJuSk9KOXA3bjFCQUN2SUlhTFJjMnNmNHQ1Q284V2JDOU9qVUllYVNMclpBYV8xcDhsLTRqY3NNVWNjSnlDN2duQ3V1MnBYbm5hYXprbGFZR2NIcmg0VWxRcTFkMjFKRENkOVdPRUpwb2NPUEljYkJ5c3RUdGZXZ2E?oc=5",
@@ -83,13 +90,6 @@
      "when": "2026-12-07T09:13:01+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
-    },
-    {
-     "title": "Nifty turns indecisive, 25,500 key support; BDL among top picks: Angel One",
-     "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPU0hjeXFTMmlsWWVia1czcnFRVVhKNkNTODA1UTN4dzlqUW0wblFzUXNoRXBvcFVIalVZdkVkZXpWLURtVzVGb2s5OXp5SktQUDNyMmlqTEFTWEVCa2cwVGU4T3BYWDh0V25CTDRVMng3bXZWS3BSUFJxQWE4amR2UTAza0w1ZGZ3U0pYcllkdzdabTBPLTJFVEEwZ25DazlVV0pOZmxyQVE2am5jRmlwdHZmdHcxN2ZJeFJzeFpLbjBQMl9JY2tKbTRjaHpVR3JOeXFtMEZaS29aQlhIZkdiUHFyZzQ2eFHSAewBQVVfeXFMT3d6ek1UTGdpVFZHb213blBjV2VZcWhSREE5VUJrdFF2QWlCRjBvOVVjTGNnbG9vR1hZZ05BRTZKWHgzUDFHeVJQZ2g1WW9zemxRajlfRVFDQmVwQkJST0FDaXdOZFNjbWpSeGd6M2VRR3RXZXlDSXgyNWRwZHRwdVZqZnR3VXNOS0pVNTdIa29qM0d1QzRXR3FxN3BKLWZaYkRSOWhpa21HSDNSbTRYY0h1aFRLVl9ZWmhKRXBla25lWkZVZ1l3dW5mdUlqRHFTbTRSQXhwT2dTcVZBQnBCTTdtLW1jS0Ytd3NHWjg?oc=5",
-     "when": "2026-12-07T02:20:53+00:00",
-     "src": "Business Standard",
-     "dom": "business-standard.com"
     }
    ],
    "results": null
@@ -97,32 +97,32 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 820.15,
-   "day_pct": -0.02,
+   "price": 826.0,
+   "day_pct": 0.11,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 131.71,
-   "day_pct": 2.82,
+   "price": 132.13,
+   "day_pct": 3.15,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1785.5,
-   "day_pct": 1.28,
+   "price": 1791.1,
+   "day_pct": 1.81,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 137.77,
-   "day_pct": -0.35,
+   "price": 137.43,
+   "day_pct": -0.59,
    "news": [
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
@@ -151,40 +151,40 @@
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1580.5,
-   "day_pct": 3.47,
+   "price": 1594.1,
+   "day_pct": 6.48,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.79,
-   "day_pct": 4.43,
+   "price": 15.8,
+   "day_pct": 4.5,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 664.8,
-   "day_pct": 0.71,
+   "price": 665.0,
+   "day_pct": 0.02,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 531.75,
-   "day_pct": -0.41,
+   "price": 530.7,
+   "day_pct": -0.61,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 213.21,
-   "day_pct": -0.15,
+   "price": 213.89,
+   "day_pct": -0.54,
    "news": [
     {
      "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
@@ -198,6 +198,11 @@
   }
  ],
  "alerts": [
+  {
+   "text": "Safari Industries (India): price +6.5% in a day (₹1594.1). Check the news before acting.",
+   "link": "",
+   "at": "08 Dec 2026, 15:12 IST"
+  },
   {
    "text": "Sula Vineyards: price +8.5% in a day (₹144.8). Check the news before acting.",
    "link": "",
