@@ -1,54 +1,75 @@
 {
- "updated": "07 Dec 2026, 17:01 IST",
+ "updated": "08 Dec 2026, 10:32 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 979.0,
-   "day_pct": 2.14,
-   "news": []
+   "price": 981.45,
+   "day_pct": 0.25,
+   "news": [],
+   "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 809.2,
-   "day_pct": -0.45,
-   "news": []
+   "price": 803.4,
+   "day_pct": -1.16,
+   "news": [
+    {
+     "title": "TIPS MUSIC LIMITED",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2Q5V0x4RWxPbkNldTBZOWx0bVpBWkF4Y29UOG1HNWMwb3lrS1RXZHBjMTVOMnpvZ2NDU1g5ZWZ2Mk1VaWhNS0MzVm11UXlKSXJQWjZoVXBwS3ZKV3pqYlg0dXRFTnNRcDU3dWxBaUdtSlRSZkZtSlBrTmtITndnX0t6OWExSkJBVElndEQyRmw0b3lDanpuRkQzRm8?oc=5",
+     "when": "2026-12-07T14:57:22+00:00",
+     "src": "BSE",
+     "dom": "bseindia.com"
+    }
+   ],
+   "results": null
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.2,
-   "day_pct": 3.64,
-   "news": []
+   "price": 20.14,
+   "day_pct": 3.34,
+   "news": [],
+   "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 54.28,
-   "day_pct": -0.04,
-   "news": []
+   "price": 54.23,
+   "day_pct": -0.13,
+   "news": [],
+   "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 245.15,
-   "day_pct": -1.72,
-   "news": []
+   "price": 245.25,
+   "day_pct": -1.68,
+   "news": [],
+   "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 949.4,
-   "day_pct": -0.85,
-   "news": []
+   "price": 951.7,
+   "day_pct": -0.61,
+   "news": [],
+   "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 384.5,
-   "day_pct": -1.27,
+   "price": 383.0,
+   "day_pct": -0.39,
    "news": [
+    {
+     "title": "Groww adds nearly 96,000 active clients in November; Angel One retains second spot",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbnFaQnIySktpUUV1d2NFQ0pVb295QUJoZ0p3ZXhYYUVPQlM4MlZxZU41Yk5aT3hNVUNjUk9YNGlobFd0ckJsRFM4dW1ZekppVEJrWGNwN3VIeFdMTGdkSlJ3c1o3cklDVjRRQXU3Nm1DZXIwOXZfMkxQSUVDUVVudlpCZjJZN2lhZWNXRXdqNkVkZWlJWFhiaXJEZG5UajdEM3FsZU9jZUR0VEhHdmQ2dTBsdHRZd3BZTGhSVXI5UnNPVF9LT3AwaWJFVEpXYmM5N1R5TmswdjRXMThERW1ra2N1WlJJb2tnMDA4WNIB5gFBVV95cUxPVlN5UG51QnZMbnQ5dzlpU1FYN0FDdHpQVV9kNDB1bmtFa3dPMVdjRWdldFp4dE1lbFhMZ19NejhyQnVMaTFqN3RISVR1S1lteG5KcXlSMXhDYWVWV0JKSkw0SF9kWGxXX3RTNnBnSWVsUlpSZjZyNUNyM2MwVk1WZjZGOU5XeFZJWnFTdjM4NjFGeUlSSWF1UlVMVVF6OUZUSXIzeWZob1ZrYlo0UjJwaGtrZlZ0d21ZYmlvWTZ1X1plNk1RVHFONGNXZ2VxaTM0Nzl5RlJTWE9rTm1uZWhLVnd2RHFydw?oc=5",
+     "when": "2026-12-07T13:32:09+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
+    },
     {
      "title": "Angel One shares fall 2% as gross client acquisitions fall 19% YoY",
      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1A3dVNyTEVva0Vxd09xUTRaZTVSbnFSRERtUDJMZi1BdUFZMjcyYlMxbVI4OEtPeU1kamloNmZpY2dtbXV2aFR4WUlSN2dHaGdCUkZGc3ZNZVExQnBUd0h4Rnp5bkxRRHRQcGh2WHgtZUdBdnI3UV9NVVZpSVJ6NUNqcGVnS1Z3UkQ3VHg3WnVsUjA3OGZzQmVxdFpTbnoxMnhESHRIV01pQzBKM3AxNTBpREtXbExxdGs5UElKbWFhbTctVWt0MA?oc=5",
@@ -63,42 +84,39 @@
      "src": "Business Standard",
      "dom": "business-standard.com"
     }
-   ]
+   ],
+   "results": null
   },
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 825.1,
-   "day_pct": 0.58,
-   "news": []
+   "price": 822.8,
+   "day_pct": 0.3,
+   "news": [],
+   "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.1,
-   "day_pct": -0.12,
-   "news": []
+   "price": 131.21,
+   "day_pct": 2.43,
+   "news": [],
+   "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1759.2,
-   "day_pct": -0.22,
-   "news": []
+   "price": 1789.4,
+   "day_pct": 1.5,
+   "news": [],
+   "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 138.25,
-   "day_pct": 3.58,
+   "price": 138.12,
+   "day_pct": -0.09,
    "news": [
-    {
-     "title": "Sula Vineyards Share Price Today, Sula Vineyards Stock Price Live NSE/BSE Updates",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0o4bXV2NlhjR1VxaWwzRTkya19XSXZBRDRpMlJKRmoxTHlseXlVdFFwZEUyRjZDdlYzXzBFTGZieThRdW1aYmdKb2RMX2s3Z1k1c3RNcGN1a3JhcVFIR1NENkJ2TnhkMWdJUERGVjhDUzdJR3gyaWdTNElKaGFiR0RqYUNaQ2hJWHFwTQ?oc=5",
-     "when": "2026-12-07T09:41:44+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
-    },
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUzRVWWJLZWp2S0ozeG4tUDItWjliYThGbURyMjZnRFV0NkhFUHBvZVQzVW9QRHg1WWpkVnVrRzZXVmp2cTlEN0J6ajhhRzBXZlJhV3pXQ2VVa2dXY21vYjJWNmVaN3VuMlBNbnJzVnJLcVcxUGlNRGVQV3JoMUx3U3RQYkFfRkp2OXh3LTFRanBUc3VObTFjMmFaUklwVE1LSmRjLVpyNExhUXhxVnU3R09sT2tubXg0UWZEc01JT2w5RnBpWVMzVGUzYjlwVlppMklzc0dfM1QwcENTLWhJSDdBb3bSAeoBQVVfeXFMTzc2aXNzNXRiaDlOTWtxNzAyb0tVRlhBQkdrZC05R1l0QmVPeUNZdHNVYWFDS0IyUVZuSndBNDA3QzlEV2JRa1pHbGZGLUV0Y2ZDNy1uaXVUVF9WSmxyLU1UZXRGQnFMallkVC1aTld3c25aRXpaaVRKWVZySjRTLXc2ckVMSDVUcDNZQVpVVW40Z0dtdDNuUnZtOVBpb21uRmhRbEhDQURQOURDOXNoak8zejc1dGc3clpGUTVsdUVGRzVydGhxMWtzNGUwY1dVVXpCS2dNVldSb0xGMHpSekktR3pPMUNZMnV3?oc=5",
@@ -112,8 +130,16 @@
      "when": "2026-12-07T05:05:00+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
+    },
+    {
+     "title": "Sula Vineyards Share Price Today, Sula Vineyards Stock Price Live NSE/BSE Updates",
+     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0o4bXV2NlhjR1VxaWwzRTkya19XSXZBRDRpMlJKRmoxTHlseXlVdFFwZEUyRjZDdlYzXzBFTGZieThRdW1aYmdKb2RMX2s3Z1k1c3RNcGN1a3JhcVFIR1NENkJ2TnhkMWdJUERGVjhDUzdJR3gyaWdTNElKaGFiR0RqYUNaQ2hJWHFwTQ?oc=5",
+     "when": "2026-12-06T23:03:18+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
     }
-   ]
+   ],
+   "results": null
   }
  ],
  "alerts": [
