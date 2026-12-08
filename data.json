@@ -1,19 +1,19 @@
 {
- "updated": "08 Dec 2026, 11:00 IST",
+ "updated": "08 Dec 2026, 13:23 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 977.5,
-   "day_pct": -0.15,
+   "price": 972.75,
+   "day_pct": -0.64,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 800.0,
-   "day_pct": -1.58,
+   "price": 795.25,
+   "day_pct": -2.17,
    "news": [
     {
      "title": "TIPS MUSIC LIMITED",
@@ -28,41 +28,48 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.12,
-   "day_pct": 3.23,
+   "price": 20.13,
+   "day_pct": 3.28,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 54.13,
-   "day_pct": -0.31,
+   "price": 53.98,
+   "day_pct": -0.59,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 246.2,
-   "day_pct": -1.3,
+   "price": 247.4,
+   "day_pct": -0.82,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 948.45,
-   "day_pct": -0.95,
+   "price": 946.6,
+   "day_pct": -1.14,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 385.35,
-   "day_pct": 0.22,
+   "price": 386.8,
+   "day_pct": 0.6,
    "news": [
+    {
+     "title": "Buy Websol Energy System; target of Rs 88: Angel One",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWthV3NqclBMSVJBNmJubDRySEszN3lVV0V0dnpsYzFTSHI1YjgtQTNoa3pTQkduTTltQTJuSk9KOXA3bjFCQUN2SUlhTFJjMnNmNHQ1Q284V2JDOU9qVUllYVNMclpBYV8xcDhsLTRqY3NNVWNjSnlDN2duQ3V1MnBYbm5hYXprbGFZR2NIcmg0VWxRcTFkMjFKRENkOVdPRUpwb2NPUEljYkJ5c3RUdGZXZ2E?oc=5",
+     "when": "2026-12-08T06:27:51+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    },
     {
      "title": "Groww adds nearly 96,000 active clients in November; Angel One retains second spot",
      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbnFaQnIySktpUUV1d2NFQ0pVb295QUJoZ0p3ZXhYYUVPQlM4MlZxZU41Yk5aT3hNVUNjUk9YNGlobFd0ckJsRFM4dW1ZekppVEJrWGNwN3VIeFdMTGdkSlJ3c1o3cklDVjRRQXU3Nm1DZXIwOXZfMkxQSUVDUVVudlpCZjJZN2lhZWNXRXdqNkVkZWlJWFhiaXJEZG5UajdEM3FsZU9jZUR0VEhHdmQ2dTBsdHRZd3BZTGhSVXI5UnNPVF9LT3AwaWJFVEpXYmM5N1R5TmswdjRXMThERW1ra2N1WlJJb2tnMDA4WNIB5gFBVV95cUxPVlN5UG51QnZMbnQ5dzlpU1FYN0FDdHpQVV9kNDB1bmtFa3dPMVdjRWdldFp4dE1lbFhMZ19NejhyQnVMaTFqN3RISVR1S1lteG5KcXlSMXhDYWVWV0JKSkw0SF9kWGxXX3RTNnBnSWVsUlpSZjZyNUNyM2MwVk1WZjZGOU5XeFZJWnFTdjM4NjFGeUlSSWF1UlVMVVF6OUZUSXIzeWZob1ZrYlo0UjJwaGtrZlZ0d21ZYmlvWTZ1X1plNk1RVHFONGNXZ2VxaTM0Nzl5RlJTWE9rTm1uZWhLVnd2RHFydw?oc=5",
@@ -90,32 +97,32 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 821.05,
-   "day_pct": 0.09,
+   "price": 820.15,
+   "day_pct": -0.02,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 130.03,
-   "day_pct": 1.51,
+   "price": 131.71,
+   "day_pct": 2.82,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1789.8,
-   "day_pct": 1.52,
+   "price": 1785.5,
+   "day_pct": 1.28,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 137.3,
-   "day_pct": -0.69,
+   "price": 137.77,
+   "day_pct": -0.35,
    "news": [
     {
      "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
@@ -144,45 +151,45 @@
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1551.1,
-   "day_pct": 1.55,
+   "price": 1580.5,
+   "day_pct": 3.47,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.8,
-   "day_pct": 4.5,
+   "price": 15.79,
+   "day_pct": 4.43,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 666.8,
-   "day_pct": 1.01,
+   "price": 664.8,
+   "day_pct": 0.71,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 533.55,
-   "day_pct": -0.07,
+   "price": 531.75,
+   "day_pct": -0.41,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 213.7,
-   "day_pct": 0.08,
+   "price": 213.21,
+   "day_pct": -0.15,
    "news": [
     {
-     "title": "CMS Info Systems Ltd.",
+     "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
-     "when": "2026-12-07T18:17:32+00:00",
+     "when": "2026-12-08T02:12:20+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
