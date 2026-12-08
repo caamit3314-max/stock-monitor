@@ -34,6 +34,9 @@ EVENTS = {  # category -> headline pattern
 UNSURE = re.compile(r"rumou?r|reportedly|speculat|might|could|likely|unconfirmed|"
                     r"sources said|said to|\?", re.I)
 PX_ALERT, PX_MAX = 5.0, 25.0
+RESULTS = re.compile(r"\bQ[1-4]\s?(FY)?\s?'?\d{2}\b|\bresults?\b|\bearnings\b|net profit|\bPAT\b|quarterly", re.I)
+NOT_RESULTS = re.compile(r"\b(date|dates|preview|to announce|to consider|to declare|expected|what to expect|"
+                         r"board meeting|intimation|schedule[d]?|ahead of|call)\b", re.I)
 
 IST = timezone(timedelta(hours=5, minutes=30))
 now = datetime.now(timezone.utc)
@@ -49,8 +52,8 @@ def domain_of(url):
     return re.sub(r"^www\.", "", urllib.parse.urlparse(url or "").netloc)
 
 
-def trusted_news(phrase, name_re):
-    q = f'"{phrase}" ({SITES}) when:2d'
+def trusted_news(phrase, name_re, days=2, extra=""):
+    q = f'"{phrase}" {extra} ({SITES}) when:{days}d'
     url = ("https://news.google.com/rss/search?q=" + urllib.parse.quote(q)
            + "&hl=en-IN&gl=IN&ceid=IN:en")
     out = []
@@ -62,7 +65,7 @@ def trusted_news(phrase, name_re):
             when = parsedate_to_datetime(it.findtext("pubDate"))
         except Exception:
             continue
-        if dom in TRUSTED and re.search(name_re, title, re.I) and now - when < timedelta(hours=48):
+        if dom in TRUSTED and re.search(name_re, title, re.I) and now - when < timedelta(days=days):
             out.append({"title": title, "link": it.findtext("link", ""),
                         "when": when.isoformat(), "src": src.text if src is not None else dom,
                         "dom": dom})
@@ -79,6 +82,18 @@ def confirmed_events(items):
         if hits and (doms & OFFICIAL or len(doms) >= 2):
             found.append((cat, hits))
     return found
+
+
+def confirmed_results(items):
+    """Return the earliest headline of a confirmed results announcement, else None.
+    Needs a BSE/NSE source or two different trusted sites; previews and dates are ignored."""
+    hits = [n for n in items if RESULTS.search(n["title"]) and not NOT_RESULTS.search(n["title"])
+            and not UNSURE.search(n["title"])]
+    doms = {n["dom"] for n in hits}
+    if hits and (doms & OFFICIAL or len(doms) >= 2):
+        first = min(hits, key=lambda n: n["when"])
+        return {"date": first["when"], "title": first["title"], "link": first["link"], "src": first["src"]}
+    return None
 
 
 def price_for(symbol):
@@ -102,9 +117,10 @@ def telegram(text):
     get(f"https://api.telegram.org/bot{tok}/sendMessage", body)
 
 
-if __name__ == "__main__":
+def main():
     first_run = not os.path.exists("state.json")
-    state = {"seen": [], "alerts": []} if first_run else json.load(open("state.json"))
+    state = {"seen": [], "alerts": [], "results": {}} if first_run else json.load(open("state.json"))
+    results = state.get("results", {})
     seen, new_alerts, holdings = set(state["seen"]), [], []
     today = now.astimezone(IST).date()
 
@@ -121,6 +137,14 @@ if __name__ == "__main__":
             except Exception as e:
                 print("news failed", name, e)
         rec["news"] = items[:4]
+        if name_re:
+            try:
+                r = confirmed_results(trusted_news(phrase, name_re, days=7, extra="results"))
+                if r and (sym not in results or r["date"] > results[sym]["date"]):
+                    results[sym] = r
+            except Exception as e:
+                print("results check failed", name, e)
+        rec["results"] = results.get(sym)
 
         pct = rec["day_pct"]
         if pct is not None and PX_ALERT <= abs(pct) <= PX_MAX and f"px-{sym}-{today}" not in seen:
@@ -138,7 +162,7 @@ if __name__ == "__main__":
 
     stamp = now.astimezone(IST).strftime("%d %b %Y, %H:%M IST")
     history = [{"text": t, "link": l, "at": stamp} for t, l in new_alerts] + state["alerts"]
-    state = {"seen": list(seen)[-1500:], "alerts": history[:40]}
+    state = {"seen": list(seen)[-1500:], "alerts": history[:40], "results": results}
     json.dump(state, open("state.json", "w"))
     json.dump({"updated": stamp, "holdings": holdings, "alerts": state["alerts"]},
               open("data.json", "w"), ensure_ascii=False, indent=1)
@@ -149,3 +173,7 @@ if __name__ == "__main__":
         telegram("Confirmed alerts, " + stamp + "\n\n" + "\n\n".join(
             "🔴 " + t + (("\n" + l) if l else "") for t, l in new_alerts))
     print("done:", len(new_alerts), "confirmed alerts")
+
+
+if __name__ == "__main__":
+    main()
