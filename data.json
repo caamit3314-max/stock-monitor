@@ -1,5 +1,5 @@
 {
- "updated": "09 Dec 2026, 15:51 IST",
+ "updated": "09 Dec 2026, 17:32 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
@@ -14,15 +14,7 @@
    "symbol": "TIPSMUSIC.NS",
    "price": 786.1,
    "day_pct": -1.48,
-   "news": [
-    {
-     "title": "TIPS MUSIC LIMITED",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOc2Q5V0x4RWxPbkNldTBZOWx0bVpBWkF4Y29UOG1HNWMwb3lrS1RXZHBjMTVOMnpvZ2NDU1g5ZWZ2Mk1VaWhNS0MzVm11UXlKSXJQWjZoVXBwS3ZKV3pqYlg0dXRFTnNRcDU3dWxBaUdtSlRSZkZtSlBrTmtITndnX0t6OWExSkJBVElndEQyRmw0b3lDanpuRkQzRm8?oc=5",
-     "when": "2026-12-07T14:57:22+00:00",
-     "src": "BSE",
-     "dom": "bseindia.com"
-    }
-   ],
+   "news": [],
    "results": null
   },
   {
@@ -62,36 +54,7 @@
    "symbol": "ANGELONE.NS",
    "price": 389.0,
    "day_pct": 0.17,
-   "news": [
-    {
-     "title": "Nifty Capital Markets index jumps 2%; Angel One, Motilal Oswal at new highs",
-     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3B1RDZLcmF5LUstbzFPcXFLU09BUEp0N2ZtaVc3MzhxSm5FZ3NLUGtDOFFoTi1lQmJYZWFyQTZ6bHVYWkVHbmVnV2Nic040SEFCcjVFX3NJWEtWVjdHOU9qNEM3WVBnT2JIT1VTbzhkOGROQjhRSDBoVDVNT2Uxa2ZnSXFMMWxzY3JtNFRWZlQxdU9ITHFBdWlabml2dTFyN2ROVTI5UUV6cVVVU2MweDNHVWxwQnpTc1hxbG9Nbnc0SEtuVGVsS1V0T1lRbzR4cUZycHp4dDhYYjd2WXfSAeMBQVVfeXFMTlV4VzRLRGx2ekhfcnNqMlFHYUczaE1zcGhzRzQ1WUgxNVd4YUVjTnZpOEltS1N0NDVaekVDVGpfWE9lVHc3eDhadTlJcnQxQThwRlNjNlRzQVFxaTJVY0syeTFNdnZtc19RYmZXUzB3aUFnV1pUSEVvRk40bmFZWnM3WkdQNXFpUURDQkpUb1FRS29tejBKSEE2N2EzYUlzTFVlZjQ2anJNS3lGNDJUY1ZZaUtzdVdYUF9sZ1RSZk9hZUtHU0ZtbFpLZmlBdmQxaVN1NURzTVB2SFJ4ZmdUcnRGcWs?oc=5",
-     "when": "2026-12-09T05:32:45+00:00",
-     "src": "Business Standard",
-     "dom": "business-standard.com"
-    },
-    {
-     "title": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklNU1FzVFhuNjFPVE82dk1nMldLRVNlYXh4aTZZTXhSY2pFLWJiVkp4VEFxQzJtVC1jdFlQY3VGOXEyc1pjb0FfTFN5ZjQ4c3FqSWNqdDdmaVBVcFdERnh2UTMzZXdIVmRsRlVub0xiWFgtOXJCV3RzSThRUGtpaWpCN1JHcVdQZjF2RkhSRF91Y01uYjRsUnppcmt0WE10RWRZRVp2MXN4YlRua1NvakJjUk1pcVlWNmRUVl9NSS1vOGdiZ2FlY3lPQXBCeFRKRF80SlVRWlFpeUZsekhGSGdUVVFBekZLZ1JFNUdYS0pPcjFyTWRpNThZb3RPWFpVVHdaYjhHRm1aNUhB0gGSAkFVX3lxTE1xajZpZFFValhwMlNSMVlDLTJQanhCeTUwVXFvZzNoakVXbVdQT3RQSkJUMTE4NlROVVlENjd6eW13TkJIbHZGTDlsSkQ0STVWNEItaEdSQ09xRWFoM3M0NmZTX05adzNfRkxNLUdsVDhlSktQeUR6Ukg3SUVKQnRHNU1xSEpIUDJfZFh5X09Da2RjNTZia2t1OUtpX1o1blVkTVBwZkg3WTNjNlBXRC10alRlNFhYZWZGYTluMWdub2RDaGMteHdiOHZ6RklXbjM2eUhuaDdkenkwVnZYTjZYREF4NW96LUNIYU1JRTlyZ1BXUnZURHByRmFVeXhHZjlvMC1RS0hudEgxZEFxLVczckE?oc=5",
-     "when": "2026-12-08T08:50:53+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
-    },
-    {
-     "title": "Buy Websol Energy System; target of Rs 88: Angel One",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWthV3NqclBMSVJBNmJubDRySEszN3lVV0V0dnpsYzFTSHI1YjgtQTNoa3pTQkduTTltQTJuSk9KOXA3bjFCQUN2SUlhTFJjMnNmNHQ1Q284V2JDOU9qVUllYVNMclpBYV8xcDhsLTRqY3NNVWNjSnlDN2duQ3V1MnBYbm5hYXprbGFZR2NIcmg0VWxRcTFkMjFKRENkOVdPRUpwb2NPUEljYkJ5c3RUdGZXZ2HSAboBQVVfeXFMUFM5djJlc09PVGVsSFE0ZXc5X1hvLXJocFVka25oekdLY3Vldm9EaXVTV3dxaUNSWGxnd0FaRmZnX1Q2RmdUcEl1ZldyWF9EbmI4R3FhNnRIYUZ3R281WTVmcW9ieXhXQXc0RGR5U2lHSV9IWXBUTmdpN3dCbTBKeUxGV0Uxd3RfZ2p6dmF4RmEyZ0JGQXJRSGVtMlc4OWVVVVVIUHNPVFZEVGhIb2RRMmRwY3A4T1RXUzhR?oc=5",
-     "when": "2026-12-08T06:27:51+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    },
-    {
-     "title": "Groww adds nearly 96,000 active clients in November; Angel One retains second spot",
-     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbnFaQnIySktpUUV1d2NFQ0pVb295QUJoZ0p3ZXhYYUVPQlM4MlZxZU41Yk5aT3hNVUNjUk9YNGlobFd0ckJsRFM4dW1ZekppVEJrWGNwN3VIeFdMTGdkSlJ3c1o3cklDVjRRQXU3Nm1DZXIwOXZfMkxQSUVDUVVudlpCZjJZN2lhZWNXRXdqNkVkZWlJWFhiaXJEZG5UajdEM3FsZU9jZUR0VEhHdmQ2dTBsdHRZd3BZTGhSVXI5UnNPVF9LT3AwaWJFVEpXYmM5N1R5TmswdjRXMThERW1ra2N1WlJJb2tnMDA4WNIB5gFBVV95cUxPVlN5UG51QnZMbnQ5dzlpU1FYN0FDdHpQVV9kNDB1bmtFa3dPMVdjRWdldFp4dE1lbFhMZ19NejhyQnVMaTFqN3RISVR1S1lteG5KcXlSMXhDYWVWV0JKSkw0SF9kWGxXX3RTNnBnSWVsUlpSZjZyNUNyM2MwVk1WZjZGOU5XeFZJWnFTdjM4NjFGeUlSSWF1UlVMVVF6OUZUSXIzeWZob1ZrYlo0UjJwaGtrZlZ0d21ZYmlvWTZ1X1plNk1RVHFONGNXZ2VxaTM0Nzl5RlJTWE9rTm1uZWhLVnd2RHFydw?oc=5",
-     "when": "2026-12-07T13:32:09+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
-    }
-   ],
+   "news": [],
    "results": null
   },
   {
