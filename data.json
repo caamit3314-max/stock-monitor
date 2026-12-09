@@ -1,19 +1,19 @@
 {
- "updated": "08 Dec 2026, 16:56 IST",
+ "updated": "09 Dec 2026, 11:34 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 977.7,
-   "day_pct": -0.13,
+   "price": 980.75,
+   "day_pct": 0.31,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 797.9,
-   "day_pct": -1.4,
+   "price": 793.95,
+   "day_pct": -0.5,
    "news": [
     {
      "title": "TIPS MUSIC LIMITED",
@@ -28,41 +28,48 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.1,
-   "day_pct": -0.5,
+   "price": 20.0,
+   "day_pct": -0.99,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.93,
-   "day_pct": -0.64,
+   "price": 53.43,
+   "day_pct": -0.93,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 247.25,
-   "day_pct": 0.86,
+   "price": 245.75,
+   "day_pct": 0.24,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 948.3,
-   "day_pct": -0.12,
+   "price": 932.1,
+   "day_pct": -1.82,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 388.35,
-   "day_pct": 1.0,
+   "price": 392.55,
+   "day_pct": 1.08,
    "news": [
+    {
+     "title": "Nifty Capital Markets index jumps 2%; Angel One, Motilal Oswal at new highs",
+     "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNV3B1RDZLcmF5LUstbzFPcXFLU09BUEp0N2ZtaVc3MzhxSm5FZ3NLUGtDOFFoTi1lQmJYZWFyQTZ6bHVYWkVHbmVnV2Nic040SEFCcjVFX3NJWEtWVjdHOU9qNEM3WVBnT2JIT1VTbzhkOGROQjhRSDBoVDVNT2Uxa2ZnSXFMMWxzY3JtNFRWZlQxdU9ITHFBdWlabml2dTFyN2ROVTI5UUV6cVVVU2MweDNHVWxwQnpTc1hxbG9Nbnc0SEtuVGVsS1V0T1lRbzR4cUZycHp4dDhYYjd2WXfSAeMBQVVfeXFMTlV4VzRLRGx2ekhfcnNqMlFHYUczaE1zcGhzRzQ1WUgxNVd4YUVjTnZpOEltS1N0NDVaekVDVGpfWE9lVHc3eDhadTlJcnQxQThwRlNjNlRzQVFxaTJVY0syeTFNdnZtc19RYmZXUzB3aUFnV1pUSEVvRk40bmFZWnM3WkdQNXFpUURDQkpUb1FRS29tejBKSEE2N2EzYUlzTFVlZjQ2anJNS3lGNDJUY1ZZaUtzdVdYUF9sZ1RSZk9hZUtHU0ZtbFpLZmlBdmQxaVN1NURzTVB2SFJ4ZmdUcnRGcWs?oc=5",
+     "when": "2026-12-09T05:32:45+00:00",
+     "src": "Business Standard",
+     "dom": "business-standard.com"
+    },
     {
      "title": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklNU1FzVFhuNjFPVE82dk1nMldLRVNlYXh4aTZZTXhSY2pFLWJiVkp4VEFxQzJtVC1jdFlQY3VGOXEyc1pjb0FfTFN5ZjQ4c3FqSWNqdDdmaVBVcFdERnh2UTMzZXdIVmRsRlVub0xiWFgtOXJCV3RzSThRUGtpaWpCN1JHcVdQZjF2RkhSRF91Y01uYjRsUnppcmt0WE10RWRZRVp2MXN4YlRua1NvakJjUk1pcVlWNmRUVl9NSS1vOGdiZ2FlY3lPQXBCeFRKRF80SlVRWlFpeUZsekhGSGdUVVFBekZLZ1JFNUdYS0pPcjFyTWRpNThZb3RPWFpVVHdaYjhHRm1aNUhB0gGSAkFVX3lxTE1xajZpZFFValhwMlNSMVlDLTJQanhCeTUwVXFvZzNoakVXbVdQT3RQSkJUMTE4NlROVVlENjd6eW13TkJIbHZGTDlsSkQ0STVWNEItaEdSQ09xRWFoM3M0NmZTX05adzNfRkxNLUdsVDhlSktQeUR6Ukg3SUVKQnRHNU1xSEpIUDJfZFh5X09Da2RjNTZia2t1OUtpX1o1blVkTVBwZkg3WTNjNlBXRC10alRlNFhYZWZGYTluMWdub2RDaGMteHdiOHZ6RklXbjM2eUhuaDdkenkwVnZYTjZYREF4NW96LUNIYU1JRTlyZ1BXUnZURHByRmFVeXhHZjlvMC1RS0hudEgxZEFxLVczckE?oc=5",
@@ -72,7 +79,7 @@
     },
     {
      "title": "Buy Websol Energy System; target of Rs 88: Angel One",
-     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWthV3NqclBMSVJBNmJubDRySEszN3lVV0V0dnpsYzFTSHI1YjgtQTNoa3pTQkduTTltQTJuSk9KOXA3bjFCQUN2SUlhTFJjMnNmNHQ1Q284V2JDOU9qVUllYVNMclpBYV8xcDhsLTRqY3NNVWNjSnlDN2duQ3V1MnBYbm5hYXprbGFZR2NIcmg0VWxRcTFkMjFKRENkOVdPRUpwb2NPUEljYkJ5c3RUdGZXZ2E?oc=5",
+     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeWthV3NqclBMSVJBNmJubDRySEszN3lVV0V0dnpsYzFTSHI1YjgtQTNoa3pTQkduTTltQTJuSk9KOXA3bjFCQUN2SUlhTFJjMnNmNHQ1Q284V2JDOU9qVUllYVNMclpBYV8xcDhsLTRqY3NNVWNjSnlDN2duQ3V1MnBYbm5hYXprbGFZR2NIcmg0VWxRcTFkMjFKRENkOVdPRUpwb2NPUEljYkJ5c3RUdGZXZ2HSAboBQVVfeXFMUFM5djJlc09PVGVsSFE0ZXc5X1hvLXJocFVka25oekdLY3Vldm9EaXVTV3dxaUNSWGxnd0FaRmZnX1Q2RmdUcEl1ZldyWF9EbmI4R3FhNnRIYUZ3R281WTVmcW9ieXhXQXc0RGR5U2lHSV9IWXBUTmdpN3dCbTBKeUxGV0Uxd3RfZ2p6dmF4RmEyZ0JGQXJRSGVtMlc4OWVVVVVIUHNPVFZEVGhIb2RRMmRwY3A4T1RXUzhR?oc=5",
      "when": "2026-12-08T06:27:51+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
@@ -83,13 +90,6 @@
      "when": "2026-12-07T13:32:09+00:00",
      "src": "The Economic Times",
      "dom": "economictimes.indiatimes.com"
-    },
-    {
-     "title": "Angel One shares fall 2% as gross client acquisitions fall 19% YoY",
-     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX1A3dVNyTEVva0Vxd09xUTRaZTVSbnFSRERtUDJMZi1BdUFZMjcyYlMxbVI4OEtPeU1kamloNmZpY2dtbXV2aFR4WUlSN2dHaGdCUkZGc3ZNZVExQnBUd0h4Rnp5bkxRRHRQcGh2WHgtZUdBdnI3UV9NVVZpSVJ6NUNqcGVnS1Z3UkQ3VHg3WnVsUjA3OGZzQmVxdFpTbnoxMnhESHRIV01pQzBKM3AxNTBpREtXbExxdGs5UElKbWFhbTctVWt0MA?oc=5",
-     "when": "2026-12-07T09:13:01+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
     }
    ],
    "results": null
@@ -97,103 +97,81 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 826.0,
-   "day_pct": 0.11,
+   "price": 825.85,
+   "day_pct": 0.09,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 131.66,
-   "day_pct": 2.78,
+   "price": 129.57,
+   "day_pct": -1.59,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1800.0,
-   "day_pct": 2.32,
+   "price": 1753.8,
+   "day_pct": -0.31,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 137.74,
-   "day_pct": -0.37,
-   "news": [
-    {
-     "title": "Sula Vineyards shares zoom 12% after launch of wine-based ready-to-drink brand ‘Game On’",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUzRVWWJLZWp2S0ozeG4tUDItWjliYThGbURyMjZnRFV0NkhFUHBvZVQzVW9QRHg1WWpkVnVrRzZXVmp2cTlEN0J6ajhhRzBXZlJhV3pXQ2VVa2dXY21vYjJWNmVaN3VuMlBNbnJzVnJLcVcxUGlNRGVQV3JoMUx3U3RQYkFfRkp2OXh3LTFRanBUc3VObTFjMmFaUklwVE1LSmRjLVpyNExhUXhxVnU3R09sT2tubXg0UWZEc01JT2w5RnBpWVMzVGUzYjlwVlppMklzc0dfM1QwcENTLWhJSDdBb3bSAeoBQVVfeXFMTzc2aXNzNXRiaDlOTWtxNzAyb0tVRlhBQkdrZC05R1l0QmVPeUNZdHNVYWFDS0IyUVZuSndBNDA3QzlEV2JRa1pHbGZGLUV0Y2ZDNy1uaXVUVF9WSmxyLU1UZXRGQnFMallkVC1aTld3c25aRXpaaVRKWVZySjRTLXc2ckVMSDVUcDNZQVpVVW40Z0dtdDNuUnZtOVBpb21uRmhRbEhDQURQOURDOXNoak8zejc1dGc3clpGUTVsdUVGRzVydGhxMWtzNGUwY1dVVXpCS2dNVldSb0xGMHpSekktR3pPMUNZMnV3?oc=5",
-     "when": "2026-12-07T05:16:58+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    },
-    {
-     "title": "Momentum Stocks: Sula Vineyards, HG Infra Engineering, Shree Rama Newsprint gain up to 7% on strong buying...",
-     "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdks5VkRlVzE3aktpckNTYjcxTXlzUWdRZ1BXLUFJNEtEc1BYRlNIUkkwT19TRmFFcDRSY1BuMnlXTjBhdElKYVpYZ0pxTmFZbTM5TTd6dXJpQlh2VUY5VVBOTHZfYmFQc254bnQ0RlZFWHI3YlFZclBPdFZNcFVKZHpfZmYybUlnMzFwbjE1bG5fSHZPUjQ1N3ZlaXJ2bGhtaHl0eEs1bFBMeEVTc0VxUlF2QnloSGxmaDZvTlBoMG1FSklNdDNRS3IzdkFXYW9XckVzNWgyQVl0Sll5VFl6U2s2T0YwRXl1aVcxcEVfN1N1UThuUExMbEl6OEstLXc3enYxbnNB0gGLAkFVX3lxTFBLeGpWamlHVjVFcGpZOG03U0dnd3B1NVl4YWlvc0tCUW01eXl3VEVzN21XZlNqUnNuY2JGUUFpUmd1dXJXYks3MF9pbzM4UWd6Q3BzNUNqaV9KN3RfdUpGWEJXbXhOUF9GQ2FxR2hVal9sQmNYTTktXzRBWXNnNGlxbUZnVU5nUnhFQ000UVhxV3Y4RHRBMmRYaVhsOW5PQWt1ZWZQUlBXXzhfMzY4T0x6NV9VUU1KS19uMk5HZGtpLW9NcnJ2NUdxUHNVckFPOEFnSngwc3JxamoxQmpaU0hFNG1HeHNlUjNyM3d2ZUhBdnFlbG5xeHk2YlhDXzBtR0JOYkczM3JmaW1ldw?oc=5",
-     "when": "2026-12-07T05:05:00+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    },
-    {
-     "title": "Sula Vineyards Share Price Today, Sula Vineyards Stock Price Live NSE/BSE Updates",
-     "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0o4bXV2NlhjR1VxaWwzRTkya19XSXZBRDRpMlJKRmoxTHlseXlVdFFwZEUyRjZDdlYzXzBFTGZieThRdW1aYmdKb2RMX2s3Z1k1c3RNcGN1a3JhcVFIR1NENkJ2TnhkMWdJUERGVjhDUzdJR3gyaWdTNElKaGFiR0RqYUNaQ2hJWHFwTQ?oc=5",
-     "when": "2026-12-06T23:03:18+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
-    }
-   ],
+   "price": 136.15,
+   "day_pct": -1.15,
+   "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1591.5,
-   "day_pct": 6.31,
+   "price": 1571.8,
+   "day_pct": 4.99,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.78,
-   "day_pct": -0.57,
+   "price": 15.56,
+   "day_pct": -1.95,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 665.2,
-   "day_pct": 0.05,
-   "news": [],
+   "price": 655.25,
+   "day_pct": -1.45,
+   "news": [
+    {
+     "title": "Eid Parry India Ltd Live Stock Price, Eidparry Live Share Price, 500125",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU00xQVhBY0Q2RWVaZDNWMGdSQUlqM2ZiVzcyWUVqSDZDVVVvSHpTVHNRRWdCTjBsVFpQSEl0SDQycWYzZmQ0bnZTUVZwZDIxdWUxY2xNRDdJU0FYZmhTc3YxYzFfNDUxY1JRcVRDRnhyZm41TTQtSzFkSkJHOHhmVl9Ua0hzNzA?oc=5",
+     "when": "2026-12-08T13:32:29+00:00",
+     "src": "BSE",
+     "dom": "bseindia.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 529.5,
-   "day_pct": -0.83,
+   "price": 531.25,
+   "day_pct": 0.33,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 213.79,
-   "day_pct": -0.59,
-   "news": [
-    {
-     "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
-     "when": "2026-12-08T02:12:20+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 218.32,
+   "day_pct": 2.12,
+   "news": [],
    "results": null
   }
  ],
