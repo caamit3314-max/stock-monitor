@@ -1,19 +1,19 @@
 {
- "updated": "09 Dec 2026, 11:34 IST",
+ "updated": "09 Dec 2026, 13:58 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 980.75,
-   "day_pct": 0.31,
+   "price": 977.1,
+   "day_pct": -0.06,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 793.95,
-   "day_pct": -0.5,
+   "price": 787.35,
+   "day_pct": -1.32,
    "news": [
     {
      "title": "TIPS MUSIC LIMITED",
@@ -28,40 +28,40 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.0,
-   "day_pct": -0.99,
+   "price": 20.01,
+   "day_pct": -0.94,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.43,
-   "day_pct": -0.93,
+   "price": 52.6,
+   "day_pct": -2.47,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 245.75,
-   "day_pct": 0.24,
+   "price": 248.35,
+   "day_pct": 1.31,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 932.1,
-   "day_pct": -1.82,
+   "price": 927.45,
+   "day_pct": -2.31,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 392.55,
-   "day_pct": 1.08,
+   "price": 389.1,
+   "day_pct": 0.19,
    "news": [
     {
      "title": "Nifty Capital Markets index jumps 2%; Angel One, Motilal Oswal at new highs",
@@ -97,40 +97,40 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 825.85,
-   "day_pct": 0.09,
+   "price": 825.0,
+   "day_pct": -0.01,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 129.57,
-   "day_pct": -1.59,
+   "price": 129.02,
+   "day_pct": -2.01,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1753.8,
-   "day_pct": -0.31,
+   "price": 1770.8,
+   "day_pct": 0.66,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 136.15,
-   "day_pct": -1.15,
+   "price": 136.67,
+   "day_pct": -0.78,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1571.8,
-   "day_pct": 4.99,
+   "price": 1571.6,
+   "day_pct": 4.98,
    "news": [],
    "results": null
   },
@@ -145,8 +145,8 @@
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 655.25,
-   "day_pct": -1.45,
+   "price": 652.7,
+   "day_pct": -1.83,
    "news": [
     {
      "title": "Eid Parry India Ltd Live Stock Price, Eidparry Live Share Price, 500125",
@@ -161,16 +161,16 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 531.25,
-   "day_pct": 0.33,
+   "price": 524.6,
+   "day_pct": -0.93,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 218.32,
-   "day_pct": 2.12,
+   "price": 221.69,
+   "day_pct": 3.7,
    "news": [],
    "results": null
   }
