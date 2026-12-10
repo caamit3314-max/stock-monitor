@@ -1,59 +1,59 @@
 {
- "updated": "10 Dec 2026, 14:13 IST",
+ "updated": "10 Dec 2026, 17:32 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 973.0,
-   "day_pct": -0.48,
+   "price": 974.1,
+   "day_pct": -0.99,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 777.3,
-   "day_pct": -1.12,
+   "price": 772.4,
+   "day_pct": -1.74,
    "news": [],
    "results": null
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 20.12,
-   "day_pct": 0.1,
+   "price": 20.07,
+   "day_pct": -0.15,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.74,
-   "day_pct": 0.02,
+   "price": 52.22,
+   "day_pct": -0.97,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 256.8,
-   "day_pct": 3.86,
+   "price": 255.35,
+   "day_pct": 1.92,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 927.25,
-   "day_pct": -0.31,
+   "price": 917.15,
+   "day_pct": -1.4,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 385.45,
-   "day_pct": -0.75,
+   "price": 386.5,
+   "day_pct": -0.64,
    "news": [
     {
      "title": "Quant Small Cap Fund adds Angel One and 5 others, exits 7 stocks in November",
@@ -68,13 +68,6 @@
      "when": "2026-12-09T05:32:08+00:00",
      "src": "Business Standard",
      "dom": "business-standard.com"
-    },
-    {
-     "title": "Stock to buy: Up 13% in one month! Angel One predicts 28% gains in 12 months; should you buy? Target price, rationale",
-     "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPdklNU1FzVFhuNjFPVE82dk1nMldLRVNlYXh4aTZZTXhSY2pFLWJiVkp4VEFxQzJtVC1jdFlQY3VGOXEyc1pjb0FfTFN5ZjQ4c3FqSWNqdDdmaVBVcFdERnh2UTMzZXdIVmRsRlVub0xiWFgtOXJCV3RzSThRUGtpaWpCN1JHcVdQZjF2RkhSRF91Y01uYjRsUnppcmt0WE10RWRZRVp2MXN4YlRua1NvakJjUk1pcVlWNmRUVl9NSS1vOGdiZ2FlY3lPQXBCeFRKRF80SlVRWlFpeUZsekhGSGdUVVFBekZLZ1JFNUdYS0pPcjFyTWRpNThZb3RPWFpVVHdaYjhHRm1aNUhB0gGSAkFVX3lxTE1xajZpZFFValhwMlNSMVlDLTJQanhCeTUwVXFvZzNoakVXbVdQT3RQSkJUMTE4NlROVVlENjd6eW13TkJIbHZGTDlsSkQ0STVWNEItaEdSQ09xRWFoM3M0NmZTX05adzNfRkxNLUdsVDhlSktQeUR6Ukg3SUVKQnRHNU1xSEpIUDJfZFh5X09Da2RjNTZia2t1OUtpX1o1blVkTVBwZkg3WTNjNlBXRC10alRlNFhYZWZGYTluMWdub2RDaGMteHdiOHZ6RklXbjM2eUhuaDdkenkwVnZYTjZYREF4NW96LUNIYU1JRTlyZ1BXUnZURHByRmFVeXhHZjlvMC1RS0hudEgxZEFxLVczckE?oc=5",
-     "when": "2026-12-08T08:50:53+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
     }
    ],
    "results": null
@@ -82,56 +75,56 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 822.0,
-   "day_pct": -0.48,
+   "price": 822.35,
+   "day_pct": -0.68,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 129.14,
-   "day_pct": -1.91,
+   "price": 129.2,
+   "day_pct": -0.08,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1748.9,
-   "day_pct": -2.84,
+   "price": 1753.0,
+   "day_pct": -0.96,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 135.05,
-   "day_pct": -1.7,
+   "price": 135.19,
+   "day_pct": -1.6,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1531.8,
-   "day_pct": -3.75,
+   "price": 1530.9,
+   "day_pct": -2.3,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.65,
-   "day_pct": -0.82,
+   "price": 15.64,
+   "day_pct": 0.0,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 652.45,
-   "day_pct": 0.27,
+   "price": 649.6,
+   "day_pct": -0.17,
    "news": [
     {
      "title": "Eid Parry India Ltd Live Stock Price, Eidparry Live Share Price, 500125",
@@ -146,29 +139,26 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 532.65,
-   "day_pct": 1.38,
+   "price": 527.1,
+   "day_pct": 0.32,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 212.79,
-   "day_pct": -4.84,
-   "news": [
-    {
-     "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
-     "when": "2026-12-09T13:48:58+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 212.08,
+   "day_pct": -5.16,
+   "news": [],
    "results": null
   }
  ],
  "alerts": [
+  {
+   "text": "CMS Info Systems: price -5.2% in a day (₹212.08). Check the news before acting.",
+   "link": "",
+   "at": "10 Dec 2026, 17:32 IST"
+  },
   {
    "text": "Safari Industries (India): price +6.5% in a day (₹1594.1). Check the news before acting.",
    "link": "",
