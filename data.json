@@ -1,71 +1,101 @@
 {
- "updated": "11 Dec 2026, 17:26 IST",
+ "updated": "14 Dec 2026, 11:59 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 982.6,
-   "day_pct": 0.87,
+   "price": 989.6,
+   "day_pct": 0.71,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 765.5,
-   "day_pct": -0.89,
-   "news": [],
+   "price": 800.55,
+   "day_pct": 4.58,
+   "news": [
+    {
+     "title": "Tips Music shares surge 8% after Rs 723-crore block deal, 7.9% stake changes hands",
+     "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRWVQY2U0ajFBOWhfMUNRcU1uZ0tLRzB1T19WOFE1ekhvR1hnOWIzTDVwV0NwazBNRkh0WmlKY3YxbF9qZFpWRWRHWWlTSXNHLUVWQzdVWE1CWXQ5S1dDQTZsTjY1OFBWYjNST2tGMGFnQnhSblU0dDVOZlpsbUtZVTFDQzdMY3RnNkpJcDh2cmVlMEZxbG8xNUVMV0VzOTBnemtleHVZMmw1amVIVmh1eVRCc2pvaHY3NjZrbWl6RWlaSFkzdkQwTjNkNkZZR19DM2RqSG9IUEoyM1R20gHiAUFVX3lxTE5MTm9nei0xSmF4RVR1aGQ4R1E5YnJyQ3N1Z24yTzFtb1h5STh0MnVVM3NhQkI0Z0JGUUx6RnZvV1RTTE1PRGlJMTg5QXoyaXI1V3E1SDk2MkN5RTg1RkJuU0djeTlaNndYeHZTTVJxbnRpbnQ3SUhNXzA3cDV6MmtTSktIZXI2bzM1QzNUal8zSlNsWnRQaEFmWTYwVjJkUUJhSEFHWTJiVkRIMjlNdmQ5Zm1ZVXQ5SDBhbFpKdnJORUpFdTFQNEVnVkNOYm9ua2xHSmRtai15ZkE3ZVJ6cm1KUWc?oc=5",
+     "when": "2026-12-14T04:48:24+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    },
+    {
+     "title": "Price Action: Rubicon Research gains 2% after receiving US FDA EIR; Tips Music jumps 8% post block deal",
+     "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQNGR5aVVHVmJQUEtCZ0dNV0JLdlBqSGZJWGY1SFFyVFdYbEVRNlZMVkVfWUdyekFzUzR4QU03d0paZThJZUVKbUd4ckJKQ0liNE5SczR3SllGUGh6VXhsOHppbFhfLU9SLWdrY1lQOGhEWkN2S1hycWgtSmpuUFBleGE3bGpjZ3B1RUNOSXd3WTh5SV9RNWZjZmdONVhja093akUtWUVNUDFBVDFSbW5EZlFYc2RMSGg1Q2tmWDZ2elNJY3AySDd5QWxDUk84Q29lNG1oemNkNTZSdVZOSXF6eW9sVWNqbTZScFJjStIB8gFBVV95cUxPWTZxVXBsRFg4WUVBY1l5UDBhZEZ6aFFCcXlOTndTMS1uOThsSnF1dlV2YkxQMEUxS3BTdVFNOUl1aEU3bklNYjZYQXBwQXVWZjBGTkVEWFVHRUFFd0NQUzM5SzBrYUgyZDAyZUFnV0xzd0p1ay05UVhBVmJfWmM5c1VzbjZwYUdGOUF5QXVidXFrREZNYTd0TDRpOUctdFByVVAwc0Uwd1BYTVFtakV4OWtyQTVGd1dEeXVBMEM3WGw1RC1zZnlCbHQ4MUFjSEdlQmVCRUx0UjRWamw2WVQ3c0cyNFNfam5MSVlHTVlNY3M1UQ?oc=5",
+     "when": "2026-12-14T04:28:15+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.86,
-   "day_pct": -1.05,
+   "price": 19.68,
+   "day_pct": -0.91,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.4,
-   "day_pct": 0.34,
+   "price": 52.33,
+   "day_pct": -0.13,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 260.05,
-   "day_pct": 1.84,
+   "price": 258.3,
+   "day_pct": -0.67,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 929.25,
-   "day_pct": 1.32,
-   "news": [],
+   "price": 922.6,
+   "day_pct": -0.72,
+   "news": [
+    {
+     "title": "Home First Share Price, Home First Stock Price, Home First Finance Company India Ltd. Stock Price, Share Price, Live BSE/NSE, Home First Finance Company India Ltd. Bids Offers. Buy/Sell Home First Finance Company India Ltd. news & tips, & F&O Quotes,",
+     "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMzRYOGhWUXB4MHJuREdmZTd4ZFRLOVdiTHJ5X1pQYlpOTExMN201ZUQzdWhXU3JSNjRrX0p1MnFPblFqVzIwcFF3WThjRkpQNW9qRkZlMzl1N2xsVjliOFhNcTNKbk8yYk9mSm05OGN1dmk0UW16UlU5SG9YTzM3Q2VoaldENmI3aHVHM08zdlJTajJPTUZld25SYVJaXzRw?oc=5",
+     "when": "2026-12-13T18:54:11+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 387.7,
-   "day_pct": 0.31,
+   "price": 407.7,
+   "day_pct": 5.16,
    "news": [
     {
-     "title": "Quant Small Cap Fund adds Angel One and 5 others, exits 7 stocks in November",
-     "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN05NcFd3bmtESGJoWFF4aDhxVkhpaXBlMGZMMXNsdnprRHB0S1ZHRGN5U21JamZ5ODlJWXYtU1hHUGxHMFFrd0huWTM1X0VDTE9RQ1ZwajR4S2U1MGw1blk1WlZzS1hsNEFkRnJtaGdFMzQ0NzMwbG1BTXh4SV9NaWw4dEhTeW1ya3hhUWVUb055cWI0Sk1lYUtmZUVLNlphd0otaHR3TWItcVNwb2U3Z0ZvcEg3dnpQTGZPMmxOaEY4Z2xLeFNXREc0am9kNUFDOEtJa2xEc09rekFieFhPVEtyd3bSAd4BQVVfeXFMUC1wdTVzOFpqRy1xcmtuZXNXM3lSMUJuX1kzY2hmSzZjSHNaS24zaXF1b0VQcW91X2J5TkxWVVRxOVRtVm5hQmJpaXFsOUxibnJRVExrelRiNjFFOTFMRlVqYUMxbEctNE1ZTDFPMVVMY1RzaG93MldzYVBnQ1NuMWI1NTBweVZwVGV0bk96NGZicUFJdGN6LU85UWdDNk5jTkhfdVgzWEhYeC1UMDNCU1lDZGVLelk4bnc4Vm51Sk5CVjRndVVxZjZ3dWt0VzNybTRKNi1BMkplN2pjQUNn?oc=5",
-     "when": "2026-12-10T07:34:25+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
+     "title": "Angel One, BSE, other capital market stocks rise up to 5.5% amid report on scrapping of LTCG tax in Budget...",
+     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPd2NkdXhiQTdvM293S3lMY2I5QkdoQWZ0RDR5alFYcS1LY2ZLd1FqSTl2U1dOYlR5OTI1U3ZlX3RWLVFvMHJBTG5CN3ZXZHJnZTJLVUN1NlRRdUJYOEZCMmJhb25kWXVDbmFMS0JKRkdSaXF4WWYzNDdINTdhSlF6eU14YU9lTHlZN3RFTkkwNVk4YnpMdHVmS3gzc2ZCRzNSbzZYSGJiWm1lQzFNbHJlbWZrQTk3MktrbUZBbVZiNjRFZXFNXzR1Y2dUeFdhc3MzZENfYkI5NF9hMnNZZHBGd2FGY1lORlVBTjkyRW4yZnNWNjhEUTNBRXNuazJTM3dXT3Nr0gGIAkFVX3lxTE1ILUhQVEU0Z3ZOZlhjWUFNYkliYl9GZ2tzMGFkRlZsWnlSRThJSlp2T0k3c0NqQW9GYWRsd1BpdHBXeHZQazBjcm41S2JhVjNIUS1yUlAtRHNuaTRnMGhVS09lRG9aNmRYOW1pR3o5a055Sk9fd1V6VTdRNWV6NEZ2V09lczl3MHVyajhBcGgzdWVKNzFvR2R1M1V6NGk2aXpkVlF2blNOTXFEWmNST2tRV0twMEdwZnltWWFhNkJIR3NaWlBhYVVvTE1fSlR4UmQtNHA3MzR6QmNzbWFlaHZLbUptdnBrQ0NKZEFMS0ZMbVdMdGdoTllIUHUyS01QczFlM0JybjZSYQ?oc=5",
+     "when": "2026-12-14T05:37:31+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
     },
     {
-     "title": "Angel One Share Price Today, Angel One Stock Price Live NSE/BSE Updates",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXlqMjA2VXR4R1hORnRYajI4T0RabE9pUXo2NDdSdy1SUnBIZXhSY1U2ellYTDNTRlAwZlR6NGZnRUQwaFZjdTlmcXd0WGZWajBlX2k3VTlQSTZPT3VfaDl3bGVlYnpGVEhUdXFQSzFmWG5rZUZRbzQ1WHpuRVB3SjBnWQ?oc=5",
-     "when": "2026-12-10T02:49:46+00:00",
+     "title": "Nifty remains range bound, as tug-of-war for control persists: Angel One",
+     "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNOHRLVjFPWndJblJBQmVLT3BlMGhpbHpjaVFoaC1qRzZDVUwtLWRoYnNEYUVWX2ROUFM5amZ0Qm1KTENsSTluWHlhcGg2bDlNWHNZNDRMU0VtUHpsVk5KYVN1cnE4bG56RHBDVDMzdzQ5V29nbU1Qc3VXWmhuWW5hVF9zajZmU1NWbkdmV0NJTk1RMzdNZGtXTGo4RkNrNHhTcnVyV014QktTUm1zQUpxY2R1QmZwRnNBS2NtOUlPV3dsNkxWRWVRZ1Z6YnA4ZFNBa0pzUTAtclVjSTFOWndHMkZGLUxvelVrUXItVlM2a9IB9AFBVV95cUxNeDg2QmU0SW00ZnVSYk03eWZVRUNoWHhHWlprQzJUSXpMY0ZHSnEyeFpvaHZ2YXphUmx2Uk9KZ21DN0pqdlJKOUNJaGNKVk5Jb2FWcjIwZFdycWhHM1c5aUxycVJFanNRbmRTSm9RaHZmLXVNczFZc1FtNHl2M1g4NTZkOGw4Q2pjNVdfUU5iZTRpby1XTlBsb0VmVFBFU1otbmRUc1I1MFhMeFBzQVU0MmdSaGgyNEh5YXV2NVpYUW5XeHh2NU1OSUo5VzhlT0VIdHg0dHFPZVBCbGk0bkdBWWs3TWpZQVFiVFBNSGNZYUxRTEVh?oc=5",
+     "when": "2026-12-14T02:19:39+00:00",
+     "src": "Business Standard",
+     "dom": "business-standard.com"
+    },
+    {
+     "title": "Quant Small Cap Fund: Angel One, Sansera Engineering, Apollo Tyres among stocks bought and sold in November",
+     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOc0FLcEd6bHh5WDlxXzJSc2ZKcV9uaGZxTXFpVjBaN1RFSlBvMWl6ZFRBU2QwTkhrdFZHbjBsSTBIVHRUWHZhU2p2eGhrZHJtMFljdTI1ajJ3QUp6VUJWODlLMUpfZGIyY1NQVlZwRUh3SkR0b3pzb2o3cXZiNkljNTFiRmlxREZIb1ZpcWhIWG1UZTNqSlNDQ2FmWktyajZGWWhhS0Y0X3FpMWo3RENuc0hkUzhNR1lZNGtGaUQxbUNEblpSTDhnV0NRc0tuYldIaTNOZFFQaEU1TENubDhkellnbXdhWmN4azMzbW1CbDlXeFBabjhIUmE3b2lfbmthTGloYzU5WVo?oc=5",
+     "when": "2026-12-13T09:36:26+00:00",
      "src": "The Economic Times",
      "dom": "economictimes.indiatimes.com"
     }
@@ -75,77 +105,85 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 814.15,
-   "day_pct": -1.0,
+   "price": 813.75,
+   "day_pct": -0.05,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 127.45,
-   "day_pct": -1.35,
+   "price": 126.75,
+   "day_pct": -0.55,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1755.0,
-   "day_pct": 0.11,
+   "price": 1749.3,
+   "day_pct": -0.32,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 134.39,
-   "day_pct": -0.59,
+   "price": 133.48,
+   "day_pct": -0.68,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1588.3,
-   "day_pct": 3.75,
+   "price": 1622.3,
+   "day_pct": 2.14,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.23,
-   "day_pct": -2.62,
+   "price": 15.01,
+   "day_pct": -1.44,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 653.0,
-   "day_pct": 0.52,
-   "news": [],
+   "price": 652.0,
+   "day_pct": -0.15,
+   "news": [
+    {
+     "title": "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
+     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLXlxcXJFQnJvV0J1RWNPb0w4d0g0N0N3cV9nRnRiTUZhWnR1WHRWOTVxZ0U5cG5nMDlFYm96RXFreXFrcUNXS0syak5kRVMzZm5OQzFWU3dac2RnX0daZVFhcXU4T1hRdDkwUm5lbGpzLV90eHhsRGhBTzNEd1V4SjVCZng0SzZSTm1FSXp2Q2tQdmo4YkdXeXA1U24tNWFvcnllQ2xwOG9BYWF5bFRVcGlNS2xSUzlScU9SVlRBS0tDUnc2Nk5lY2gwSHZpOWlvWjh6Vl82aV9JRHMxUGh4RUFFSE9OSkVuSUFwYlVBb1ZVQ3R2cW1OMjl4X2sySWpreFo2WGFxNzc1MHRrMWhj0gGUAkFVX3lxTE5kRDRfZXF4d2dhNUo4cWxxMmVKekJlN2l3TEM0MXAyREg3bUNRZTAxTDIxSFI2eVN2cVcxUW1TeGtsTnMyeFQ4LWo2bzJvZ2NrZThKei12dWEwUUNLS21FQWh4ZV9BcXdhNUJaNDVuQV8ydlcxcjVNeGR5dF9KRlltamtxeTRiNlgxemtIQjZxZXpvOXllVm9RZHdhZkV2eDhhdkhLZFF0THFfQ0IyVnpoUmhmbFdUdHdpcVNOb1NFYkZReFY3UXpxSEJYZGNSWWNkTW85eXBWQWVkeXZCUlFnMGhPN3FwcE5vRkRlb29Hc3RfUGluTlpPYThnOFExUjA1MXRpYXpybnJfcEJUNFlLZ1BreA?oc=5",
+     "when": "2026-12-13T10:12:17+00:00",
+     "src": "Livemint",
+     "dom": "livemint.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 541.95,
-   "day_pct": 2.82,
+   "price": 544.55,
+   "day_pct": 0.48,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 207.81,
-   "day_pct": -2.01,
+   "price": 203.8,
+   "day_pct": -1.93,
    "news": [
     {
-     "title": "CMS Info Systems Ltd.",
+     "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
-     "when": "2026-12-11T10:06:38+00:00",
+     "when": "2026-12-14T00:00:22+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -154,6 +192,11 @@
   }
  ],
  "alerts": [
+  {
+   "text": "Angel One: price +5.2% in a day (₹407.7). Check the news before acting.",
+   "link": "",
+   "at": "14 Dec 2026, 11:59 IST"
+  },
   {
    "text": "CMS Info Systems: price -5.2% in a day (₹212.08). Check the news before acting.",
    "link": "",
