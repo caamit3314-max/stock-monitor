@@ -1,35 +1,20 @@
 {
- "updated": "15 Dec 2026, 14:04 IST",
+ "updated": "15 Dec 2026, 17:30 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1004.45,
-   "day_pct": 2.49,
-   "news": [
-    {
-     "title": "Sona BLW Share Price, Sona BLW Stock Price, Sona BLW Precision Forgings Ltd. Stock Price, Share Price, Live BSE/NSE, Sona BLW Precision Forgings Ltd. Bids Offers. Buy/Sell Sona BLW Precision Forgings Ltd. news & tips, & F&O Quotes, NSE/BSE Forec",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
-     "when": "2026-12-14T23:35:21+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 999.0,
+   "day_pct": 1.94,
+   "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 787.25,
-   "day_pct": -0.47,
+   "price": 779.9,
+   "day_pct": -1.4,
    "news": [
-    {
-     "title": "Tips Music Ltd.",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjByYmNRdkgxaHhENHJDUmJzcXlYaGZJdFJ6WjBveXZ2ZmZ4S0U3Y0tQckJJTjZrYXdIci1MNjRwelZ1Yi1RTV8zbVppYjJyYkdWcjBUMllzTEsxaVh4Q2ZJYjUxamc5VG14Tks1dTE5TE5JVnh4UnZoa1JhUlhkMGtxcXRLQlhxTy16REhyanhERUZoNVdZUldFMVJrVUxfZWlHSWdjSFpyanM?oc=5",
-     "when": "2026-12-15T03:50:08+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    },
     {
      "title": "Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63%...",
      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc1dXbllrbVFsREg5bUdfamExS291MURrVG9naGFQbUloSFNYRWZtVk9GVlg5d0pxaTNON09YclR6MGEydkppNkJLeDlVTHNsY2dSVXVNUWFoM0FPQ0M2SVZld2FVcnliX2RadGsyY003X1kyNXpiNkhnY2t4dE9VSjdFODlSalJIUWdBRm9LT1FTQzhfTWVMWjU3alBmb05pRE8wY1BrLWw4dHRhODFLUWlaMlA2VWJaTlotQU9Eaks3Q1paT0NZTkYyTTlnSHRvekUzeTZHYUg1TnRTSUxFZGR0Q1BaeFQ5anpLVVVoSUZkOWFtZzZWaGlTczRzRV9PZzFQRdIBigJBVV95cUxQMldBRFhXWnBtMWx0MmJZMTUySkhwQ0cwVklwRnhkZ2RweWdibFM5ekFoTlhZUU4xeTVhMVV0N1k4ZVVqcGZpODJVRDVtZk5OeG5IMEZVcENmTGZLZ0VPZjlMZ21oekUzN3VEVmZtU2U3c25tbjZnbGNYZVVtaTM5S3JaakJnRkpaNVdTRlAxTFRSRzJrTHNPNjY3RzQ2Z2MyNDZKTnRNZHljMFc0WVhlNFdSZUlGY0k3TVVRb2Noa294eGhMbmNKSXd5X3Zxcm9VU2RsVTNub2cxdVdLczBkdmFaZGF4ZVBFVWF2N0RQaUJiTmo3eHFKYW9rOS1LOFNYbmowLWU5MzFqQQ?oc=5",
@@ -57,17 +42,24 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.69,
-   "day_pct": -0.86,
+   "price": 19.66,
+   "day_pct": 0.15,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.49,
-   "day_pct": 0.86,
+   "price": 52.25,
+   "day_pct": 0.4,
    "news": [
+    {
+     "title": "Up to 8.20% FD interest rate: City Union Bank and Ujjivan SFB increase FD rates; changes effective from De",
+     "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNb011X1ZuUF9wMUhNTTNBZ2FneFpRbFg0Ml9sTE5KZDNpMzM2QlVodk1yel9MbTlhdkpISTVFbDVKV0c1NUZQZGtLU0Q2NnlnQnlaQkwtb3VXemV0SHdjdERvZkY1WHVteUxjMkRQNUlqMDE3eTlKdE5uSXdXV3NJVERDLVBBelFMb0hrTGxONDBOZE1sc0o4WlV4TWtQVHNiY05UeGVld254Z1lkaF9aajQtUjRfUkRFaVRYeksxeTlmcU44UGdoSHAwdHVnNlRwUXZaWlVoTE5tc3AtS1RMVlNPeXY0NHJ1VTZPdGFibXFuZkhVZS1lellhUUNSWjhWNS1JaC0xc25LSWlGM0Y3RG1ORG5wZWdrOHdxbUhtaFhITVd6aWlQZVpKZFZuLXBRc0Jn0gGsAkFVX3lxTE8teWJXMEhnVHlPd0QzendfME9Kc1h3RkJHdWlXZDhFeFFXaGZBSTRQcS0xVk5WWTllZTdkN2N4bEVmT0NEOUJNaFdIbEVHcDRnZ1RnT0NUS1UtQkhDc0dmZnU4QzlhbExQYjlZdWtBQlRxWFh5QkRBd0dhTUdLUWFmcnhxZWZMSU9SczBoR2ViLXY1ZHFpeFZ0N3oxSXRvbGg2UmcyazNzdm1NR1JfaWpvSnQxSFpCMGctNWpmdmhuOWlIekRlWEZPSFdXeFJmdEZ3NUQ2akc3cTZjc2FwN29Ia096OUlpYWxpb3llTFhxQWc2U0NJX1B4cGR0cjNMOHZ3MzRnUTRmVWV1bklZcEE5aF80UXlDbVJKT2pkN2VLVThiVmw2VjNvNzNyeQ?oc=5",
+     "when": "2026-12-15T08:47:41+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
+    },
     {
      "title": "Ujjivan SFB raises FD rates; City Union Bank introduces new tenures",
      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPam1yd25TbVFIS3NxMTlxOU4zMW84N3NseTIxNkVJeGozRWZnTDlXa2dTYWN6emZjTXBJSUJ1VllxeXB3SG9VZU9SUGRnSFU3YXN0bVNSUkpjNkFUQnJNT3lFSHVqakVwdW04YVdlX2NMUDRhRG9BcXR6RE9jWTJ6M0FpY3JWbjNWYTY1QXJMWnJkN1pGUkpJTE1yV3A3SWFuei04SVVRNXpjTmNRWVdJMmpRTzBrc0lrNDRmdVFSOE9QSWlVMmZkLUhaTC0xSVJacGt5a1lveF8xZXlUN3fSAeMBQVVfeXFMTzhEQkFpMHVaNS1FMnYxNlB6dlBmcy1ScGZ3NTZYS2YwVVFpdE4wX3RDem9SMnptSlVuRXZCekI5dFQ3N2Zld1dsdVRzNUhFNllKbjFTRUo0M1gxVmJfX210d2NHSTNEdGZoNUZPZDI0Q3p5MnRuYy1vaTJZcFg2LUJDVV9EYjR5ZU1yeHJFVlo5ZWFlejl4SEJUcEc1akJEMzd1RGE4QnZBb21hZFBlTmNueUJDZFVDZ25oN19JRG9oZ0UxUEpQdVdESUFNbnFHb2xaQkxDNzAwdUQtUnFLR3VpOGs?oc=5",
@@ -81,29 +73,36 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 256.15,
-   "day_pct": -1.5,
+   "price": 255.05,
+   "day_pct": -1.3,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 904.95,
-   "day_pct": -2.62,
+   "price": 906.3,
+   "day_pct": -1.26,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 399.95,
-   "day_pct": -1.49,
+   "price": 402.0,
+   "day_pct": -0.99,
    "news": [
+    {
+     "title": "Capital market stocks rally up to 5% on report of LTCG tax abolition, Angel One leads gains",
+     "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQc0dBZ1hPUzd6QnNJam9POHpreWY5Q040UUdvMDZJUTg0OWpMLVFzcWFGenA2bkQtMDBfV1ZpeTAtaXBUeVdEZDNkZHdOYkNHT0ZwMjVmRjVWSkNWMHpId0x5Y182aFd6UTBMQWg1VjRBWDdoQ0hUZUtyeWFqVXZoU0hsa2FmSHcyRUlmeXJGdw?oc=5",
+     "when": "2026-12-15T11:09:27+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
+    },
     {
      "title": "Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?",
      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEpPd0NxSlctUGxrcjVhX1JTSHBsVkdUZ0xOYTU5V25Ed3VWV2RTVlAtUlFIaWZ1T2ZybnpBaUc4QWktN1liQUVEUXIzcXJ2MHp0OFcweHFPUHNEajBzbUtiVzFXTUctTjQ1WHVaSTVZZzZXTWVmZXAtTkhRcDJxbUNBQWsxYzQ1V0x0Zld6Z1JLX2RMOEhfZDZKTlozdVA5WTNhbDlkQzRFZk40SFctbFdDaXREY3h6SGZhZmF2ZVgyenlFcWt5SS1jM19wZ2JqVVE5ZHRTYmtBQkRiNFdueThEc1BKNXg0WUHSAe8BQVVfeXFMTXJFZnBmYTlSa3ItVGFaajItTDZjSEJxTXdvOW5uWndpM0daTTE5ZUlTZUpDd1FoM19MRzdMcUU3cjFxZUxiTXhaVlFsZnVnM1VqSlBDaEtGdWU1eVBlTk9ZUmFkUjZLOHB6UzV1dzFINWhhMElqdS1mOGNIck5jWGszTUNHbmlqQnRSRlFNeDhtVDUzeXlZSXdOaG0tZWM3b3NuVEJvbEpmT1dIbG1LbG5kdmVLSXl4NE1EY2FnajJNOWd3Z281SXBMaXh1VXF6dHVyR0JxbnlQalZsdkk3bEVZUVg4MUxmYlJPLUVSWGc?oc=5",
-     "when": "2026-12-15T04:51:21+00:00",
+     "when": "2026-12-15T04:51:09+00:00",
      "src": "Business Standard",
      "dom": "business-standard.com"
     },
@@ -120,13 +119,6 @@
      "when": "2026-12-14T09:00:49+00:00",
      "src": "Livemint",
      "dom": "livemint.com"
-    },
-    {
-     "title": "Angel One, BSE: Capital market stks rise up to 7% on LTCG tax removal buzz",
-     "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQM1Q3YnNNMWxMS3lNc3dWSks3dktzOE1YTmhDVnhQb0J1elI3SldIMVh1VmNKdW9MS3QyY3JZSGhLQTNkQUQ3eDFDbHBCSUlXY2R4R2NJeDU2dnI2SzVfZ1BwUHF5OEVhZ2FKckNJMS1KaU8wYU9FYms0cUd3eU00Q2tIeXlTckVUUFVhd0lWQXp4eGlUVmVHOU5RVFllcTNCVWZlaVg2cDEtMkw5NGhha25peEZXbWNVYWk4TjR4SDBtNm0yR21uTDJfcW9NbkN4WFVuVtIB2gFBVV95cUxOODFLaHRjN1RxVHhVcFZHeVZxUUVhVERSZDN2Yy1XMUVSbExQTW5HdkJ4M1BwQXV5ZVdUd1JIR1NxZXBCRWNOQTJtN3FjZkxYVng0ZHU2Ny1WZzY1LVo4ZGhXQ05WeVF4UXVFNnZKaGdvTkVvd0dEUzVyM3VPRHhWU181R01PbmNrWjdySXBueVNrQk5DbS1CWWgzWmVIR3BJM2xQYl9YdmktVURKcURLRnd3NGJaaVR6M1RueFZKZVFyTm9saEpoVnBJZmtYLWFDZWVNQzlkMWFfdw?oc=5",
-     "when": "2026-12-14T08:35:32+00:00",
-     "src": "Business Standard",
-     "dom": "business-standard.com"
     }
    ],
    "results": null
@@ -134,72 +126,64 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 813.05,
-   "day_pct": -0.14,
+   "price": 814.0,
+   "day_pct": -0.04,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.01,
-   "day_pct": 0.44,
+   "price": 127.6,
+   "day_pct": 0.48,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1752.8,
-   "day_pct": -0.13,
+   "price": 1738.0,
+   "day_pct": -0.34,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 130.75,
-   "day_pct": -1.44,
+   "price": 129.02,
+   "day_pct": -2.74,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1637.7,
-   "day_pct": 3.11,
+   "price": 1642.0,
+   "day_pct": 3.19,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.85,
-   "day_pct": -2.5,
+   "price": 14.84,
+   "day_pct": -0.6,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 647.75,
-   "day_pct": -0.8,
-   "news": [
-    {
-     "title": "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOLXlxcXJFQnJvV0J1RWNPb0w4d0g0N0N3cV9nRnRiTUZhWnR1WHRWOTVxZ0U5cG5nMDlFYm96RXFreXFrcUNXS0syak5kRVMzZm5OQzFWU3dac2RnX0daZVFhcXU4T1hRdDkwUm5lbGpzLV90eHhsRGhBTzNEd1V4SjVCZng0SzZSTm1FSXp2Q2tQdmo4YkdXeXA1U24tNWFvcnllQ2xwOG9BYWF5bFRVcGlNS2xSUzlScU9SVlRBS0tDUnc2Nk5lY2gwSHZpOWlvWjh6Vl82aV9JRHMxUGh4RUFFSE9OSkVuSUFwYlVBb1ZVQ3R2cW1OMjl4X2sySWpreFo2WGFxNzc1MHRrMWhj0gGUAkFVX3lxTE5kRDRfZXF4d2dhNUo4cWxxMmVKekJlN2l3TEM0MXAyREg3bUNRZTAxTDIxSFI2eVN2cVcxUW1TeGtsTnMyeFQ4LWo2bzJvZ2NrZThKei12dWEwUUNLS21FQWh4ZV9BcXdhNUJaNDVuQV8ydlcxcjVNeGR5dF9KRlltamtxeTRiNlgxemtIQjZxZXpvOXllVm9RZHdhZkV2eDhhdkhLZFF0THFfQ0IyVnpoUmhmbFdUdHdpcVNOb1NFYkZReFY3UXpxSEJYZGNSWWNkTW85eXBWQWVkeXZCUlFnMGhPN3FwcE5vRkRlb29Hc3RfUGluTlpPYThnOFExUjA1MXRpYXpybnJfcEJUNFlLZ1BreA?oc=5",
-     "when": "2026-12-13T10:12:17+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
-    }
-   ],
+   "price": 642.85,
+   "day_pct": -1.44,
+   "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 567.3,
-   "day_pct": 4.68,
+   "price": 595.0,
+   "day_pct": 11.72,
    "news": [
     {
      "title": "Textile stocks rally! Raymond Lifestyle, Pearl Global, other stocks surge up to 10% after India-US trade d",
@@ -221,8 +205,8 @@
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 204.77,
-   "day_pct": -1.16,
+   "price": 204.46,
+   "day_pct": -1.31,
    "news": [
     {
      "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
@@ -236,6 +220,11 @@
   }
  ],
  "alerts": [
+  {
+   "text": "Raymond Lifestyle: price +11.7% in a day (₹595.0). Check the news before acting.",
+   "link": "",
+   "at": "15 Dec 2026, 17:30 IST"
+  },
   {
    "text": "Angel One: price +5.2% in a day (₹407.7). Check the news before acting.",
    "link": "",
