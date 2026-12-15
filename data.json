@@ -1,24 +1,39 @@
 {
- "updated": "14 Dec 2026, 17:43 IST",
+ "updated": "15 Dec 2026, 11:41 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 980.0,
-   "day_pct": -0.26,
-   "news": [],
+   "price": 991.15,
+   "day_pct": 1.14,
+   "news": [
+    {
+     "title": "Sona BLW Share Price, Sona BLW Stock Price, Sona BLW Precision Forgings Ltd. Stock Price, Share Price, Live BSE/NSE, Sona BLW Precision Forgings Ltd. Bids Offers. Buy/Sell Sona BLW Precision Forgings Ltd. news & tips, & F&O Quotes, NSE/BSE Forec",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
+     "when": "2026-12-14T23:35:21+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 790.95,
-   "day_pct": 3.32,
+   "price": 793.75,
+   "day_pct": 0.35,
    "news": [
     {
      "title": "Tips Music Ltd.",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjByYmNRdkgxaHhENHJDUmJzcXlYaGZJdFJ6WjBveXZ2ZmZ4S0U3Y0tQckJJTjZrYXdIci1MNjRwelZ1Yi1RTV8zbVppYjJyYkdWcjBUMllzTEsxaVh4Q2ZJYjUxamc5VG14Tks1dTE5TE5JVnh4UnZoa1JhUlhkMGtxcXRLQlhxTy16REhyanhERUZoNVdZUldFMVJrVUxfZWlHSWdjSFpyanM?oc=5",
-     "when": "2026-12-14T07:27:15+00:00",
+     "when": "2026-12-15T03:50:08+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    },
+    {
+     "title": "Mayank Poddar offloads Rs 252.5 crore worth of Poonawalla Fincorp shares; Tips Music promoters sell 7.63%...",
+     "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNc1dXbllrbVFsREg5bUdfamExS291MURrVG9naGFQbUloSFNYRWZtVk9GVlg5d0pxaTNON09YclR6MGEydkppNkJLeDlVTHNsY2dSVXVNUWFoM0FPQ0M2SVZld2FVcnliX2RadGsyY003X1kyNXpiNkhnY2t4dE9VSjdFODlSalJIUWdBRm9LT1FTQzhfTWVMWjU3alBmb05pRE8wY1BrLWw4dHRhODFLUWlaMlA2VWJaTlotQU9Eaks3Q1paT0NZTkYyTTlnSHRvekUzeTZHYUg1TnRTSUxFZGR0Q1BaeFQ5anpLVVVoSUZkOWFtZzZWaGlTczRzRV9PZzFQRdIBigJBVV95cUxQMldBRFhXWnBtMWx0MmJZMTUySkhwQ0cwVklwRnhkZ2RweWdibFM5ekFoTlhZUU4xeTVhMVV0N1k4ZVVqcGZpODJVRDVtZk5OeG5IMEZVcENmTGZLZ0VPZjlMZ21oekUzN3VEVmZtU2U3c25tbjZnbGNYZVVtaTM5S3JaakJnRkpaNVdTRlAxTFRSRzJrTHNPNjY3RzQ2Z2MyNDZKTnRNZHljMFc0WVhlNFdSZUlGY0k3TVVRb2Noa294eGhMbmNKSXd5X3Zxcm9VU2RsVTNub2cxdVdLczBkdmFaZGF4ZVBFVWF2N0RQaUJiTmo3eHFKYW9rOS1LOFNYbmowLWU5MzFqQQ?oc=5",
+     "when": "2026-12-14T14:41:34+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     },
@@ -42,41 +57,55 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.63,
-   "day_pct": -1.16,
+   "price": 19.65,
+   "day_pct": -1.06,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.04,
-   "day_pct": -0.69,
+   "price": 52.85,
+   "day_pct": 1.56,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 258.4,
-   "day_pct": -0.63,
+   "price": 256.7,
+   "day_pct": -1.29,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 917.85,
-   "day_pct": -1.23,
+   "price": 905.0,
+   "day_pct": -2.61,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 406.0,
-   "day_pct": 4.72,
+   "price": 398.95,
+   "day_pct": -1.74,
    "news": [
+    {
+     "title": "Angel One, Motilal, KFin rally up to 50% in Dec quarter; what charts say?",
+     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPTEpPd0NxSlctUGxrcjVhX1JTSHBsVkdUZ0xOYTU5V25Ed3VWV2RTVlAtUlFIaWZ1T2ZybnpBaUc4QWktN1liQUVEUXIzcXJ2MHp0OFcweHFPUHNEajBzbUtiVzFXTUctTjQ1WHVaSTVZZzZXTWVmZXAtTkhRcDJxbUNBQWsxYzQ1V0x0Zld6Z1JLX2RMOEhfZDZKTlozdVA5WTNhbDlkQzRFZk40SFctbFdDaXREY3h6SGZhZmF2ZVgyenlFcWt5SS1jM19wZ2JqVVE5ZHRTYmtBQkRiNFdueThEc1BKNXg0WUHSAe8BQVVfeXFMTXJFZnBmYTlSa3ItVGFaajItTDZjSEJxTXdvOW5uWndpM0daTTE5ZUlTZUpDd1FoM19MRzdMcUU3cjFxZUxiTXhaVlFsZnVnM1VqSlBDaEtGdWU1eVBlTk9ZUmFkUjZLOHB6UzV1dzFINWhhMElqdS1mOGNIck5jWGszTUNHbmlqQnRSRlFNeDhtVDUzeXlZSXdOaG0tZWM3b3NuVEJvbEpmT1dIbG1LbG5kdmVLSXl4NE1EY2FnajJNOWd3Z281SXBMaXh1VXF6dHVyR0JxbnlQalZsdkk3bEVZUVg4MUxmYlJPLUVSWGc?oc=5",
+     "when": "2026-12-15T04:51:21+00:00",
+     "src": "Business Standard",
+     "dom": "business-standard.com"
+    },
+    {
+     "title": "Capital market stocks rally up to 5% on report of LTCG tax abolition, Angel One leads gains",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE12RE9MVlV0c1NrX3hwQ0lDUWZ3M3cxOElQbkhvWFplMlVDNndKVlJHa0IzV1V3czlJMG9GMlplTmFtOW1UUU1uUm5fLThBajBISFltSEM5WUg0UUtFZkdfanBDMWpmQlJLT2o1bGZWdjJON1BBSkJOSW02UVh4dEU?oc=5",
+     "when": "2026-12-15T04:09:18+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
+    },
     {
      "title": "Angel One shares climb 5% on reports of scrapping of LTCG tax in Budget 2027 | Should you buy, sell or hold?",
      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPUzRYN2E5ZjBxQi1KNjJ2SndBR0tvTk1nX2h3eU1wb1pxbVR6QkxFdXJrRHdEMnI2X0xYdngwc0oxMTlfM2k5Zl9vNE5wT2ZVdjJhUW1ZN1loMktsdVpEdlZSTFJpWXJRdERRUThBTE0wQ3hhRGhiNVdOQVhxSG1YRUZ0d1B4WjNQbEdUM18xWi14MkN2c0RaSVpLYndfWkxXMFNMQmR1VWI3Z1JTUGdZbTdVUGRuNmpkSFBLV1VLZlM4Nk4wbTE1Ujg1cUV1cUdoM2R5dkdXMG9zX3JYUThkV0hIYXY3dVdzN0h6MzZjME1QNnYwaF9tZ25GSlY4YzZSM2I00gGIAkFVX3lxTE5vV1hIM3lka2EwaGZiWmhLUjZhMTc0ZkFBMFA3X1ZRaFh2ZlRETkgwcS1UdDhLY2hfSjVrbUlzcldldTJHUGtMOS1Hc2pWZzdnTl9TeXJOMjJpd05paF9PXzU1bFI2OVRGU1JFTGJfTHpNaXQyYXJleEM4c3RMVWhtR0pWV01lMmxBLXZ3V19KUmNONnFLNG1XQkU1X0stVTR4THBVYmRyemRjLXhzTFl3dmlHcGZvOVhwZkU0V1BIbzI1RUtNYXlYZHBZbFFnRTNya0dDeVltODFJQVEwTnM5SGRtbUcweVdZUl9qc0JxOVYtdmkyQWg3VXlYXzdHYXphOEtwSEVhUQ?oc=5",
@@ -90,20 +119,6 @@
      "when": "2026-12-14T08:35:32+00:00",
      "src": "Business Standard",
      "dom": "business-standard.com"
-    },
-    {
-     "title": "Capital market stocks rally up to 5% on report of LTCG tax abolition, Angel One leads gains",
-     "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOMUMwZHF6bG1sZTNlYlRycEk5NldfOTR2eTEyNEZsTVBGOV9fcUNhNWNfQ0U5NEtIeDR4TjhUQUxQTGNDNC1VeWhqNVlvSVIxSnFHdHczSmVOdVZGTDNWbmtfTUlGVXAwS25udnRBV25TMEJWZnBfaFRYTDZtSEN0bVlUUTNfNm9uaXpIMnJLOFY2SUZMdUpmbld4ZENHYWxzV1ZYZE1hWEhlVjNQTHhlTkRsMDNLN0JsSjFfWEFEZ2MxYkMzVTNNMzdUU1NhbVV3Y3AybVR5MDhTUzNjTUF3UGF1QlRaaWZvbFY1cmhONXR4RV9nSDdMVmpTT3NEZ0NlWWfSAfsBQVVfeXFMUDVvbHN6dnh4N2JxNC1VTGV0TktHNzlES1ZVQjY1TXRhWk81ajB3UVhBckhGMW4tRFluLVlIVW42RS1idE9rYVVtQ3VyNWZfZE9KMlpOUDN3UUlmLTV6OTI3TDFrRDAzaDV0RmNKM0Y2RmI1NzRQenpXWldEZENUNWEtUWl0eFAzUkhOOUxWX0gzM0NPQUFxNVdsaEhWenZ6enVReE1UbTFxOTRBa0tTc004TTVxelJ0dmRmODFCc2FrZnFvbFlnTzBreWd4dEVCUTRKS0cyamEzZkV3RklmeHJTZE53WmhodXoyR2szRjM4cGNMaVo1LXBMaTA?oc=5",
-     "when": "2026-12-14T08:18:59+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
-    },
-    {
-     "title": "Angel One, BSE, other capital market stocks rise up to 5.5% amid report on scrapping of LTCG tax in Budget...",
-     "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPd2NkdXhiQTdvM293S3lMY2I5QkdoQWZ0RDR5alFYcS1LY2ZLd1FqSTl2U1dOYlR5OTI1U3ZlX3RWLVFvMHJBTG5CN3ZXZHJnZTJLVUN1NlRRdUJYOEZCMmJhb25kWXVDbmFMS0JKRkdSaXF4WWYzNDdINTdhSlF6eU14YU9lTHlZN3RFTkkwNVk4YnpMdHVmS3gzc2ZCRzNSbzZYSGJiWm1lQzFNbHJlbWZrQTk3MktrbUZBbVZiNjRFZXFNXzR1Y2dUeFdhc3MzZENfYkI5NF9hMnNZZHBGd2FGY1lORlVBTjkyRW4yZnNWNjhEUTNBRXNuazJTM3dXT3Nr0gGIAkFVX3lxTE1ILUhQVEU0Z3ZOZlhjWUFNYkliYl9GZ2tzMGFkRlZsWnlSRThJSlp2T0k3c0NqQW9GYWRsd1BpdHBXeHZQazBjcm41S2JhVjNIUS1yUlAtRHNuaTRnMGhVS09lRG9aNmRYOW1pR3o5a055Sk9fd1V6VTdRNWV6NEZ2V09lczl3MHVyajhBcGgzdWVKNzFvR2R1M1V6NGk2aXpkVlF2blNOTXFEWmNST2tRV0twMEdwZnltWWFhNkJIR3NaWlBhYVVvTE1fSlR4UmQtNHA3MzR6QmNzbWFlaHZLbUptdnBrQ0NKZEFMS0ZMbVdMdGdoTllIUHUyS01QczFlM0JybjZSYQ?oc=5",
-     "when": "2026-12-14T05:37:31+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
     }
    ],
    "results": null
@@ -111,56 +126,56 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 814.3,
-   "day_pct": 0.02,
+   "price": 814.0,
+   "day_pct": -0.02,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 126.99,
-   "day_pct": -0.36,
+   "price": 127.6,
+   "day_pct": 0.12,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1744.0,
-   "day_pct": -0.63,
+   "price": 1765.1,
+   "day_pct": 0.58,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 132.66,
-   "day_pct": -1.29,
+   "price": 131.14,
+   "day_pct": -1.15,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1591.2,
-   "day_pct": 0.18,
+   "price": 1632.3,
+   "day_pct": 2.77,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.93,
-   "day_pct": -1.97,
+   "price": 14.82,
+   "day_pct": -2.69,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 652.25,
-   "day_pct": -0.11,
+   "price": 650.45,
+   "day_pct": -0.39,
    "news": [
     {
      "title": "Sugar stocks in focus: India extends duty-free imports; should investors watch Balrampur Chini, EID Parry on Monday?",
@@ -175,21 +190,29 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 532.6,
-   "day_pct": -1.73,
-   "news": [],
+   "price": 561.3,
+   "day_pct": 3.57,
+   "news": [
+    {
+     "title": "Momentum Stocks: Vaibhav Global, Elgi Rubber, Raymond Lifestyle rise up to 7% on buying momentum",
+     "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOGVvYlFQVm9XNGgxVjJsMDB6UUE3Y0VhQnl2ZW9kWnozNXZPMnJobzY5cFFuZFJhbUplTmZjU0VrVmszR0E4QUF5RnpiOFpfazVna3M1TlpCVUpJNDFyWmhvUkNVZW1idEJoTHVFQmRraTJTMVNWV3V6LWgweklFS2pFUVJTd3MtYWozc2RZZXdBbEtrRVE0Vlctc0hHcUtWc0RVel9PcTFCVW1GdnVvYjMyZU1RdTlubk9WSU5fclAtNVdpaWNSMjMzaFNKbWJ6QklObFpYLTRXS3ZwTnZlNGd2MEdfUUNmaFltdWFR0gHzAUFVX3lxTFB3eTd0aWxCNXA4SlNOcXRrMlMxRGNHWnB1ZmFPNmNUc0RZSG1oQVE0eDZxU2Q5c0taUzJHT3ZtaGZvN3B4U2dGc29DenZ1eWM0RjJTck14d19uX0Q4R2R6TVV2VkVhaEN6dlMxV2g1b1FhakJGdDZBVjlCNms4QTExNkttNHY3VUstS0JRMzJCd2tlOVhjcWw3Rnc3TkZUOVRvQ0ZjUDZUQ2xnOEZVRmhVNmJyMm42X2VrajdFc1VVcUpwNW0tNENyNEJKMlBWVDhiX0FROWxER21RWEtPU25hbWdlMGhpTUExTzZ6MFM2ZUswVQ?oc=5",
+     "when": "2026-12-15T04:29:08+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 207.17,
-   "day_pct": -0.31,
+   "price": 204.81,
+   "day_pct": -1.14,
    "news": [
     {
      "title": "CMS Info System Share Price, CMS Info System Stock Price, CMS Info Systems Ltd. Stock Price, Share Price, Live BSE/NSE, CMS Info Systems Ltd. Bids Offers. Buy/Sell CMS Info Systems Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Qu",
      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
-     "when": "2026-12-14T08:23:53+00:00",
+     "when": "2026-12-15T02:31:08+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
