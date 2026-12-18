@@ -1,19 +1,19 @@
 {
- "updated": "18 Dec 2026, 13:07 IST",
+ "updated": "18 Dec 2026, 14:43 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 989.0,
-   "day_pct": -1.59,
+   "price": 989.85,
+   "day_pct": -1.51,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 751.6,
-   "day_pct": -1.85,
+   "price": 749.4,
+   "day_pct": -2.14,
    "news": [
     {
      "title": "Tips Music Share Price, Tips Music Stock Price, Tips Music Ltd. Stock Price, Share Price, Live BSE/NSE, Tips Music Ltd. Bids Offers. Buy/Sell Tips Music Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -35,16 +35,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.6,
-   "day_pct": 0.56,
+   "price": 19.53,
+   "day_pct": 0.21,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 51.91,
-   "day_pct": -0.35,
+   "price": 52.15,
+   "day_pct": 0.12,
    "news": [
     {
      "title": "Geojit ties up with Ujjivan SFB to offer 3-in-1 account to customers",
@@ -52,20 +52,6 @@
      "when": "2026-12-16T18:39:33+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
-    },
-    {
-     "title": "Ujjivan SFB raises FD rates to 8.70% for senior citizens; City Union Bank adds 333, 444 and 555-day deposits for savers",
-     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcGU2azN0Rm95N0M0MENlNzFYLVE5U1NVZm5Gb1JGZlFhSktmOGNKeXJNUXRTS2ptWmZ5bW5odVdKYmVtOTZFUEF0STJTN0YtUm9qWkJjdGo4ajVvc2lXeWxNbHJnRE1tMXdWb045Zml5TmIzcWNBT2wtLU02NldLV3lpNlhzMjdiQ1pXVUNKamlMc1QySWtOLS1aU0RIalBJMGY1aUZCeWZCY2F3LUZSd0hnOFctX1pObFRNbGNPYzkwR3cxMV90bGFjRFpWTU5BaGR1a2JuVmtHTTd0Wk5MaGktOU5wcUMxM2ZwdkVrbEhyNjZsNFlZTWVZU2FpVzhQQlhwTVlPN0pXdktsYmRyNU9n0gGXAkFVX3lxTE9VTVg5SExXME8yQUFZQ3ZJelhobTRUbGRPRVVQQndJRXdoZDlIMm9iNExHU2wwdTZtRzJ2a3ZRZ0NSRTFvNkRoQ09QN29ZVXZTS2EtR0dyeXBiaDJYcG1ZazlweXItVHUwdmRGM0xGNGdmaTZidV81dmFta1JTaTZVQ0l1OTVPWU9rQVdvbWZ1S1J0WS1SNVVGRjNURl9YeHdTWnlPOThZaUdaYnpmRFpMZkRWWjc5bHpHZnJwV29DSnRCdFRjbVhQRHpwSklNYTNyZndHY2lVZHdRb2Vhb01YYmNCOWMwWWRTYWhtM0ZHRTQxcVE5dnVQU2FzMUNFYkdIeVd3aGRmY1k5X3N0RTJGVUwxYU92RQ?oc=5",
-     "when": "2026-12-16T09:00:46+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
-    },
-    {
-     "title": "Ujjivan SFB shares fall as CreditAccess Grameen's loan stress rattles microfinance sector stocks; Buy more or exit",
-     "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPYmsxdXdwQTlOODZvaV9ZejJyLTBsQzBVUkdoWXFsM2VsMU9GRzdmNUdicHRzSU16TGJMTUEwMGNNVEx4U2ZPYnExN3ZjZlJLSGM3NXhIa1RUVkhZcGNhZFZrWU8tYVp1UUplSzFnbThKVkRTU2ozX2xWMlgxQXJORGVvVEk3bEVkLTltM01tTVFtTWhsT0xvV3JwZzlqTmZicnczeWk3djlRZ0hKeTJWM3RGdmxqMklKX3lEN0lRMzE5MVJXUnNQWHNiQnJTTEhheUNGd1JFUnZOYUdSaE1pb0U4YkxpU2Z1N25TN21lVTcta0xwZWpEY0dDZkU0eGZKRmRpVmYxMFkyV0hHOFVV0gGUAkFVX3lxTFBPbTV0Qm5DOWpZX2RJcVJuV3hHRVRFMzVFMkFtT0p3azdSRHVpUzdOcDJLTW9CbnAtNll4dDFrdEc0M3NEdkNjN0Y3OElacVhCTjExQ3BiM2NjbXFNejF5RUZnbzZZRjRQNHdURGdnSlMzeTdFd2t1YWZNQ2NrOEdZbVd1ZThEbmdYa0NHaEwweTRGVmZldTQyVmhoR1ZseW1BQmM3Ymo0Qm5sZkdpLTBPZUtONUNDdTJ5aG1yT1JORzhsMFhSWFpVWURGeXRzQ2NIMmRaTThYYWhEYk1vYkhiREFvczVLUW9xTENYWkpqcGt5b0c0VmNsYThjLXBGX2lMZWtoYkR1TVRiaURyN3YwMk81Nw?oc=5",
-     "when": "2026-12-16T08:55:51+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
     }
    ],
    "results": null
@@ -73,24 +59,24 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 249.55,
-   "day_pct": -0.18,
+   "price": 252.25,
+   "day_pct": 1.12,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 900.35,
-   "day_pct": 0.02,
+   "price": 912.25,
+   "day_pct": 1.34,
    "news": [],
    "results": null
   },
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 401.05,
-   "day_pct": 0.61,
+   "price": 401.75,
+   "day_pct": 0.79,
    "news": [
     {
      "title": "Groww, Motilal Oswal and Angel One shares: 360 ONE Capital sees up to 23% returns in broking stocks. Right time to buy?",
@@ -105,32 +91,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 841.2,
-   "day_pct": 3.69,
+   "price": 847.8,
+   "day_pct": 4.02,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 127.47,
-   "day_pct": 0.5,
-   "news": [
-    {
-     "title": "Fedbank Financial Services Ltd Statement of Investor Complaints, Fedfina Statement of Investor Complaints",
-     "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN25XOEZuM2h4SXJaOFRXcFRqaGRhZHNVaU9RUTJBZVlJN1NpOXByb2d1Y3pabUdVNWE4RmdRUC1od0NmWEk0cTlWUVh4dVUzekh1QWl5REtHb2xZcmlvTVZaZWt3R1doWllxRkhCSmoxbXdIejd6b3BVZFBGaW1ZODNvTWJPWEIxcm1GZzFTNERXeXV5SkpiTA?oc=5",
-     "when": "2026-12-16T08:54:41+00:00",
-     "src": "BSE",
-     "dom": "bseindia.com"
-    }
-   ],
+   "price": 130.3,
+   "day_pct": 5.28,
+   "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1734.7,
-   "day_pct": 0.85,
+   "price": 1737.7,
+   "day_pct": -0.95,
    "news": [
     {
      "title": "Blue Star Ltd.",
@@ -145,40 +123,56 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 128.98,
-   "day_pct": -1.3,
+   "price": 128.7,
+   "day_pct": -0.63,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1748.2,
-   "day_pct": 6.13,
-   "news": [],
+   "price": 1748.5,
+   "day_pct": 4.2,
+   "news": [
+    {
+     "title": "Safari Industries India Ltd",
+     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjFvR3lIc0hIUk5ZSUN0NXNiR2p5MFZfcGVEaHpySUhBdDBaR1FlM1pNWm9PcEFEX2k2Qnh1Z2dVVWk1aXE1RVZDTEtYcFFnc2xvSzB0bDBPaEdweGFJNVlwdmdIMTVXNlVnVUNyQnhTSnpZS0pDdnhITEs5MHVYb2Q3TXBMOVNibEV1M1pHRmlkcUR2NEVnYklFYThsMVNRRTc4?oc=5",
+     "when": "2026-12-17T19:52:42+00:00",
+     "src": "BSE",
+     "dom": "bseindia.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.85,
-   "day_pct": 1.37,
+   "price": 14.82,
+   "day_pct": 1.16,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 639.8,
-   "day_pct": -1.15,
-   "news": [],
+   "price": 637.25,
+   "day_pct": -0.99,
+   "news": [
+    {
+     "title": "Eid Parry India Ltd Live Stock Price, Eidparry Live Share Price, 500125",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU00xQVhBY0Q2RWVaZDNWMGdSQUlqM2ZiVzcyWUVqSDZDVVVvSHpTVHNRRWdCTjBsVFpQSEl0SDQycWYzZmQ0bnZTUVZwZDIxdWUxY2xNRDdJU0FYZmhTc3YxYzFfNDUxY1JRcVRDRnhyZm41TTQtSzFkSkJHOHhmVl9Ua0hzNzA?oc=5",
+     "when": "2026-12-18T06:51:49+00:00",
+     "src": "BSE",
+     "dom": "bseindia.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 626.45,
-   "day_pct": -3.6,
+   "price": 628.25,
+   "day_pct": -3.32,
    "news": [
     {
      "title": "Raymond Lifestyle Ltd.",
@@ -200,13 +194,18 @@
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 200.74,
-   "day_pct": 0.48,
+   "price": 199.5,
+   "day_pct": -0.14,
    "news": [],
    "results": null
   }
  ],
  "alerts": [
+  {
+   "text": "Fedbank Financial Services: price +5.3% in a day (₹130.3). Check the news before acting.",
+   "link": "",
+   "at": "18 Dec 2026, 14:43 IST"
+  },
   {
    "text": "Metro Brands: price +5.5% in a day (₹855.45). Check the news before acting.",
    "link": "",
