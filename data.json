@@ -1,19 +1,19 @@
 {
- "updated": "21 Dec 2026, 10:57 IST",
+ "updated": "21 Dec 2026, 13:22 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 989.3,
-   "day_pct": 0.52,
+   "price": 989.05,
+   "day_pct": 0.49,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 734.1,
-   "day_pct": -2.32,
+   "price": 738.65,
+   "day_pct": -1.71,
    "news": [
     {
      "title": "Tips Music Share Price, Tips Music Stock Price, Tips Music Ltd. Stock Price, Share Price, Live BSE/NSE, Tips Music Ltd. Bids Offers. Buy/Sell Tips Music Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -33,16 +33,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.55,
-   "day_pct": -0.36,
+   "price": 19.53,
+   "day_pct": -0.46,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 50.86,
-   "day_pct": -2.02,
+   "price": 50.32,
+   "day_pct": -3.06,
    "news": [
     {
      "title": "Senior citizen FD rates up to 8.70% after RBI repo hike: Compare top 20 banks, including SBI, HDFC and Ujjivan",
@@ -57,16 +57,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 249.6,
-   "day_pct": -1.89,
+   "price": 248.8,
+   "day_pct": -2.2,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 899.65,
-   "day_pct": -1.53,
+   "price": 894.85,
+   "day_pct": -2.05,
    "news": [],
    "results": {
     "date": "2026-12-16T08:00:00+00:00",
@@ -78,22 +78,22 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 403.6,
-   "day_pct": 0.22,
+   "price": 401.35,
+   "day_pct": -0.34,
    "news": [
-    {
-     "title": "Nifty trend remains indecisive; Angel One bullish on these 3 stocks",
-     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0xoNWxFN2FBQkdzTGF2OXd6cUJ5MDRNNWtPU3hGWnRBejhoRjNHcVltUDEydXRMVmQ0RmZ6bEYxa2Q0UXBkclFiVndiR3JES21iVHM3eUhhb0pGd3lMel93clBta1A0cHdMRHBpNk9TV0VkSmMtd0djSEd0bDhUaXkwYXM3S3R4T2dvUFFwcElmeWJIZXlXaU5qN0tsS1dhNWIxaEJlVzI2NGIzSkhaRHBaaUFnN3QwdmJzbVRjbVZMbVV3S2NNYXBzYTFEUdIB0wFBVV95cUxNLWkzVmdCb1JOSmg1Qm9ZODlydjhvZ2FNWVYwMUhxNVZ3NE8xZU9QeGR6S05zTi1BQ3VIX2dKei1aeWVWZU82WFY5YUVYTF9zSGJTZHRQd1ZuV3VBVmNoUnc1TE03LW5iMEg5QThlcEhXM1BKVldzS0YxU1RTeWk0OEZYRE5pLVVvcHJjVVZCU2U2eUVVTDJ1OUZZWl9KdFhOenE2T2NYWUIyY3AxLU52YTRMYkZkb05BR3RKM3hLdHhxUVgweFdLV1I5VVRIdWZPSmgw?oc=5",
-     "when": "2026-12-21T02:29:52+00:00",
-     "src": "Business Standard",
-     "dom": "business-standard.com"
-    },
     {
      "title": "Angel One Share Price, Angel One Stock Price, Angel One Ltd. Stock Price, Share Price, Live BSE/NSE, Angel One Ltd. Bids Offers. Buy/Sell Angel One Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEVpaTJReXVwMHhHUWFOUlZIQlZDN2Z4ZDE2eWZKREVUN3JzNXBnMkxjcEUxbk5oS2dHQVFOT0VKZ3RUbGdkSGkzbHpmSVNlWUctN3hPV2l2MkVrYmRQOFRKT1dZaklYSGRTVUJrclRjY0lqWmtmaWp1VUVNYmt1YVZwSkY2cmsycG5sdG9uQzI?oc=5",
-     "when": "2026-12-21T00:03:57+00:00",
+     "when": "2026-12-21T07:15:48+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
+    },
+    {
+     "title": "Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies",
+     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPT0xoNWxFN2FBQkdzTGF2OXd6cUJ5MDRNNWtPU3hGWnRBejhoRjNHcVltUDEydXRMVmQ0RmZ6bEYxa2Q0UXBkclFiVndiR3JES21iVHM3eUhhb0pGd3lMel93clBta1A0cHdMRHBpNk9TV0VkSmMtd0djSEd0bDhUaXkwYXM3S3R4T2dvUFFwcElmeWJIZXlXaU5qN0tsS1dhNWIxaEJlVzI2NGIzSkhaRHBaaUFnN3QwdmJzbVRjbVZMbVV3S2NNYXBzYTFEUdIB0wFBVV95cUxNLWkzVmdCb1JOSmg1Qm9ZODlydjhvZ2FNWVYwMUhxNVZ3NE8xZU9QeGR6S05zTi1BQ3VIX2dKei1aeWVWZU82WFY5YUVYTF9zSGJTZHRQd1ZuV3VBVmNoUnc1TE03LW5iMEg5QThlcEhXM1BKVldzS0YxU1RTeWk0OEZYRE5pLVVvcHJjVVZCU2U2eUVVTDJ1OUZZWl9KdFhOenE2T2NYWUIyY3AxLU52YTRMYkZkb05BR3RKM3hLdHhxUVgweFdLV1I5VVRIdWZPSmgw?oc=5",
+     "when": "2026-12-21T02:29:02+00:00",
+     "src": "Business Standard",
+     "dom": "business-standard.com"
     }
    ],
    "results": null
@@ -101,29 +101,29 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 840.5,
-   "day_pct": 1.66,
+   "price": 843.7,
+   "day_pct": 2.05,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 126.63,
-   "day_pct": -3.11,
+   "price": 127.17,
+   "day_pct": -2.69,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1716.4,
-   "day_pct": -3.58,
+   "price": 1688.1,
+   "day_pct": -5.17,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
-     "when": "2026-12-20T22:51:43+00:00",
+     "when": "2026-12-21T05:14:52+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -133,53 +133,58 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 128.3,
-   "day_pct": -0.26,
+   "price": 127.95,
+   "day_pct": -0.54,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1772.4,
-   "day_pct": 1.72,
+   "price": 1755.2,
+   "day_pct": 0.73,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 15.0,
-   "day_pct": -0.07,
+   "price": 14.89,
+   "day_pct": -0.8,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 632.55,
-   "day_pct": -0.85,
+   "price": 633.25,
+   "day_pct": -0.74,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 603.15,
-   "day_pct": -4.28,
+   "price": 606.4,
+   "day_pct": -3.76,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 201.8,
-   "day_pct": 0.43,
+   "price": 200.61,
+   "day_pct": -0.16,
    "news": [],
    "results": null
   }
  ],
  "alerts": [
+  {
+   "text": "Blue Star: price -5.2% in a day (₹1688.1). Check the news before acting.",
+   "link": "",
+   "at": "21 Dec 2026, 13:22 IST"
+  },
   {
    "text": "Fedbank Financial Services: price +5.3% in a day (₹130.3). Check the news before acting.",
    "link": "",
