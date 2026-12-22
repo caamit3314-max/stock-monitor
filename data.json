@@ -1,11 +1,11 @@
 {
- "updated": "22 Dec 2026, 14:45 IST",
+ "updated": "22 Dec 2026, 16:40 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 969.4,
-   "day_pct": -1.58,
+   "price": 965.95,
+   "day_pct": -1.93,
    "news": [
     {
      "title": "Sona BLW Share Price, Sona BLW Stock Price, Sona BLW Precision Forgings Ltd. Stock Price, Share Price, Live BSE/NSE, Sona BLW Precision Forgings Ltd. Bids Offers. Buy/Sell Sona BLW Precision Forgings Ltd. news & tips, & F&O Quotes, NSE/BSE Forec",
@@ -20,8 +20,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 725.0,
-   "day_pct": -1.23,
+   "price": 739.4,
+   "day_pct": 0.74,
    "news": [
     {
      "title": "Tips Music Ltd.",
@@ -41,16 +41,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.31,
-   "day_pct": -1.58,
+   "price": 19.29,
+   "day_pct": -1.68,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 50.26,
-   "day_pct": -1.0,
+   "price": 50.11,
+   "day_pct": -1.3,
    "news": [
     {
      "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd, Ujjivan Small Finance Bank",
@@ -72,16 +72,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 243.25,
-   "day_pct": -2.09,
+   "price": 242.85,
+   "day_pct": -2.25,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 900.45,
-   "day_pct": -0.24,
+   "price": 900.4,
+   "day_pct": -0.25,
    "news": [],
    "results": {
     "date": "2026-12-16T08:00:00+00:00",
@@ -93,8 +93,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 389.65,
-   "day_pct": -1.95,
+   "price": 378.3,
+   "day_pct": -4.81,
    "news": [
     {
      "title": "Here's why Angel One is bullish on Hindalco, Medanta, KFin Technologies",
@@ -109,29 +109,29 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 812.2,
-   "day_pct": -3.62,
+   "price": 811.45,
+   "day_pct": -3.71,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 127.12,
-   "day_pct": -1.16,
+   "price": 126.57,
+   "day_pct": -1.59,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1699.0,
-   "day_pct": 0.56,
+   "price": 1698.0,
+   "day_pct": 0.5,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
-     "when": "2026-12-21T23:26:09+00:00",
+     "when": "2026-12-22T07:37:39+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -141,53 +141,58 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 127.0,
-   "day_pct": -0.71,
+   "price": 127.39,
+   "day_pct": -0.41,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1665.6,
-   "day_pct": -4.42,
+   "price": 1652.6,
+   "day_pct": -5.16,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.51,
-   "day_pct": -3.33,
+   "price": 14.46,
+   "day_pct": -3.66,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 627.75,
-   "day_pct": -0.94,
+   "price": 626.25,
+   "day_pct": -1.18,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 575.95,
-   "day_pct": -4.31,
+   "price": 576.2,
+   "day_pct": -4.27,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 199.67,
-   "day_pct": -0.78,
+   "price": 200.24,
+   "day_pct": -0.49,
    "news": [],
    "results": null
   }
  ],
  "alerts": [
+  {
+   "text": "Safari Industries (India): price -5.2% in a day (₹1652.6). Check the news before acting.",
+   "link": "",
+   "at": "22 Dec 2026, 16:40 IST"
+  },
   {
    "text": "Blue Star: price -5.2% in a day (₹1688.1). Check the news before acting.",
    "link": "",
