@@ -1,28 +1,27 @@
 {
- "updated": "23 Dec 2026, 10:48 IST",
+ "updated": "23 Dec 2026, 13:10 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 964.85,
-   "day_pct": -0.11,
-   "news": [
-    {
-     "title": "Sona BLW Precision Forgings Ltd.",
-     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
-     "when": "2026-12-22T23:24:29+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 974.5,
+   "day_pct": 0.89,
+   "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 770.6,
-   "day_pct": 4.99,
+   "price": 762.55,
+   "day_pct": 3.89,
    "news": [
+    {
+     "title": "Location Details -Tips Music",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWE01Yk9lN2w2emxVTDhwNGE1V3dJLTBrbTZxWXhlUGsyUFE1V3RaNXc4V3NRc045OUZmNDVtWEg2MnBBaFJSOE96dDZiWm05OV92LVRXamRrVV9wdERHX3VYMFlfckZudWZramFldG95Z1VXaVE?oc=5",
+     "when": "2026-12-23T05:02:30+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    },
     {
      "title": "Tips Music Ltd.",
      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjByYmNRdkgxaHhENHJDUmJzcXlYaGZJdFJ6WjBveXZ2ZmZ4S0U3Y0tQckJJTjZrYXdIci1MNjRwelZ1Yi1RTV8zbVppYjJyYkdWcjBUMllzTEsxaVh4Q2ZJYjUxamc5VG14Tks1dTE5TE5JVnh4UnZoa1JhUlhkMGtxcXRLQlhxTy16REhyanhERUZoNVdZUldFMVJrVUxfZWlHSWdjSFpyanM?oc=5",
@@ -41,16 +40,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.3,
-   "day_pct": -1.63,
+   "price": 19.36,
+   "day_pct": -1.33,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 50.83,
-   "day_pct": 1.44,
+   "price": 50.57,
+   "day_pct": 0.92,
    "news": [
     {
      "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd, Ujjivan Small Finance Bank",
@@ -72,16 +71,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 241.55,
-   "day_pct": -2.78,
+   "price": 241.85,
+   "day_pct": -2.66,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 901.85,
-   "day_pct": 0.16,
+   "price": 900.55,
+   "day_pct": 0.02,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -93,8 +92,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 381.0,
-   "day_pct": 0.71,
+   "price": 379.7,
+   "day_pct": 0.37,
    "news": [
     {
      "title": "Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026",
@@ -109,24 +108,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 813.15,
-   "day_pct": -3.51,
+   "price": 813.9,
+   "day_pct": -3.42,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 121.9,
-   "day_pct": -5.22,
+   "price": 127.0,
+   "day_pct": -1.25,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1682.3,
-   "day_pct": -0.43,
+   "price": 1633.9,
+   "day_pct": -3.3,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -141,64 +140,48 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 126.95,
-   "day_pct": -0.75,
-   "news": [
-    {
-     "title": "Sula Vineyards | Bonus > Breweries & Distilleries > Bonus declared by Sula Vineyards - BSE: 543711, NSE: SULA",
-     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50YU9uaUxuR0NUQ1Ntbjc4VzRQbXdoREE4bEVyeVhEaVNiUEVaZ2hGZU5hYVczR1EwOGt5c3Y5T0FybkkyU0FtaUU1TWJFdGdZZzEwa3otSEJRcjN6a0JYemEzT3hha3YtUVEzRGc3eEVWdUdZZmE0?oc=5",
-     "when": "2026-12-21T05:21:55+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 127.55,
+   "day_pct": -0.28,
+   "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1625.4,
-   "day_pct": -6.73,
+   "price": 1653.8,
+   "day_pct": -5.1,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.43,
-   "day_pct": -3.86,
+   "price": 14.48,
+   "day_pct": -3.53,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 623.55,
-   "day_pct": -1.6,
+   "price": 621.55,
+   "day_pct": -1.92,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 579.3,
-   "day_pct": 0.54,
-   "news": [
-    {
-     "title": "Raymond Lifestyle",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPTU4yR1lManhJSG0zT1FTaGJvSC1nN005TjU3NWowQTFqWTJtSjdDWXhlS2ZCZjBNSks4Ul8xU1R4TUpNelprNjk0NEVuelBHWWhsOFVhX3ZqZkNRdUd0aGZSb1cyYWdScENONGI5SHhJVVZsaFItM3JnY3dJcGRNbnBn?oc=5",
-     "when": "2026-12-21T07:27:37+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 578.35,
+   "day_pct": 0.37,
+   "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 205.66,
-   "day_pct": 2.2,
+   "price": 204.59,
+   "day_pct": 1.67,
    "news": [],
    "results": null
   }
