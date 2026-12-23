@@ -1,19 +1,19 @@
 {
- "updated": "23 Dec 2026, 13:10 IST",
+ "updated": "23 Dec 2026, 14:46 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 974.5,
-   "day_pct": 0.89,
+   "price": 974.1,
+   "day_pct": 0.84,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 762.55,
-   "day_pct": 3.89,
+   "price": 778.4,
+   "day_pct": 5.27,
    "news": [
     {
      "title": "Location Details -Tips Music",
@@ -40,16 +40,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.36,
-   "day_pct": -1.33,
+   "price": 19.38,
+   "day_pct": -1.22,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 50.57,
-   "day_pct": 0.92,
+   "price": 50.68,
+   "day_pct": 1.14,
    "news": [
     {
      "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd, Ujjivan Small Finance Bank",
@@ -71,16 +71,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 241.85,
-   "day_pct": -2.66,
+   "price": 242.9,
+   "day_pct": 0.02,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 900.55,
-   "day_pct": 0.02,
+   "price": 905.0,
+   "day_pct": 0.51,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -92,9 +92,16 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 379.7,
-   "day_pct": 0.37,
+   "price": 379.5,
+   "day_pct": 0.32,
    "news": [
+    {
+     "title": "Angel One Share Price, Angel One Stock Price, Angel One Ltd. Stock Price, Share Price, Live BSE/NSE, Angel One Ltd. Bids Offers. Buy/Sell Angel One Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEVpaTJReXVwMHhHUWFOUlZIQlZDN2Z4ZDE2eWZKREVUN3JzNXBnMkxjcEUxbk5oS2dHQVFOT0VKZ3RUbGdkSGkzbHpmSVNlWUctN3hPV2l2MkVrYmRQOFRKT1dZaklYSGRTVUJrclRjY0lqWmtmaWp1VUVNYmt1YVZwSkY2cmsycG5sdG9uQzI?oc=5",
+     "when": "2026-12-23T07:26:04+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    },
     {
      "title": "Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026",
      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPWUdJd1Ffd3I4T3pTRVVVUThXejVwcnYxcE5zWEphRmdPbTBCUDFrZ2xRLXFrRmxXTWtLMkFQaWdXdkJJNExaSk1Kd0pFSjFnQjZRUXZKal9KSG9YQllzVEdLbF9Cc2tFU185X1JnMkkxNGtydkh3bnEtYUtmMjdjVmpwVmxTZUdZaHo1c1Zsd193NVc5TUNjNHBXVUdSQkltZTh3Ql8zZTFQNTBLWDNnNVFYNlc1WmhJS3V3NUM1ZlYxOXZkMURzeDBjUDhjRXBCMzZCbEIxYjdUUlZ6bU42akduZ3hFa2s0d3E4YVBPSld3NjFSbkRycVJvRDJ0UkY3QTg0SV9BZmhkUVQ1ZGYzVlI3UdIBmAJBVV95cUxQNk9XVW5nZWdXdjY1ODBKeXVBNzZiNnhlclRLbWZLLURYbmVhTlhadzlCOURST1FRVjY1cURzaWUwcXFCYTV3Q1g2eF95b1p6OVBCVHpsZV9ieExWcjZ3dmREc29BY29mRzFsUXVUeTBJNTJrVG1qZmc1b21pMml5X1owZmJVc1pTWXhjMjh0b0gza211TEpLN0lPN2lIel9JNW9McGFuTHg3bnF5MFFkT0Y4aW1FUnlMN3EzWjNvRFRtSUhMa1hHczRlc0NHc1hsQXBvRVBjQWEzV3gyUks3QzM3TmlTWUhxS3ZlNXJUS1llV0RZMlFRUUVhN0g4TlF6dmMyWGp0MmU0YlBSM25zUWV1NUpQM3Bv?oc=5",
@@ -108,85 +115,82 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 813.9,
-   "day_pct": -3.42,
+   "price": 814.35,
+   "day_pct": 0.36,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 127.0,
-   "day_pct": -1.25,
+   "price": 129.0,
+   "day_pct": 1.92,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1633.9,
-   "day_pct": -3.3,
-   "news": [
-    {
-     "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
-     "when": "2026-12-22T07:37:39+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 1635.1,
+   "day_pct": -3.7,
+   "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 127.55,
-   "day_pct": -0.28,
+   "price": 127.23,
+   "day_pct": -0.13,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1653.8,
-   "day_pct": -5.1,
+   "price": 1651.0,
+   "day_pct": -0.1,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.48,
-   "day_pct": -3.53,
+   "price": 14.5,
+   "day_pct": -3.4,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 621.55,
-   "day_pct": -1.92,
+   "price": 619.85,
+   "day_pct": -1.02,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 578.35,
-   "day_pct": 0.37,
+   "price": 579.45,
+   "day_pct": 0.56,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 204.59,
-   "day_pct": 1.67,
+   "price": 204.81,
+   "day_pct": 2.28,
    "news": [],
    "results": null
   }
  ],
  "alerts": [
+  {
+   "text": "Tips Music: price +5.3% in a day (₹778.4). Check the news before acting.",
+   "link": "",
+   "at": "23 Dec 2026, 14:46 IST"
+  },
   {
    "text": "Fedbank Financial Services: price -5.2% in a day (₹121.9). Check the news before acting.",
    "link": "",
