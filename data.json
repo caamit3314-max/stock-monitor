@@ -1,19 +1,19 @@
 {
- "updated": "24 Dec 2026, 14:45 IST",
+ "updated": "24 Dec 2026, 16:47 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 974.45,
-   "day_pct": -0.44,
+   "price": 973.95,
+   "day_pct": -0.5,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 776.05,
-   "day_pct": 0.21,
+   "price": 775.3,
+   "day_pct": 0.12,
    "news": [
     {
      "title": "Location Details -Tips Music",
@@ -33,32 +33,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.65,
-   "day_pct": 1.87,
+   "price": 19.59,
+   "day_pct": 1.19,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.28,
-   "day_pct": 4.27,
+   "price": 53.25,
+   "day_pct": 4.21,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 249.25,
-   "day_pct": 2.59,
+   "price": 250.05,
+   "day_pct": 2.92,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 956.4,
-   "day_pct": 5.63,
+   "price": 963.0,
+   "day_pct": 6.36,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -70,8 +70,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 376.7,
-   "day_pct": -0.61,
+   "price": 375.65,
+   "day_pct": -0.88,
    "news": [
     {
      "title": "Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026",
@@ -86,24 +86,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 809.4,
-   "day_pct": -0.5,
+   "price": 807.5,
+   "day_pct": -0.73,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 131.18,
-   "day_pct": 2.4,
+   "price": 130.77,
+   "day_pct": 2.08,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1610.0,
-   "day_pct": -1.66,
+   "price": 1615.0,
+   "day_pct": -1.36,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -118,37 +118,37 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 128.61,
-   "day_pct": 1.21,
+   "price": 128.36,
+   "day_pct": 1.02,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1681.4,
-   "day_pct": 1.86,
+   "price": 1688.9,
+   "day_pct": 2.31,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.91,
-   "day_pct": 3.11,
+   "price": 14.88,
+   "day_pct": 2.76,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 620.35,
-   "day_pct": 0.09,
+   "price": 620.95,
+   "day_pct": 0.19,
    "news": [
     {
      "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbGQ3aFJJY1JCM3A0OVZqWVhHWktVQzZUdTdFU1NORGh6RmNiRjVyR2FSMFo0Tk5IWW5zWkJEZ1h3dVhrLUE2OW00OThSZ2RwaWtnV0N1WFR1RDFUUHpUd01LSE5VeWxqMDNoM2phSVl2b252R2lnR1JmcV9Ickk?oc=5",
-     "when": "2026-12-23T22:52:34+00:00",
+     "when": "2026-12-24T07:33:44+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -158,16 +158,16 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 567.5,
-   "day_pct": -2.3,
+   "price": 568.4,
+   "day_pct": -2.14,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 205.69,
-   "day_pct": 0.32,
+   "price": 206.39,
+   "day_pct": 0.66,
    "news": [],
    "results": null
   }
