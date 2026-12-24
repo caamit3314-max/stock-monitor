@@ -1,19 +1,19 @@
 {
- "updated": "24 Dec 2026, 13:10 IST",
+ "updated": "24 Dec 2026, 14:45 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 976.3,
-   "day_pct": -0.26,
+   "price": 974.45,
+   "day_pct": -0.44,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 773.6,
-   "day_pct": -0.1,
+   "price": 776.05,
+   "day_pct": 0.21,
    "news": [
     {
      "title": "Location Details -Tips Music",
@@ -33,32 +33,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.6,
-   "day_pct": 1.61,
+   "price": 19.65,
+   "day_pct": 1.87,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.23,
-   "day_pct": 4.17,
+   "price": 53.28,
+   "day_pct": 4.27,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 247.55,
-   "day_pct": 1.94,
+   "price": 249.25,
+   "day_pct": 2.59,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 968.75,
-   "day_pct": 6.99,
+   "price": 956.4,
+   "day_pct": 5.63,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -70,8 +70,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 379.5,
-   "day_pct": 0.13,
+   "price": 376.7,
+   "day_pct": -0.61,
    "news": [
     {
      "title": "Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026",
@@ -86,24 +86,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 805.0,
-   "day_pct": -1.04,
+   "price": 809.4,
+   "day_pct": -0.5,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 130.5,
-   "day_pct": 1.87,
+   "price": 131.18,
+   "day_pct": 2.4,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1605.0,
-   "day_pct": -1.97,
+   "price": 1610.0,
+   "day_pct": -1.66,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -118,32 +118,32 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 129.4,
-   "day_pct": 1.83,
+   "price": 128.61,
+   "day_pct": 1.21,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1672.9,
-   "day_pct": 1.34,
+   "price": 1681.4,
+   "day_pct": 1.86,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.83,
-   "day_pct": 2.56,
+   "price": 14.91,
+   "day_pct": 3.11,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 621.85,
-   "day_pct": 0.33,
+   "price": 620.35,
+   "day_pct": 0.09,
    "news": [
     {
      "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -158,16 +158,16 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 569.45,
-   "day_pct": -1.96,
+   "price": 567.5,
+   "day_pct": -2.3,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 204.51,
-   "day_pct": -0.26,
+   "price": 205.69,
+   "day_pct": 0.32,
    "news": [],
    "results": null
   }
