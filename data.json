@@ -1,27 +1,20 @@
 {
- "updated": "23 Dec 2026, 16:41 IST",
+ "updated": "24 Dec 2026, 10:50 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 978.8,
-   "day_pct": 1.33,
+   "price": 977.9,
+   "day_pct": -0.09,
    "news": [],
    "results": null
   },
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 774.4,
-   "day_pct": 4.73,
+   "price": 768.5,
+   "day_pct": -0.76,
    "news": [
-    {
-     "title": "Tips Music Share Price, Tips Music Stock Price, Tips Music Ltd. Stock Price, Share Price, Live BSE/NSE, Tips Music Ltd. Bids Offers. Buy/Sell Tips Music Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjByYmNRdkgxaHhENHJDUmJzcXlYaGZJdFJ6WjBveXZ2ZmZ4S0U3Y0tQckJJTjZrYXdIci1MNjRwelZ1Yi1RTV8zbVppYjJyYkdWcjBUMllzTEsxaVh4Q2ZJYjUxamc5VG14Tks1dTE5TE5JVnh4UnZoa1JhUlhkMGtxcXRLQlhxTy16REhyanhERUZoNVdZUldFMVJrVUxfZWlHSWdjSFpyanM?oc=5",
-     "when": "2026-12-23T08:22:13+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    },
     {
      "title": "Location Details -Tips Music",
      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JWE01Yk9lN2w2emxVTDhwNGE1V3dJLTBrbTZxWXhlUGsyUFE1V3RaNXc4V3NRc045OUZmNDVtWEg2MnBBaFJSOE96dDZiWm05OV92LVRXamRrVV9wdERHX3VYMFlfckZudWZramFldG95Z1VXaVE?oc=5",
@@ -40,47 +33,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.36,
-   "day_pct": 0.36,
+   "price": 19.59,
+   "day_pct": 1.56,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 51.1,
-   "day_pct": 1.98,
-   "news": [
-    {
-     "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd, Ujjivan Small Finance Bank",
-     "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52ekF2TlVGcHV5RUZWaWJhbkpZRjZlem43TlNoV0U2RUVfVzAwbUNBMmJJZE0wdEtvd0QwaVNOVzF5clAwU0EyVXdQalVYamtGejFQakdvZzlNZFVLRGI2WlNOazZvR3o2R0Y1eHFoaTI3OVdCN3cyS0R3?oc=5",
-     "when": "2026-12-21T18:11:29+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
-    },
-    {
-     "title": "Kotak Mahindra Bank gets RBI nod to acquire 9.99% stake in IndusInd, Ujjivan Small Finance Bank",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPY2lqY21zQ05oWWdvVTFPbFJOdXNCNFYyaHFCbTMzY2J2cmZLdXlQTWw0S0xCZWpBek5VZzFsaUd0ZUthQkt6T1FkWWIySHFoZmtlYTdVUFhnR01rcEtvbzlXelROQ3JXaUR4MWhFQjV6XzdpcEowWHh1cHNlTVNGRm1qUQ?oc=5",
-     "when": "2026-12-21T15:01:22+00:00",
-     "src": "The Economic Times",
-     "dom": "economictimes.indiatimes.com"
-    }
-   ],
+   "price": 51.32,
+   "day_pct": 0.43,
+   "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 242.95,
-   "day_pct": 0.04,
+   "price": 242.75,
+   "day_pct": -0.04,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 905.45,
-   "day_pct": 0.56,
+   "price": 937.95,
+   "day_pct": 3.59,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -92,8 +70,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 379.0,
-   "day_pct": 0.19,
+   "price": 383.25,
+   "day_pct": 1.12,
    "news": [
     {
      "title": "Angel One shares fall 5% on reported promoter stake sale plan worth up to ₹1,400 crore; stock jumps over 60% in 2026",
@@ -108,72 +86,88 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 813.45,
-   "day_pct": 0.25,
+   "price": 813.05,
+   "day_pct": -0.05,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.1,
-   "day_pct": 1.21,
+   "price": 126.75,
+   "day_pct": -1.05,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1637.2,
-   "day_pct": -3.58,
-   "news": [],
+   "price": 1618.2,
+   "day_pct": -1.16,
+   "news": [
+    {
+     "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
+     "when": "2026-12-24T04:23:15+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 127.07,
-   "day_pct": -0.25,
+   "price": 127.33,
+   "day_pct": 0.2,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1650.7,
-   "day_pct": -0.11,
+   "price": 1656.3,
+   "day_pct": 0.34,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.48,
-   "day_pct": 0.14,
+   "price": 14.8,
+   "day_pct": 2.35,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 619.8,
-   "day_pct": -1.03,
-   "news": [],
+   "price": 622.75,
+   "day_pct": 0.48,
+   "news": [
+    {
+     "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbGQ3aFJJY1JCM3A0OVZqWVhHWktVQzZUdTdFU1NORGh6RmNiRjVyR2FSMFo0Tk5IWW5zWkJEZ1h3dVhrLUE2OW00OThSZ2RwaWtnV0N1WFR1RDFUUHpUd01LSE5VeWxqMDNoM2phSVl2b252R2lnR1JmcV9Ickk?oc=5",
+     "when": "2026-12-23T22:52:34+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 580.85,
-   "day_pct": 0.81,
+   "price": 570.05,
+   "day_pct": -1.86,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 205.04,
-   "day_pct": 2.4,
+   "price": 203.6,
+   "day_pct": -0.7,
    "news": [],
    "results": null
   }
