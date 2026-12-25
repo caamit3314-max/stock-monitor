@@ -1,11 +1,11 @@
 {
- "updated": "25 Dec 2026, 13:09 IST",
+ "updated": "25 Dec 2026, 14:42 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 978.8,
-   "day_pct": 1.33,
+   "price": 973.95,
+   "day_pct": -0.5,
    "news": [
     {
      "title": "Sona Blw Precis. ASCR, Sonacoms ASCR",
@@ -49,16 +49,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 242.95,
-   "day_pct": 0.04,
+   "price": 250.05,
+   "day_pct": 2.92,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 905.45,
-   "day_pct": 0.56,
+   "price": 963.0,
+   "day_pct": 6.36,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -78,16 +78,16 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 813.45,
-   "day_pct": 0.25,
+   "price": 807.5,
+   "day_pct": -0.73,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.1,
-   "day_pct": 1.21,
+   "price": 130.77,
+   "day_pct": 2.08,
    "news": [],
    "results": null
   },
@@ -118,8 +118,8 @@
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1650.7,
-   "day_pct": -0.11,
+   "price": 1688.9,
+   "day_pct": 2.31,
    "news": [
     {
      "title": "Safari Industries (India) Ltd.",
@@ -142,8 +142,8 @@
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 619.8,
-   "day_pct": -1.03,
+   "price": 620.95,
+   "day_pct": 0.19,
    "news": [
     {
      "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -158,8 +158,8 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 580.85,
-   "day_pct": 0.81,
+   "price": 568.4,
+   "day_pct": -2.14,
    "news": [],
    "results": null
   },
@@ -173,6 +173,11 @@
   }
  ],
  "alerts": [
+  {
+   "text": "Home First Finance: price +6.4% in a day (₹963.0). Check the news before acting.",
+   "link": "",
+   "at": "25 Dec 2026, 14:42 IST"
+  },
   {
    "text": "Home First Finance: price +7.0% in a day (₹968.75). Check the news before acting.",
    "link": "",
