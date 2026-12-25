@@ -1,5 +1,5 @@
 {
- "updated": "25 Dec 2026, 14:42 IST",
+ "updated": "25 Dec 2026, 16:37 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
@@ -33,8 +33,8 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.36,
-   "day_pct": 0.36,
+   "price": 19.59,
+   "day_pct": 1.19,
    "news": [],
    "results": null
   },
@@ -134,8 +134,8 @@
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.48,
-   "day_pct": 0.14,
+   "price": 14.88,
+   "day_pct": 2.76,
    "news": [],
    "results": null
   },
@@ -146,9 +146,9 @@
    "day_pct": 0.19,
    "news": [
     {
-     "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "title": "EID Parry (India) Ltd.",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbGQ3aFJJY1JCM3A0OVZqWVhHWktVQzZUdTdFU1NORGh6RmNiRjVyR2FSMFo0Tk5IWW5zWkJEZ1h3dVhrLUE2OW00OThSZ2RwaWtnV0N1WFR1RDFUUHpUd01LSE5VeWxqMDNoM2phSVl2b252R2lnR1JmcV9Ickk?oc=5",
-     "when": "2026-12-25T04:26:26+00:00",
+     "when": "2026-12-25T09:19:59+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
