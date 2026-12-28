@@ -1,11 +1,11 @@
 {
- "updated": "28 Dec 2026, 11:03 IST",
+ "updated": "28 Dec 2026, 13:25 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 998.55,
-   "day_pct": 2.53,
+   "price": 993.35,
+   "day_pct": 1.99,
    "news": [
     {
      "title": "Sona BLW Precision Forgings Ltd.",
@@ -20,8 +20,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 767.2,
-   "day_pct": -1.04,
+   "price": 765.7,
+   "day_pct": -1.24,
    "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
@@ -41,8 +41,8 @@
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.35,
-   "day_pct": -1.69,
+   "price": 53.02,
+   "day_pct": -0.43,
    "news": [
     {
      "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
@@ -57,16 +57,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 246.65,
-   "day_pct": -1.36,
+   "price": 247.15,
+   "day_pct": -1.16,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 954.5,
-   "day_pct": -0.88,
+   "price": 955.2,
+   "day_pct": -0.81,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -78,8 +78,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 382.65,
-   "day_pct": 1.86,
+   "price": 379.85,
+   "day_pct": 1.12,
    "news": [
     {
      "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks",
@@ -94,29 +94,29 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 805.4,
-   "day_pct": -0.26,
+   "price": 805.0,
+   "day_pct": -0.31,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 129.59,
-   "day_pct": -0.9,
+   "price": 129.76,
+   "day_pct": -0.77,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1641.1,
-   "day_pct": 1.62,
+   "price": 1643.7,
+   "day_pct": 1.78,
    "news": [
     {
-     "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "title": "Blue Star Ltd.",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
-     "when": "2026-12-28T00:23:25+00:00",
+     "when": "2026-12-28T03:40:47+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -134,8 +134,8 @@
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1648.0,
-   "day_pct": -2.42,
+   "price": 1640.4,
+   "day_pct": -2.87,
    "news": [
     {
      "title": "Safari Industries (India) Ltd.",
@@ -150,16 +150,16 @@
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.69,
-   "day_pct": -1.28,
+   "price": 14.65,
+   "day_pct": -1.55,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 618.1,
-   "day_pct": -0.46,
+   "price": 615.1,
+   "day_pct": -0.94,
    "news": [
     {
      "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -174,25 +174,17 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 568.5,
-   "day_pct": 0.02,
+   "price": 567.65,
+   "day_pct": -0.13,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 209.19,
-   "day_pct": 1.36,
-   "news": [
-    {
-     "title": "CMS Info Systems Ltd.",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
-     "when": "2026-12-28T01:24:00+00:00",
-     "src": "Moneycontrol.com",
-     "dom": "moneycontrol.com"
-    }
-   ],
+   "price": 209.44,
+   "day_pct": 1.48,
+   "news": [],
    "results": null
   }
  ],
