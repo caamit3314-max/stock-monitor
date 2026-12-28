@@ -1,18 +1,18 @@
 {
- "updated": "25 Dec 2026, 16:37 IST",
+ "updated": "28 Dec 2026, 11:03 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 973.95,
-   "day_pct": -0.5,
+   "price": 998.55,
+   "day_pct": 2.53,
    "news": [
     {
-     "title": "Sona Blw Precis. ASCR, Sonacoms ASCR",
-     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNV0VwNVJJUGZ1WVRpc01rUjNtVnF0bjlQWjUzNHJGdEJzTTZXcWJvdWl4YU1oZlFBUlh5ZFdlR29FMmZWbjlEcTVMcDU3dWhFR2U5ZWlmOXNtVjNWb0Q0N1l4LXJPY2xyTnNqeXBQd0RFSlR6bkFzUWZOeVZQRjB3SkE0dWREeXc?oc=5",
-     "when": "2026-12-24T06:33:07+00:00",
-     "src": "BSE",
-     "dom": "bseindia.com"
+     "title": "Sona BLW Precision Forgings Ltd.",
+     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
+     "when": "2026-12-28T01:48:34+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
     }
    ],
    "results": null
@@ -20,8 +20,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 775.3,
-   "day_pct": 0.12,
+   "price": 767.2,
+   "day_pct": -1.04,
    "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
@@ -33,32 +33,40 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.59,
-   "day_pct": 1.19,
+   "price": 19.43,
+   "day_pct": -0.82,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.25,
-   "day_pct": 4.21,
-   "news": [],
+   "price": 52.35,
+   "day_pct": -1.69,
+   "news": [
+    {
+     "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
+     "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPVjdOcWtfeDdCQnRfYjJNa2kyOHdjTjd6Q2J5eG1naEVWaWFZeG1HeFZPT3hEaE14YkZROEVucHVpMXlZUGY2dXdhVXF4VkRwcUZXbTNSQzBpQXRGT1BSTFlORGRkRGI3dEUxZTFLeXc4S244S0RhcnMyd3V4cUVqdmhSR1JVZER5aWN4TEN5QUNydUlYTHJ0ajdZdEV1UElLWGZKT1lPQTRJaUJuU3N5Y3IwQXB2cldYekZxZEpidkJ6YS1TMWFNd3c5cHZwVnJBYVM0dzhYWkotWXdHZWVpd2tHSkhGbnAxZUR3YVkyZnpTeUF0MndLZDhsQ0FwaEQxSGw5ZXFic3lZN0hYdlBEN0t30gGXAkFVX3lxTFBOY0Y1aEpjSnFhUHd4by1UeFJXWGREdV9aVmp1WVo0ZXhoU3I2NmhHS1dTVXdIdDc1b1FJWlBlWk41WDBhbm1aVUozU0RXVXlsV2dEeEFwNzgyRUtxWjVEekVHZW9lcHN0WFgxeG5VdURlMzByOU1KMmJZeFNaUnVkcnlQcjlhb2FOemZ3VW1McmlmTDdMMHMtVXhpd01JYkpGUVFWME5WOVlwZkdJeU1OaGpFN2hodE02a1dFV25FbnBWS1UtNEJ6UkdQSDgyc01waWFQSXFtRWJMdkh6bWk1RkJteHB0cVBwVjc3SDY1MWhJejZBUHBvTzVIeWlvUnpBQjFadTFiQ2R6bmluUlJMQ1dIOHc0Yw?oc=5",
+     "when": "2026-12-27T05:13:38+00:00",
+     "src": "Livemint",
+     "dom": "livemint.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 250.05,
-   "day_pct": 2.92,
+   "price": 246.65,
+   "day_pct": -1.36,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 963.0,
-   "day_pct": 6.36,
+   "price": 954.5,
+   "day_pct": -0.88,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -70,37 +78,45 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 375.65,
-   "day_pct": -0.88,
-   "news": [],
+   "price": 382.65,
+   "day_pct": 1.86,
+   "news": [
+    {
+     "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks",
+     "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb0xHUU1IRnE0em81VDdwc3B0MWlETUtmeFkwVFlGMjFxaUFpTm9QWnJzYWxGRy0tajZ1NEUxOVN1Ni1Kc1Rta2g1TGxUOU9XSXU2UUVuUmFqcHhDc3dkWmZkRG01enVWUHZmTHdKbElEU204M055SWk1b1o0ZUR2WVhFaUhnUk16dnI2cGVwN081QlRBbWZxNDQ2aHY0aS1pS1ptS2RxNzlyQ1JNcmVBNzY2aTBUQktTdDZNQmFMeGhtVkFMd29pejE4eDRyMlJhRFR5MHlVV2bSAd4BQVVfeXFMT09TWC1TT25GTnRmczA1dVVGMUU2cnJvV2hwQXB1YTJCb0dHbTdkMjFIRmc2TTZSNGxaMk5JSk1kREZTckh5VngydS1qQjEybV9BZ1ZSVmRYbW9DZTNfbFBQOHpIeTVTRzl4RDhyMzkzYVpCZzdWeS1vanFFT2RHR3NlYWR3ZExyaTNpNUp5S2FWVWhZYkxGUEljd2hGSXNpNmkxcnM3bm9TTl9kQkF6MG16MWlCaWNnOHlpeEdEVXZOTC1pNWN6TVJibFk2Ul9CRk5GMy1MSkd1aHROTWZR?oc=5",
+     "when": "2026-12-28T02:24:33+00:00",
+     "src": "Business Standard",
+     "dom": "business-standard.com"
+    }
+   ],
    "results": null
   },
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 807.5,
-   "day_pct": -0.73,
+   "price": 805.4,
+   "day_pct": -0.26,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 130.77,
-   "day_pct": 2.08,
+   "price": 129.59,
+   "day_pct": -0.9,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1615.0,
-   "day_pct": -1.36,
+   "price": 1641.1,
+   "day_pct": 1.62,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
-     "when": "2026-12-24T22:12:39+00:00",
+     "when": "2026-12-28T00:23:25+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -110,21 +126,21 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 128.36,
-   "day_pct": 1.02,
+   "price": 127.15,
+   "day_pct": -0.94,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1688.9,
-   "day_pct": 2.31,
+   "price": 1648.0,
+   "day_pct": -2.42,
    "news": [
     {
      "title": "Safari Industries (India) Ltd.",
      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMUp4VXlaUFl5NUM0TVFfbFN6YjFxdU41andIaWUzZUY1ajN5dDZDcWhidk1qYzZ1OTBlbHJ2bXEwU0lPbnFtSkZ4WEhtRTdXMWdvVlRSeHZYcXZTRVpEbzVLWEppazlPWEZHVzJpT0pMQWtUSDIzamwxU1lIUkVJc1RWbEwxSzNkQUhGa3I4b0FuMllHVWpZajFtUQ?oc=5",
-     "when": "2026-12-23T20:10:36+00:00",
+     "when": "2026-12-27T19:17:31+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -134,21 +150,21 @@
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.88,
-   "day_pct": 2.76,
+   "price": 14.69,
+   "day_pct": -1.28,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 620.95,
-   "day_pct": 0.19,
+   "price": 618.1,
+   "day_pct": -0.46,
    "news": [
     {
-     "title": "EID Parry (India) Ltd.",
+     "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbGQ3aFJJY1JCM3A0OVZqWVhHWktVQzZUdTdFU1NORGh6RmNiRjVyR2FSMFo0Tk5IWW5zWkJEZ1h3dVhrLUE2OW00OThSZ2RwaWtnV0N1WFR1RDFUUHpUd01LSE5VeWxqMDNoM2phSVl2b252R2lnR1JmcV9Ickk?oc=5",
-     "when": "2026-12-25T09:19:59+00:00",
+     "when": "2026-12-28T02:59:03+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -158,17 +174,25 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 568.4,
-   "day_pct": -2.14,
+   "price": 568.5,
+   "day_pct": 0.02,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 206.39,
-   "day_pct": 0.66,
-   "news": [],
+   "price": 209.19,
+   "day_pct": 1.36,
+   "news": [
+    {
+     "title": "CMS Info Systems Ltd.",
+     "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObWdva09LUlNvMmQ1TFF4OTA3eEREaVVER3AwamRJY2FJak5hYXg5LV80QnhzZEJrSHFvM3lDUmZTTGcyZlJSa0UtbEp0aXpLUTlwV3Q1M19PSzFpTGVJSVYyNDZfeG5vck9TdmhwaXM1dmVQcFZUVVlkaV9lU09ySWE5XzBrblk?oc=5",
+     "when": "2026-12-28T01:24:00+00:00",
+     "src": "Moneycontrol.com",
+     "dom": "moneycontrol.com"
+    }
+   ],
    "results": null
   }
  ],
