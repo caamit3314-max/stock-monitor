@@ -1,11 +1,11 @@
 {
- "updated": "28 Dec 2026, 13:25 IST",
+ "updated": "28 Dec 2026, 15:03 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 993.35,
-   "day_pct": 1.99,
+   "price": 1002.0,
+   "day_pct": 2.88,
    "news": [
     {
      "title": "Sona BLW Precision Forgings Ltd.",
@@ -20,9 +20,17 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 765.7,
-   "day_pct": -1.24,
-   "news": [],
+   "price": 773.75,
+   "day_pct": -0.2,
+   "news": [
+    {
+     "title": "TIPS MUSIC LIMITED",
+     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTNHMjczS01uVGRvUkZRT3A0UTd0RjA2WC1vbVZqTktHZzVWcmVLbWFoeVNpOUxBLVlFcjhKQmQxOFRaNXJtZHNEUm1NbDlvSWs1Qjh5aHQ2TGg4TDI1UHVnbzJaSTR0U2lZZWN2MVotTlpVZTFhQ3BSckFEc2pBV3B5NG8tTW5QV1E0RWpqMTRhdmhjVkRTWU5WT28?oc=5",
+     "when": "2026-12-28T09:30:18+00:00",
+     "src": "BSE India",
+     "dom": "bseindia.com"
+    }
+   ],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
     "title": "Tips Music Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
@@ -33,16 +41,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.43,
-   "day_pct": -0.82,
+   "price": 19.46,
+   "day_pct": -0.66,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.02,
-   "day_pct": -0.43,
+   "price": 53.03,
+   "day_pct": -0.41,
    "news": [
     {
      "title": "Stocks to buy under ₹100: Paisalo Digital, Inox Wind, Ujjivan Small Finance Bank by Sumeet Bagadia | Targets, stoploss",
@@ -57,16 +65,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 247.15,
-   "day_pct": -1.16,
+   "price": 248.9,
+   "day_pct": -0.46,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 955.2,
-   "day_pct": -0.81,
+   "price": 958.8,
+   "day_pct": -0.44,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -78,8 +86,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 379.85,
-   "day_pct": 1.12,
+   "price": 379.4,
+   "day_pct": 1.0,
    "news": [
     {
      "title": "Angel One says tech charts signal caution for Nifty 50; recommends 3 stocks",
@@ -94,24 +102,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 805.0,
-   "day_pct": -0.31,
+   "price": 808.5,
+   "day_pct": 0.12,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 129.76,
-   "day_pct": -0.77,
+   "price": 129.73,
+   "day_pct": -0.8,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1643.7,
-   "day_pct": 1.78,
+   "price": 1638.7,
+   "day_pct": 1.47,
    "news": [
     {
      "title": "Blue Star Ltd.",
@@ -126,16 +134,16 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 127.15,
-   "day_pct": -0.94,
+   "price": 127.27,
+   "day_pct": -0.85,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1640.4,
-   "day_pct": -2.87,
+   "price": 1640.9,
+   "day_pct": -2.84,
    "news": [
     {
      "title": "Safari Industries (India) Ltd.",
@@ -150,16 +158,16 @@
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.65,
-   "day_pct": -1.55,
+   "price": 14.71,
+   "day_pct": -1.14,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 615.1,
-   "day_pct": -0.94,
+   "price": 615.9,
+   "day_pct": -0.81,
    "news": [
     {
      "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -174,8 +182,8 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 567.65,
-   "day_pct": -0.13,
+   "price": 562.85,
+   "day_pct": -0.98,
    "news": [],
    "results": null
   },
