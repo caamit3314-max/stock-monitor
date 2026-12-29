@@ -1,11 +1,11 @@
 {
- "updated": "29 Dec 2026, 13:17 IST",
+ "updated": "29 Dec 2026, 14:50 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1006.65,
-   "day_pct": 0.16,
+   "price": 1007.3,
+   "day_pct": 0.23,
    "news": [
     {
      "title": "Sona BLW Precision Share Price Today, Sona BLW Precision Stock Price Live NSE/BSE Updates",
@@ -34,17 +34,9 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 758.65,
-   "day_pct": -2.15,
-   "news": [
-    {
-     "title": "TIPS MUSIC LIMITED",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTNHMjczS01uVGRvUkZRT3A0UTd0RjA2WC1vbVZqTktHZzVWcmVLbWFoeVNpOUxBLVlFcjhKQmQxOFRaNXJtZHNEUm1NbDlvSWs1Qjh5aHQ2TGg4TDI1UHVnbzJaSTR0U2lZZWN2MVotTlpVZTFhQ3BSckFEc2pBV3B5NG8tTW5QV1E0RWpqMTRhdmhjVkRTWU5WT28?oc=5",
-     "when": "2026-12-28T09:30:18+00:00",
-     "src": "BSE India",
-     "dom": "bseindia.com"
-    }
-   ],
+   "price": 759.25,
+   "day_pct": -1.62,
+   "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
     "title": "Tips Music Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
@@ -55,8 +47,8 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.56,
-   "day_pct": -0.15,
+   "price": 19.57,
+   "day_pct": -0.1,
    "news": [],
    "results": null
   },
@@ -71,16 +63,16 @@
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 244.15,
-   "day_pct": -2.36,
+   "price": 242.95,
+   "day_pct": -2.72,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 941.75,
-   "day_pct": -2.21,
+   "price": 940.35,
+   "day_pct": -2.0,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -92,13 +84,13 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 383.8,
-   "day_pct": 1.0,
+   "price": 385.15,
+   "day_pct": 1.36,
    "news": [
     {
      "title": "Angel One Share Price, Angel One Stock Price, Angel One Ltd. Stock Price, Share Price, Live BSE/NSE, Angel One Ltd. Bids Offers. Buy/Sell Angel One Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEVpaTJReXVwMHhHUWFOUlZIQlZDN2Z4ZDE2eWZKREVUN3JzNXBnMkxjcEUxbk5oS2dHQVFOT0VKZ3RUbGdkSGkzbHpmSVNlWUctN3hPV2l2MkVrYmRQOFRKT1dZaklYSGRTVUJrclRjY0lqWmtmaWp1VUVNYmt1YVZwSkY2cmsycG5sdG9uQzI?oc=5",
-     "when": "2026-12-29T02:21:02+00:00",
+     "when": "2026-12-29T03:41:21+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     },
@@ -115,40 +107,40 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 789.5,
-   "day_pct": -2.23,
+   "price": 795.55,
+   "day_pct": -1.55,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.51,
-   "day_pct": -1.73,
+   "price": 127.75,
+   "day_pct": -1.61,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1625.0,
-   "day_pct": -0.91,
+   "price": 1626.8,
+   "day_pct": -0.8,
    "news": [],
    "results": null
   },
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 125.98,
-   "day_pct": -1.85,
+   "price": 125.75,
+   "day_pct": -1.13,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1652.5,
-   "day_pct": -2.16,
+   "price": 1641.2,
+   "day_pct": -0.01,
    "news": [
     {
      "title": "Safari Industries (India) Ltd.",
@@ -163,21 +155,21 @@
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.94,
-   "day_pct": 0.4,
+   "price": 14.98,
+   "day_pct": 0.67,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 615.0,
-   "day_pct": -0.96,
+   "price": 615.6,
+   "day_pct": -0.06,
    "news": [
     {
      "title": "EID Parry (India) Ltd.",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbGQ3aFJJY1JCM3A0OVZqWVhHWktVQzZUdTdFU1NORGh6RmNiRjVyR2FSMFo0Tk5IWW5zWkJEZ1h3dVhrLUE2OW00OThSZ2RwaWtnV0N1WFR1RDFUUHpUd01LSE5VeWxqMDNoM2phSVl2b252R2lnR1JmcV9Ickk?oc=5",
-     "when": "2026-12-28T21:20:03+00:00",
+     "when": "2026-12-29T07:16:01+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -187,16 +179,16 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 558.6,
-   "day_pct": -0.67,
+   "price": 557.85,
+   "day_pct": -0.8,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 215.35,
-   "day_pct": 4.34,
+   "price": 216.11,
+   "day_pct": 2.48,
    "news": [],
    "results": null
   }
