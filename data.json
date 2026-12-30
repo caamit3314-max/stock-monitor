@@ -1,11 +1,11 @@
 {
- "updated": "30 Dec 2026, 14:45 IST",
+ "updated": "30 Dec 2026, 16:39 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1026.3,
-   "day_pct": 1.61,
+   "price": 1034.0,
+   "day_pct": 2.38,
    "news": [
     {
      "title": "Sona BLW Share Price, Sona BLW Stock Price, Sona BLW Precision Forgings Ltd. Stock Price, Share Price, Live BSE/NSE, Sona BLW Precision Forgings Ltd. Bids Offers. Buy/Sell Sona BLW Precision Forgings Ltd. news & tips, & F&O Quotes, NSE/BSE Forec",
@@ -13,13 +13,6 @@
      "when": "2026-12-30T07:07:47+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
-    },
-    {
-     "title": "Sona BLW Precision Forgings Limited (INE073K01018)",
-     "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPX2NWTmM1ZTh2Z3Q1OXBGRWo1MmlLVVJ3bzVUdm5wRnpDTHFrSEJLaG1nVXhZN3lsSk9Rc0Y4ZTBOc05kV3h6WUp2V3ZCcnFoMWFHMVdHNkREWkFkMThYdU9TdUNuX2dqY2twQkcxbmNRMFZ0UHRsQV9CeWpQSmZQQUhqZFF2VEp6eVE?oc=5",
-     "when": "2026-12-28T10:12:21+00:00",
-     "src": "NSE India",
-     "dom": "nseindia.com"
     }
    ],
    "results": null
@@ -27,17 +20,9 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 758.9,
-   "day_pct": 0.14,
-   "news": [
-    {
-     "title": "TIPS MUSIC LIMITED",
-     "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOTNHMjczS01uVGRvUkZRT3A0UTd0RjA2WC1vbVZqTktHZzVWcmVLbWFoeVNpOUxBLVlFcjhKQmQxOFRaNXJtZHNEUm1NbDlvSWs1Qjh5aHQ2TGg4TDI1UHVnbzJaSTR0U2lZZWN2MVotTlpVZTFhQ3BSckFEc2pBV3B5NG8tTW5QV1E0RWpqMTRhdmhjVkRTWU5WT28?oc=5",
-     "when": "2026-12-28T09:30:18+00:00",
-     "src": "BSE India",
-     "dom": "bseindia.com"
-    }
-   ],
+   "price": 757.3,
+   "day_pct": -0.07,
+   "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
     "title": "Tips Music Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
@@ -48,32 +33,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.28,
-   "day_pct": -0.87,
+   "price": 19.24,
+   "day_pct": -1.54,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 51.26,
-   "day_pct": -3.92,
+   "price": 51.84,
+   "day_pct": -2.83,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 238.5,
-   "day_pct": -1.89,
+   "price": 236.5,
+   "day_pct": -2.71,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 912.25,
-   "day_pct": -3.1,
+   "price": 899.1,
+   "day_pct": -4.5,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -85,13 +70,13 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 377.8,
-   "day_pct": -2.63,
+   "price": 374.25,
+   "day_pct": -3.54,
    "news": [
     {
      "title": "Angel One Share Price, Angel One Stock Price, Angel One Ltd. Stock Price, Share Price, Live BSE/NSE, Angel One Ltd. Bids Offers. Buy/Sell Angel One Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPOEVpaTJReXVwMHhHUWFOUlZIQlZDN2Z4ZDE2eWZKREVUN3JzNXBnMkxjcEUxbk5oS2dHQVFOT0VKZ3RUbGdkSGkzbHpmSVNlWUctN3hPV2l2MkVrYmRQOFRKT1dZaklYSGRTVUJrclRjY0lqWmtmaWp1VUVNYmt1YVZwSkY2cmsycG5sdG9uQzI?oc=5",
-     "when": "2026-12-30T09:06:07+00:00",
+     "when": "2026-12-30T11:00:32+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     },
@@ -115,29 +100,29 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 793.25,
-   "day_pct": -0.29,
+   "price": 790.45,
+   "day_pct": -0.64,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 128.28,
-   "day_pct": 0.07,
+   "price": 127.46,
+   "day_pct": -0.57,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1602.7,
-   "day_pct": -2.27,
+   "price": 1598.2,
+   "day_pct": -2.55,
    "news": [
     {
-     "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
+     "title": "Blue Star Ltd.",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUS1hd1RFOFNiU0JsR2VaTFNISWRtWG91QTB4aG5YZGZfNWJqZTZqV1c4c3kzWEpYb0lHYVVINkZXZlJvTXJ5WnZpRmRJY0FEZnF5d3NrM0FmOWp2VnN5MlFqTURqVnlMbW43SzFrblpDV1JvZzdFNnk4SVlkX29ITXhWVDVHdXVFOXZHbnBjdEVPa28?oc=5",
-     "when": "2026-12-29T21:14:44+00:00",
+     "when": "2026-12-30T09:04:06+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -147,32 +132,32 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 122.23,
-   "day_pct": -2.27,
+   "price": 121.87,
+   "day_pct": -2.56,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1625.3,
-   "day_pct": -1.0,
+   "price": 1607.9,
+   "day_pct": -2.06,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.55,
-   "day_pct": -0.95,
+   "price": 14.51,
+   "day_pct": -3.07,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 605.75,
-   "day_pct": -1.44,
+   "price": 602.25,
+   "day_pct": -2.01,
    "news": [
     {
      "title": "EID Parry (India) Ltd.",
@@ -187,16 +172,16 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 527.65,
-   "day_pct": -5.42,
+   "price": 524.45,
+   "day_pct": -6.0,
    "news": [],
    "results": null
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 206.21,
-   "day_pct": -4.34,
+   "price": 206.0,
+   "day_pct": -4.44,
    "news": [],
    "results": null
   }
