@@ -1,16 +1,16 @@
 {
- "updated": "31 Dec 2026, 14:43 IST",
+ "updated": "31 Dec 2026, 16:40 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1026.35,
-   "day_pct": -0.74,
+   "price": 1034.0,
+   "day_pct": 0.0,
    "news": [
     {
      "title": "Sona BLW Precision Forgings Ltd.",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
-     "when": "2026-12-31T06:10:35+00:00",
+     "when": "2026-12-31T09:15:28+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     },
@@ -27,8 +27,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 754.15,
-   "day_pct": -0.42,
+   "price": 755.95,
+   "day_pct": -0.18,
    "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
@@ -40,16 +40,16 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.33,
-   "day_pct": -1.07,
+   "price": 19.31,
+   "day_pct": 0.36,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.23,
-   "day_pct": 0.75,
+   "price": 52.4,
+   "day_pct": 1.08,
    "news": [],
    "results": null
   },
@@ -64,8 +64,8 @@
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 921.6,
-   "day_pct": 2.5,
+   "price": 924.7,
+   "day_pct": 2.85,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -77,13 +77,20 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 386.45,
-   "day_pct": 3.26,
+   "price": 388.8,
+   "day_pct": 3.89,
    "news": [
     {
      "title": "Retail investors endured market turmoil without returns: Angel One’s Dinesh Thakkar sees bigger opportunit",
      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNRUpTLWxiZ2Y1TWEtTTFwbUY5UHVMdUxJamtNVWxWNXRnb1lFVmtkb3BkT0szaUNTWUxjZ2VvUjgwOE1qcU1wM1JqX0piT0ExSHduOE5VNGl1aThVOFVGSHNFLXpVaUdWeW8xMWlmZnA2dW9uQ2VEZkpfMnhzSFNNWkVqRWN1bjFadFhFOFpINVNPNEZGR3BBblp4d2JUejh0X1FHdFhvOXFCM3F0SVFvRTR0VTBnQ3ZyVkhaWFVwclJ4cGQyTDl5TzVTVkdSSEN2RUQzSThTYTRDY29hM25SemMyWkY1NnM3WkxOME8yRmJ3XzQyM3l6Ulk4dVNRT3FyWEZSZHlCOURwblgyRUowOHR1NGtzYURSZm1yUFBYSXprQdIBmwJBVV95cUxNRkRaRUpYYmlCemRkZzRoaTloVTdwUENRRXdUMXZKcmdiZC15Z3RaQkJZN2FHRncwSElNOWd5S2Nqb2h1MDJLRzA0TF9Fb2tVZFFrSzhpZ1pSSDBOWnJHZHg4WFNIZ2wyNVZwODlyVHZkU1JLa3NEOGtzU3YwV3Y2Q2h3dGM0cjFiT3IyakFqN1N4d2w3d01KNTBOY2pGMFRLS082Z1lVNWNyQTFmYjhmYWpjcHBMQmw5eEtZWVI4aWp3b2hmS1VNVHBoUWZxOEZwcEJFN3dLaDZ1S0ZxY2tPbDlKUVV6cVhYY3N0bTZxZEpCVDR6SEZMOW1GY0ZpUC1WN3BQY3Nrd18wYjBNeVlrbVRQZnlRMlMybm5J?oc=5",
      "when": "2026-12-30T11:17:09+00:00",
+     "src": "The Economic Times",
+     "dom": "economictimes.indiatimes.com"
+    },
+    {
+     "title": "Retail investors endured market turmoil without returns: Angel One’s Dinesh Thakkar sees bigger opportunity in 2027",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQy15N0wtOWM4REl0Nkl5LXJTR1hLX1RZazdRV3lXWVNpVWxmbTZQZUpQSnJodGUxX3pHeDVBc3RWWlZySGhxbHo1R3hsRnNVOEtzblpKSFdiQmZlSlFkaDBJUGNFRlIzdGJhSUhrbFVJMVZ2cUJRa0MzVzNzRGdYVXhR?oc=5",
+     "when": "2026-12-30T11:17:00+00:00",
      "src": "The Economic Times",
      "dom": "economictimes.indiatimes.com"
     },
@@ -100,13 +107,6 @@
      "when": "2026-12-30T01:02:41+00:00",
      "src": "The Economic Times",
      "dom": "economictimes.indiatimes.com"
-    },
-    {
-     "title": "BSE vs NSE vs Groww vs Angel One: Motilal Oswal shares target prices after earnings upgrade for capital market stocks",
-     "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOLXJTVGo5VFhqRllZVmkxMmVDTElrNnktanM0bG1jdVdxWjFFRVJuYlVzakxIR2xTVlZJVFp6a0ZZc1B3ckR1MnlNNEx5c0pGdWtPYk1VdnFJWXNJLU43aHdENWhfMlJpbWxrRERPOW1PTWE5RzRGN0FVYllLQ0szQ0RYZ2RDQjdoWF9FenloRFV1MmMxLXFEUWJ5SEh6a1FLenRHSWxRbG4xMkExV3NZUFo4SE9nT0FfVDAtb2U1ZmQ0enppWDV4R0JwS2VNY0sxR1FwS2VXa3BfakVXSTFrMzFuTUU4bVNzLV82ZG40aGNXM3Z6OVlvbGpUUGVQbV9jZGJnOGVvaDJqSDlDN0d3dTgwbVjSAZoCQVVfeXFMTzl6NDJCNjVkSl8wZ1pDZFB3eUFkTnQ5M2NUdFJJdGxuM253MDZYekFoS2puQkpPaFR3R2ZrenhJVUdMVExfSjI4cTV5emJUMEE5Q1c5c0NxRFZzbDFJS3BPYXZyTk5QRU5pSFVpaW10ckNValZMdktvQlNJOXhCdWprWjVpWjZQU1pyNXhtX29VUkpRNlFGblhfNV9Qb1g2eUxkb1JyZ0NHZFlUTVhTQWRjNjdlUF9jQ1FyQ0ZrZFhYczVIRldkUHpQNFVhSnJ3d25pNGRPbUxHSmhKdTBJUVlSWlNnYWNCRFJJYThBeGo0UnRKSEN4VmpINkpSa19DY2RwSGt0NTAtb19pOTVZTGRZQUhnV045S0pR?oc=5",
-     "when": "2026-12-29T09:54:23+00:00",
-     "src": "Livemint",
-     "dom": "livemint.com"
     }
    ],
    "results": {
@@ -119,24 +119,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 800.0,
-   "day_pct": 1.21,
+   "price": 800.8,
+   "day_pct": 1.31,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 125.59,
-   "day_pct": -1.47,
+   "price": 125.86,
+   "day_pct": -1.26,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1555.4,
-   "day_pct": -2.68,
+   "price": 1567.0,
+   "day_pct": -1.95,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -151,37 +151,37 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 122.43,
-   "day_pct": 0.46,
+   "price": 123.04,
+   "day_pct": 0.96,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1602.6,
-   "day_pct": -0.33,
+   "price": 1602.4,
+   "day_pct": -0.34,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.81,
-   "day_pct": -1.07,
+   "price": 14.83,
+   "day_pct": 2.21,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 604.45,
-   "day_pct": 0.37,
+   "price": 607.45,
+   "day_pct": 0.86,
    "news": [
     {
-     "title": "EID Parry (India) Ltd.",
+     "title": "EID Parry Share Price, EID Parry Stock Price, EID Parry (India) Ltd. Stock Price, Share Price, Live BSE/NSE, EID Parry (India) Ltd. Bids Offers. Buy/Sell EID Parry (India) Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZbGQ3aFJJY1JCM3A0OVZqWVhHWktVQzZUdTdFU1NORGh6RmNiRjVyR2FSMFo0Tk5IWW5zWkJEZ1h3dVhrLUE2OW00OThSZ2RwaWtnV0N1WFR1RDFUUHpUd01LSE5VeWxqMDNoM2phSVl2b252R2lnR1JmcV9Ickk?oc=5",
-     "when": "2026-12-31T02:59:08+00:00",
+     "when": "2026-12-31T08:20:52+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -191,13 +191,13 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 530.45,
-   "day_pct": 1.14,
+   "price": 537.95,
+   "day_pct": 2.57,
    "news": [
     {
      "title": "Raymond Lifestyle Ltd.",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVy1xelJjSUlYbmZXdi12cGdXZDlaZGY3MC12UXBDVjdxVmtuenJBNEZXOVJXdUtabkEzdS1oWWwtaEp2bnVQcGFVYUNKQ0VqcWVQQ2NoOU5jZTJhTUJoWDNSNFprZlVmVWo5cTNRQUtXbkJQOW9fcUlsXzhLMElWNXB6M2xRYVRxekxsbnBCWHdDS2c?oc=5",
-     "when": "2026-12-31T08:04:56+00:00",
+     "when": "2026-12-31T08:47:49+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -207,8 +207,8 @@
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 206.84,
-   "day_pct": 0.41,
+   "price": 207.76,
+   "day_pct": 0.85,
    "news": [
     {
      "title": "CMS Info Systems Ltd.",
