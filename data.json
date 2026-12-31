@@ -1,11 +1,11 @@
 {
- "updated": "31 Dec 2026, 13:14 IST",
+ "updated": "31 Dec 2026, 14:43 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1017.6,
-   "day_pct": -1.59,
+   "price": 1026.35,
+   "day_pct": -0.74,
    "news": [
     {
      "title": "Sona BLW Precision Forgings Ltd.",
@@ -27,8 +27,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 754.0,
-   "day_pct": -0.51,
+   "price": 754.15,
+   "day_pct": -0.42,
    "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
@@ -40,32 +40,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.34,
-   "day_pct": -1.02,
+   "price": 19.33,
+   "day_pct": -1.07,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 51.94,
-   "day_pct": 0.19,
+   "price": 52.23,
+   "day_pct": 0.75,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 234.0,
-   "day_pct": -3.74,
+   "price": 231.65,
+   "day_pct": -2.05,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 910.55,
-   "day_pct": -3.28,
+   "price": 921.6,
+   "day_pct": 2.5,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -77,8 +77,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 389.4,
-   "day_pct": 4.05,
+   "price": 386.45,
+   "day_pct": 3.26,
    "news": [
     {
      "title": "Retail investors endured market turmoil without returns: Angel One’s Dinesh Thakkar sees bigger opportunit",
@@ -119,24 +119,24 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 800.15,
-   "day_pct": 0.58,
+   "price": 800.0,
+   "day_pct": 1.21,
    "news": [],
    "results": null
   },
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 127.06,
-   "day_pct": -0.88,
+   "price": 125.59,
+   "day_pct": -1.47,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1570.8,
-   "day_pct": -4.22,
+   "price": 1555.4,
+   "day_pct": -2.68,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -151,32 +151,32 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 123.0,
-   "day_pct": -1.66,
+   "price": 122.43,
+   "day_pct": 0.46,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1615.0,
-   "day_pct": 0.44,
+   "price": 1602.6,
+   "day_pct": -0.33,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.82,
-   "day_pct": -1.0,
+   "price": 14.81,
+   "day_pct": -1.07,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 605.1,
-   "day_pct": -1.55,
+   "price": 604.45,
+   "day_pct": 0.37,
    "news": [
     {
      "title": "EID Parry (India) Ltd.",
@@ -191,13 +191,13 @@
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 528.2,
-   "day_pct": 0.72,
+   "price": 530.45,
+   "day_pct": 1.14,
    "news": [
     {
      "title": "Raymond Lifestyle Ltd.",
      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVy1xelJjSUlYbmZXdi12cGdXZDlaZGY3MC12UXBDVjdxVmtuenJBNEZXOVJXdUtabkEzdS1oWWwtaEp2bnVQcGFVYUNKQ0VqcWVQQ2NoOU5jZTJhTUJoWDNSNFprZlVmVWo5cTNRQUtXbkJQOW9fcUlsXzhLMElWNXB6M2xRYVRxekxsbnBCWHdDS2c?oc=5",
-     "when": "2026-12-30T23:41:33+00:00",
+     "when": "2026-12-31T08:04:56+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -207,8 +207,8 @@
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 207.46,
-   "day_pct": 0.71,
+   "price": 206.84,
+   "day_pct": 0.41,
    "news": [
     {
      "title": "CMS Info Systems Ltd.",
