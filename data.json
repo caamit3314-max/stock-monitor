@@ -1,11 +1,11 @@
 {
- "updated": "01 Jan 2027, 10:54 IST",
+ "updated": "01 Jan 2027, 13:13 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1028.1,
-   "day_pct": -0.57,
+   "price": 1026.3,
+   "day_pct": -0.74,
    "news": [
     {
      "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
@@ -17,7 +17,7 @@
     {
      "title": "Sona BLW Precision Forgings Ltd.",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
-     "when": "2026-12-31T04:17:54+00:00",
+     "when": "2026-12-31T22:36:50+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -27,8 +27,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 752.25,
-   "day_pct": -0.67,
+   "price": 752.5,
+   "day_pct": -0.63,
    "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
@@ -40,32 +40,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.34,
-   "day_pct": 0.52,
+   "price": 19.35,
+   "day_pct": 0.57,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 53.16,
-   "day_pct": 1.45,
+   "price": 52.84,
+   "day_pct": 0.84,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 234.61,
-   "day_pct": -0.8,
+   "price": 235.98,
+   "day_pct": -0.22,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 931.2,
-   "day_pct": 3.57,
+   "price": 923.45,
+   "day_pct": 2.71,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -77,8 +77,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 389.25,
-   "day_pct": 0.12,
+   "price": 395.4,
+   "day_pct": 1.7,
    "news": [
     {
      "title": "Retail investors endured market turmoil without returns: Angel One’s Dinesh Thakkar sees bigger opportunit",
@@ -105,8 +105,8 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 798.2,
-   "day_pct": 0.98,
+   "price": 795.55,
+   "day_pct": 0.65,
    "news": [
     {
      "title": "Metro Brands Ltd Live Stock Price, Metrobrand Live Share Price, 543426",
@@ -121,16 +121,16 @@
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 126.14,
-   "day_pct": 0.22,
+   "price": 131.1,
+   "day_pct": 4.16,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1543.8,
-   "day_pct": -3.4,
+   "price": 1556.5,
+   "day_pct": -2.61,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -145,16 +145,16 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 123.27,
-   "day_pct": 0.19,
+   "price": 122.34,
+   "day_pct": -0.57,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1603.3,
-   "day_pct": -0.29,
+   "price": 1649.6,
+   "day_pct": 2.59,
    "news": [],
    "results": null
   },
@@ -169,16 +169,16 @@
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 610.0,
-   "day_pct": 1.29,
+   "price": 614.1,
+   "day_pct": 1.97,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 542.3,
-   "day_pct": 3.4,
+   "price": 539.1,
+   "day_pct": 2.79,
    "news": [
     {
      "title": "Raymond Lifestyle Ltd.",
@@ -188,13 +188,18 @@
      "dom": "moneycontrol.com"
     }
    ],
-   "results": null
+   "results": {
+    "date": "2026-12-29T08:00:00+00:00",
+    "title": "Raymond Lifestyle Ltd Financial Results - Quarterly & Annual, Quarterly Trends, Annual Trends",
+    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVS1weEpMbi1pV1VKVHhJbkwyMEZyUGszNm1zVmU3T1NyWTVqZC1Tb1pNS1RJM2RIZG4yQXktZTlMdEdnMlR6Z3owdXIwbW42dkhxSndlSk4zRHI1NEhuSmNzR0NPMFVlcGh2WWhRNl9JZHZ6WkhnMk93bkhiY1d2aFp5LUZlT0xIbVZlZTMxRjY3ZlpjRjVGMTItaUJ4ZER1TkpMOGZBdDA?oc=5",
+    "src": "BSE India"
+   }
   },
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 207.5,
-   "day_pct": -0.13,
+   "price": 208.06,
+   "day_pct": 0.14,
    "news": [
     {
      "title": "CMS Info Systems Ltd.",
