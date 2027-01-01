@@ -1,11 +1,11 @@
 {
- "updated": "01 Jan 2027, 14:46 IST",
+ "updated": "01 Jan 2027, 16:41 IST",
  "holdings": [
   {
    "name": "Sona BLW Precision",
    "symbol": "SONACOMS.NS",
-   "price": 1024.1,
-   "day_pct": -0.96,
+   "price": 1025.3,
+   "day_pct": -0.84,
    "news": [
     {
      "title": "Stocks to buy in 2027! PL Capital selects Sona BLW, KEI Industries, 3 others as its top technical picks for new year",
@@ -15,9 +15,9 @@
      "dom": "economictimes.indiatimes.com"
     },
     {
-     "title": "Sona BLW Precision Forgings Ltd.",
+     "title": "Sona BLW Share Price, Sona BLW Stock Price, Sona BLW Precision Forgings Ltd. Stock Price, Share Price, Live BSE/NSE, Sona BLW Precision Forgings Ltd. Bids Offers. Buy/Sell Sona BLW Precision Forgings Ltd. news & tips, & F&O Quotes, NSE/BSE Forec",
      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEZOU2NzREsweEJLNmNoTUx4OW1yRnNhMWIyWjFKZ2lMZGlsSktpRHd6RTZLdFAzdWVudVpzQzFxcTFPcDJ2YlI4U0ozWndnNVZwUE0zTDI4WmU4ZHN5dUg5SEZ2ZVRsWFp1LUZYSm1CeWpYRlMteHNWWEx0VTNabXhIQlctV1JYZkJaX1hXYlBPSDFldHNMLUxVekVnZU9iaGd2N0VtZFZwZUlGTkZnMmtFaFFadw?oc=5",
-     "when": "2026-12-31T22:36:50+00:00",
+     "when": "2027-01-01T01:41:18+00:00",
      "src": "Moneycontrol.com",
      "dom": "moneycontrol.com"
     }
@@ -27,8 +27,8 @@
   {
    "name": "Tips Music",
    "symbol": "TIPSMUSIC.NS",
-   "price": 763.55,
-   "day_pct": 1.01,
+   "price": 764.4,
+   "day_pct": 1.12,
    "news": [],
    "results": {
     "date": "2026-12-18T14:00:44+00:00",
@@ -40,32 +40,32 @@
   {
    "name": "GOLDCASE gold ETF",
    "symbol": "GOLDCASE.NS",
-   "price": 19.37,
-   "day_pct": 0.68,
+   "price": 19.36,
+   "day_pct": 0.26,
    "news": [],
    "results": null
   },
   {
    "name": "Ujjivan Small Finance Bank",
    "symbol": "UJJIVANSFB.NS",
-   "price": 52.72,
-   "day_pct": 0.61,
+   "price": 52.6,
+   "day_pct": 0.38,
    "news": [],
    "results": null
   },
   {
    "name": "MAS Financial Services",
    "symbol": "MASFIN.NS",
-   "price": 235.09,
-   "day_pct": 1.49,
+   "price": 236.79,
+   "day_pct": 2.22,
    "news": [],
    "results": null
   },
   {
    "name": "Home First Finance",
    "symbol": "HOMEFIRST.NS",
-   "price": 926.8,
-   "day_pct": 0.23,
+   "price": 929.2,
+   "day_pct": 0.49,
    "news": [],
    "results": {
     "date": "2026-12-18T17:52:14+00:00",
@@ -77,8 +77,8 @@
   {
    "name": "Angel One",
    "symbol": "ANGELONE.NS",
-   "price": 394.55,
-   "day_pct": 1.48,
+   "price": 394.6,
+   "day_pct": 1.49,
    "news": [
     {
      "title": "Retail investors endured market turmoil without returns: Angel One’s Dinesh Thakkar sees bigger opportunit",
@@ -105,8 +105,8 @@
   {
    "name": "Metro Brands",
    "symbol": "METROBRAND.NS",
-   "price": 807.0,
-   "day_pct": 0.77,
+   "price": 807.35,
+   "day_pct": 0.82,
    "news": [
     {
      "title": "Metro Brands Ltd Live Stock Price, Metrobrand Live Share Price, 543426",
@@ -121,16 +121,16 @@
   {
    "name": "Fedbank Financial Services",
    "symbol": "FEDFINA.NS",
-   "price": 130.04,
-   "day_pct": 3.32,
+   "price": 130.17,
+   "day_pct": 3.42,
    "news": [],
    "results": null
   },
   {
    "name": "Blue Star",
    "symbol": "BLUESTARCO.NS",
-   "price": 1552.2,
-   "day_pct": -0.94,
+   "price": 1549.0,
+   "day_pct": -1.15,
    "news": [
     {
      "title": "Blue Star Share Price, Blue Star Stock Price, Blue Star Ltd. Stock Price, Share Price, Live BSE/NSE, Blue Star Ltd. Bids Offers. Buy/Sell Blue Star Ltd. news & tips, & F&O Quotes, NSE/BSE Forecast News and Live Quotes",
@@ -145,40 +145,40 @@
   {
    "name": "Sula Vineyards",
    "symbol": "SULA.NS",
-   "price": 122.86,
-   "day_pct": -0.15,
+   "price": 123.06,
+   "day_pct": 0.02,
    "news": [],
    "results": null
   },
   {
    "name": "Safari Industries (India)",
    "symbol": "SAFARI.NS",
-   "price": 1654.5,
-   "day_pct": 3.25,
+   "price": 1656.8,
+   "day_pct": 3.39,
    "news": [],
    "results": null
   },
   {
    "name": "Zerodha Silver ETF",
    "symbol": "SILVERCASE.NS",
-   "price": 14.87,
-   "day_pct": 2.48,
+   "price": 14.88,
+   "day_pct": 0.34,
    "news": [],
    "results": null
   },
   {
    "name": "EID Parry India",
    "symbol": "EIDPARRY.NS",
-   "price": 612.7,
-   "day_pct": 0.86,
+   "price": 612.85,
+   "day_pct": 0.89,
    "news": [],
    "results": null
   },
   {
    "name": "Raymond Lifestyle",
    "symbol": "RAYMONDLSL.NS",
-   "price": 539.9,
-   "day_pct": 0.36,
+   "price": 541.4,
+   "day_pct": 0.64,
    "news": [
     {
      "title": "Raymond Lifestyle Ltd.",
@@ -198,8 +198,8 @@
   {
    "name": "CMS Info Systems",
    "symbol": "CMSINFO.NS",
-   "price": 209.08,
-   "day_pct": 0.64,
+   "price": 209.77,
+   "day_pct": 0.97,
    "news": [
     {
      "title": "CMS Info Systems Ltd.",
